@@ -1,0 +1,256 @@
+{
+  "schema_version": 1,
+  "months": [],
+  "updated_at": "2026-11-26T21:54+09:00",
+  "datasets": [
+    {
+      "id": "biopama-oil-palm-v12",
+      "title": "Global Oil Palm Extent and Planting Year (1990–2021) v1.2",
+      "publisher": "BIOPAMA Programme",
+      "category": "vegetation",
+      "identifier": "BIOPAMA/GlobalOilPalm/v1_2",
+      "access_url": "https://developers.google.com/earth-engine/datasets/catalog/BIOPAMA_GlobalOilPalm_v1_2"
+    },
+    {
+      "id": "copernicus-dem",
+      "title": "Copernicus DEM (2024_1 delivery)",
+      "publisher": "Copernicus",
+      "category": "terrain",
+      "identifier": null,
+      "access_url": "https://dataspace.copernicus.eu/news/2026-10-26-copernicus-dem-view-service-dataset-update"
+    },
+    {
+      "id": "copernicus-protected2021",
+      "title": "Copernicus Land Monitoring Service: Protected Areas 2021",
+      "publisher": "Copernicus Land Monitoring Service",
+      "category": "ecology",
+      "identifier": null,
+      "access_url": "https://land.copernicus.eu/en/news/new-product-release-protected-areas-2021"
+    },
+    {
+      "id": "ec-jp-census2025",
+      "title": "令和7年国勢調査（2025 Census）",
+      "publisher": "総務省統計局",
+      "category": "population",
+      "identifier": null,
+      "access_url": "https://www.stat.go.jp/data/kokusei/2025/kekka.html"
+    },
+    {
+      "id": "egms-basic",
+      "title": "European Ground Motion Service (EGMS): Basic",
+      "publisher": "Copernicus Land Monitoring Service",
+      "category": "hazards",
+      "identifier": null,
+      "access_url": "https://land.copernicus.eu/en/products/european-ground-motion-service/egms-basic"
+    },
+    {
+      "id": "eobs",
+      "title": "E-OBS gridded daily climate observations",
+      "publisher": "ECA&D / Copernicus",
+      "category": "climate",
+      "identifier": null,
+      "access_url": "https://surfobs.climate.copernicus.eu/dataaccess/access_eobs.php"
+    },
+    {
+      "id": "gedi-grid-6km",
+      "title": "Gridded GEDI Vegetation Structure Metrics and Biomass Density, 6KM",
+      "publisher": "NASA / LARSE",
+      "category": "vegetation",
+      "identifier": null,
+      "access_url": "https://developers.google.com/earth-engine/datasets/catalog/LARSE_GEDI_GRIDDEDVEG_002_V1_6KM"
+    },
+    {
+      "id": "google-aef-v1",
+      "title": "Google Satellite Embedding V1 — AlphaEarth Foundations",
+      "publisher": "Google Earth Engine / Google DeepMind",
+      "category": "geoai",
+      "identifier": "GOOGLE/SATELLITE_EMBEDDING/V1/ANNUAL",
+      "access_url": "https://developers.google.com/earth-engine/datasets/catalog/GOOGLE_SATELLITE_EMBEDDING_V1_ANNUAL"
+    },
+    {
+      "id": "google-gem15-v1",
+      "title": "GEM-15: Near-Global Surface and Terrain Elevation Models (15m), experimental",
+      "publisher": "Google Research",
+      "category": "terrain",
+      "identifier": "projects/climate-and-sustainability/assets/gem-15_v1",
+      "access_url": "https://developers.google.com/earth-engine/datasets/catalog/projects_climate-and-sustainability_assets_gem-15_v1"
+    },
+    {
+      "id": "gsi-dem",
+      "title": "基盤地図情報・数値標高モデル（DEM）",
+      "publisher": "国土地理院",
+      "category": "terrain",
+      "identifier": null,
+      "access_url": "https://service.gsi.go.jp/kiban/app/map/"
+    },
+    {
+      "id": "gsi-fgd",
+      "title": "基盤地図情報（基本項目）",
+      "publisher": "国土地理院",
+      "category": "administrative",
+      "identifier": null,
+      "access_url": "https://service.gsi.go.jp/kiban/app/map/"
+    },
+    {
+      "id": "japan-hospital-report",
+      "title": "病院報告（Hospital report）",
+      "publisher": "厚生労働省",
+      "category": "health",
+      "identifier": null,
+      "access_url": "https://www.e-stat.go.jp/stat-search/files?tstat=000001030749"
+    },
+    {
+      "id": "japan-medical-facility",
+      "title": "医療施設調査（Medical institutions survey）",
+      "publisher": "厚生労働省",
+      "category": "health",
+      "identifier": null,
+      "access_url": "https://www.e-stat.go.jp/stat-search/files?bunya_l=15&layout=dataset"
+    },
+    {
+      "id": "japan-vital-flash",
+      "title": "人口動態統計速報（Vital Statistics preliminary release）",
+      "publisher": "厚生労働省",
+      "category": "health",
+      "identifier": null,
+      "access_url": "https://www.mhlw.go.jp/toukei/saikin/"
+    },
+    {
+      "id": "japan-vital-monthly",
+      "title": "人口動態統計月報（概数）",
+      "publisher": "厚生労働省",
+      "category": "health",
+      "identifier": null,
+      "access_url": "https://www.mhlw.go.jp/toukei/saikin/"
+    },
+    {
+      "id": "jp-pop-estimates",
+      "title": "人口推計（各月1日現在人口）",
+      "publisher": "総務省統計局",
+      "category": "population",
+      "identifier": null,
+      "access_url": "https://www.stat.go.jp/data/jinsui/8.html"
+    },
+    {
+      "id": "jrc-forest2020-v4",
+      "title": "EC JRC global map of forest cover 2020, V4",
+      "publisher": "European Commission JRC",
+      "category": "vegetation",
+      "identifier": "JRC/GFC2020/V4",
+      "access_url": "https://developers.google.com/earth-engine/datasets/catalog/JRC_GFC2020_V4"
+    },
+    {
+      "id": "lsa-saf-endvi",
+      "title": "EPS Normalized Difference Vegetation Index (ENDVI)",
+      "publisher": "EUMETSAT LSA SAF",
+      "category": "vegetation",
+      "identifier": "ENDVI",
+      "access_url": "https://lsa-saf.eumetsat.int/en/news/notifications/"
+    },
+    {
+      "id": "miyagi-pop-estimate",
+      "title": "宮城県推計人口（月報）",
+      "publisher": "宮城県統計課",
+      "category": "population",
+      "identifier": null,
+      "access_url": "https://www.pref.miyagi.jp/soshiki/toukei/suikei-top.html"
+    },
+    {
+      "id": "miyagi-resident-register",
+      "title": "住民基本台帳人口及び世帯数（月報）",
+      "publisher": "宮城県統計課",
+      "category": "population",
+      "identifier": null,
+      "access_url": "https://www.pref.miyagi.jp/soshiki/toukei/juki-tsuki.html"
+    },
+    {
+      "id": "nsidc-bedmachine-greenland-v7",
+      "title": "IceBridge BedMachine Greenland, Version 7",
+      "publisher": "NASA / NSIDC DAAC (Morlighem et al.)",
+      "category": "terrain",
+      "identifier": "10.5067/7U2049INNRMP",
+      "access_url": "https://nsidc.org/data/idbmg4/versions/7"
+    },
+    {
+      "id": "nsidc-viirs-snow-nrt-v1",
+      "title": "Near Real-Time VIIRS/JPSS-1 L3 Global Daily Snow Cover, Grain Size & Dust Radiative Forcing, V1",
+      "publisher": "NASA / NSIDC DAAC",
+      "category": "water",
+      "identifier": "10.5067/1M2W6PZRN4VD",
+      "access_url": "https://doi.org/10.5067/1M2W6PZRN4VD"
+    },
+    {
+      "id": "plateau-models",
+      "title": "PLATEAU 3D City Models",
+      "publisher": "国土交通省",
+      "category": "urban",
+      "identifier": null,
+      "access_url": "https://www.mlit.go.jp/plateau/open-data/"
+    },
+    {
+      "id": "sentinel5p-l2",
+      "title": "Copernicus Sentinel-5P TROPOMI Level-2 atmospheric products",
+      "publisher": "ESA / Copernicus",
+      "category": "air",
+      "identifier": null,
+      "access_url": "https://dataspace.copernicus.eu/"
+    },
+    {
+      "id": "smap-level4",
+      "title": "SMAP Level-4 Soil Moisture Products",
+      "publisher": "NASA / NSIDC DAAC",
+      "category": "soil",
+      "identifier": null,
+      "access_url": "https://nsidc.org/data/user-resources/data-announcements"
+    },
+    {
+      "id": "smap-smos-soil-moisture-v2",
+      "title": "SMOS-Based SMAP L2 and SMAP/SMOS L3 Soil Moisture, Version 2",
+      "publisher": "NASA / NSIDC DAAC",
+      "category": "soil",
+      "identifier": null,
+      "access_url": "https://nsidc.org/data/data-programs/nsidc-daac/data-updates"
+    },
+    {
+      "id": "worldpop-r2025a-100m",
+      "title": "WorldPop Global Project Population Data (R2025A): Estimated Residential Population",
+      "publisher": "WorldPop",
+      "category": "population",
+      "identifier": "WorldPop/GP/100m/R2025A/v1/pop",
+      "access_url": "https://developers.google.com/earth-engine/datasets/catalog/WorldPop_GP_100m_R2025A_v1_pop"
+    }
+  ],
+  "event_ids": [
+    "biopama-oil-palm-v12--2026-10-21--catalog_added",
+    "copernicus-dem--2026-10-26--access_update",
+    "copernicus-protected2021--2026-11-06--new_dataset",
+    "egms-basic--2026-11-04--data_update",
+    "eobs--2026-10-15--data_update",
+    "eobs--2026-10-29--new_version",
+    "eobs--2026-11-12--data_update",
+    "google-gem15-v1--2026-10-13--catalog_added",
+    "gsi-dem--2026-10-07--correction",
+    "gsi-fgd--2026-10-30--data_update",
+    "japan-hospital-report--2026-11-06--data_update",
+    "japan-medical-facility--2026-10-30--data_update",
+    "japan-medical-facility--2026-11-10--data_update",
+    "japan-vital-flash--2026-10-23--data_update",
+    "japan-vital-flash--2026-11-24--data_update",
+    "japan-vital-monthly--2026-11-04--data_update",
+    "jp-pop-estimates--2026-10-20--data_update",
+    "jp-pop-estimates--2026-11-20--data_update",
+    "jrc-forest2020-v4--2026-10-13--catalog_added",
+    "lsa-saf-endvi--2026-10-15--format_update",
+    "miyagi-pop-estimate--2026-10-30--data_update",
+    "miyagi-resident-register--2026-10-30--data_update",
+    "nsidc-bedmachine-greenland-v7--2026-10-15--new_version",
+    "nsidc-viirs-snow-nrt-v1--2026-10-20--new_dataset",
+    "sentinel5p-l2--2026-11-11--new_version",
+    "smap-level4--2026-10-23--correction",
+    "smap-smos-soil-moisture-v2--2026-10-19--data_update",
+    "worldpop-r2025a-100m--2026-10-27--catalog_added"
+  ],
+  "run_ids": [
+    "initialize-2026-11-26"
+  ]
+}

@@ -1,0 +1,1751 @@
+{
+  "schema_version": 1,
+  "name": "GeoData Watch",
+  "epoch": "2026-10-01",
+  "backfill_end": "2026-11-26",
+  "updated_at": "2026-11-26T21:54+09:00",
+  "categories": [
+    {
+      "id": "imagery",
+      "en": "Satellite & aerial imagery",
+      "ja": "衛星・航空・ドローン"
+    },
+    {
+      "id": "terrain",
+      "en": "Terrain & elevation",
+      "ja": "地形・標高"
+    },
+    {
+      "id": "vegetation",
+      "en": "Vegetation & land use",
+      "ja": "植生・土地利用"
+    },
+    {
+      "id": "climate",
+      "en": "Climate & weather",
+      "ja": "気候・気象"
+    },
+    {
+      "id": "air",
+      "en": "Air quality & atmosphere",
+      "ja": "大気質・エアロゾル"
+    },
+    {
+      "id": "water",
+      "en": "Water, oceans & cryosphere",
+      "ja": "水文・海洋・雪氷"
+    },
+    {
+      "id": "soil",
+      "en": "Soil, geology & chemistry",
+      "ja": "土壌・地質・化学"
+    },
+    {
+      "id": "ecology",
+      "en": "Biodiversity & ecosystems",
+      "ja": "生物多様性・生態系"
+    },
+    {
+      "id": "urban",
+      "en": "Built environment & mobility",
+      "ja": "都市環境・交通・生活圏"
+    },
+    {
+      "id": "hazards",
+      "en": "Disasters & environmental risk",
+      "ja": "災害・環境リスク"
+    },
+    {
+      "id": "population",
+      "en": "Population & households",
+      "ja": "人口・世帯"
+    },
+    {
+      "id": "health",
+      "en": "Health & mortality",
+      "ja": "健康・疫学・死亡"
+    },
+    {
+      "id": "socioeconomic",
+      "en": "Socioeconomic context",
+      "ja": "社会経済・社会環境"
+    },
+    {
+      "id": "administrative",
+      "en": "Boundaries & geocoding",
+      "ja": "行政界・地域コード"
+    },
+    {
+      "id": "geoai",
+      "en": "GeoAI & derived features",
+      "ja": "GeoAI・派生特徴量"
+    }
+  ],
+  "sources": [
+    {
+      "id": "gee",
+      "name": "Google Earth Engine Data Catalog",
+      "scope": "Global",
+      "url": "https://developers.google.com/earth-engine/docs/data-catalog/release-notes",
+      "kind": "Release notes",
+      "topics": [
+        "terrain",
+        "vegetation",
+        "population",
+        "geoai",
+        "imagery",
+        "climate"
+      ],
+      "status": "checked",
+      "last_checked_at": "2026-11-26T21:54+09:00"
+    },
+    {
+      "id": "nsidc",
+      "name": "NASA / NSIDC DAAC",
+      "scope": "Global",
+      "url": "https://nsidc.org/data/user-resources/data-announcements",
+      "kind": "Data announcements",
+      "topics": [
+        "water",
+        "terrain",
+        "climate",
+        "soil"
+      ],
+      "status": "checked",
+      "last_checked_at": "2026-11-26T21:54+09:00"
+    },
+    {
+      "id": "eumetsat",
+      "name": "EUMETSAT LSA SAF",
+      "scope": "Global",
+      "url": "https://lsa-saf.eumetsat.int/en/news/notifications/",
+      "kind": "Notifications",
+      "topics": [
+        "vegetation",
+        "climate"
+      ],
+      "status": "checked",
+      "last_checked_at": "2026-11-26T21:54+09:00"
+    },
+    {
+      "id": "clms",
+      "name": "Copernicus Land Monitoring Service",
+      "scope": "Europe / Global",
+      "url": "https://land.copernicus.eu/en/news",
+      "kind": "News",
+      "topics": [
+        "vegetation",
+        "ecology",
+        "hazards",
+        "urban"
+      ],
+      "status": "checked",
+      "last_checked_at": "2026-11-26T21:54+09:00"
+    },
+    {
+      "id": "cdse",
+      "name": "Copernicus Data Space Ecosystem",
+      "scope": "Global",
+      "url": "https://dataspace.copernicus.eu/news",
+      "kind": "News",
+      "topics": [
+        "imagery",
+        "terrain",
+        "air"
+      ],
+      "status": "checked",
+      "last_checked_at": "2026-11-26T21:54+09:00"
+    },
+    {
+      "id": "sentinel",
+      "name": "ESA Sentinel Online",
+      "scope": "Global",
+      "url": "https://sentinels.copernicus.eu/",
+      "kind": "Product announcements",
+      "topics": [
+        "imagery",
+        "air",
+        "water"
+      ],
+      "status": "checked",
+      "last_checked_at": "2026-11-26T21:54+09:00"
+    },
+    {
+      "id": "eobs",
+      "name": "Copernicus / ECA&D E-OBS",
+      "scope": "Europe",
+      "url": "https://surfobs.climate.copernicus.eu/dataaccess/index.php",
+      "kind": "Data access / news",
+      "topics": [
+        "climate"
+      ],
+      "status": "checked",
+      "last_checked_at": "2026-11-26T21:54+09:00"
+    },
+    {
+      "id": "gsi",
+      "name": "Geospatial Information Authority of Japan (GSI)",
+      "scope": "Japan",
+      "url": "https://service.gsi.go.jp/kiban/app/newslist/",
+      "kind": "Updates",
+      "topics": [
+        "terrain",
+        "administrative",
+        "imagery"
+      ],
+      "status": "checked",
+      "last_checked_at": "2026-11-26T21:54+09:00"
+    },
+    {
+      "id": "estat",
+      "name": "e-Stat Japan",
+      "scope": "Japan",
+      "url": "https://www.e-stat.go.jp/",
+      "kind": "Statistics catalog",
+      "topics": [
+        "population",
+        "health",
+        "socioeconomic",
+        "administrative"
+      ],
+      "status": "checked",
+      "last_checked_at": "2026-11-26T21:54+09:00"
+    },
+    {
+      "id": "statjp",
+      "name": "Statistics Bureau of Japan",
+      "scope": "Japan",
+      "url": "https://www.stat.go.jp/data/jinsui/index.html",
+      "kind": "Statistics releases",
+      "topics": [
+        "population",
+        "socioeconomic"
+      ],
+      "status": "checked",
+      "last_checked_at": "2026-11-26T21:54+09:00"
+    },
+    {
+      "id": "mhlw",
+      "name": "Ministry of Health, Labour and Welfare (MHLW)",
+      "scope": "Japan",
+      "url": "https://www.mhlw.go.jp/toukei/saikin/",
+      "kind": "Statistics releases",
+      "topics": [
+        "health",
+        "population"
+      ],
+      "status": "checked",
+      "last_checked_at": "2026-11-26T21:54+09:00"
+    },
+    {
+      "id": "miyagi",
+      "name": "Miyagi Prefecture Statistics",
+      "scope": "Miyagi / Tohoku",
+      "url": "https://www.pref.miyagi.jp/life/8/42/index.html",
+      "kind": "Official statistics",
+      "topics": [
+        "population",
+        "health",
+        "socioeconomic"
+      ],
+      "status": "checked",
+      "last_checked_at": "2026-11-26T21:54+09:00"
+    },
+    {
+      "id": "mlit",
+      "name": "MLIT national geospatial information",
+      "scope": "Japan",
+      "url": "https://www.mlit.go.jp/kokudoseisaku/kokudojoho.html",
+      "kind": "Official news",
+      "topics": [
+        "urban",
+        "administrative",
+        "hazards"
+      ],
+      "status": "checked",
+      "last_checked_at": "2026-11-26T21:54+09:00"
+    },
+    {
+      "id": "sourcecoop",
+      "name": "Source Cooperative",
+      "scope": "Global",
+      "url": "https://source.coop/products",
+      "kind": "Dataset catalog",
+      "topics": [
+        "imagery",
+        "vegetation",
+        "population",
+        "water"
+      ],
+      "status": "checked",
+      "last_checked_at": "2026-11-26T21:54+09:00"
+    },
+    {
+      "id": "plateau",
+      "name": "Project PLATEAU",
+      "scope": "Japan",
+      "url": "https://www.mlit.go.jp/plateau/open-data/",
+      "kind": "3D city models",
+      "topics": [
+        "urban",
+        "terrain"
+      ],
+      "status": "checked",
+      "last_checked_at": "2026-11-26T21:54+09:00"
+    },
+    {
+      "id": "digitaljp",
+      "name": "Digital Agency / e-Gov data portal",
+      "scope": "Japan",
+      "url": "https://www.digital.go.jp/resources/open_data",
+      "kind": "Open data portal",
+      "topics": [
+        "administrative",
+        "urban",
+        "health"
+      ],
+      "status": "checked",
+      "last_checked_at": "2026-11-26T21:54+09:00"
+    },
+    {
+      "id": "gspatial",
+      "name": "G-Spatial Information Center",
+      "scope": "Japan",
+      "url": "https://www.geospatial.jp/",
+      "kind": "Data catalog",
+      "topics": [
+        "imagery",
+        "terrain",
+        "urban",
+        "hazards"
+      ],
+      "status": "planned",
+      "last_checked_at": null
+    },
+    {
+      "id": "sendai",
+      "name": "Sendai City open data",
+      "scope": "Miyagi / Tohoku",
+      "url": "https://www.city.sendai.jp/",
+      "kind": "Municipal data",
+      "topics": [
+        "urban",
+        "population",
+        "health",
+        "imagery"
+      ],
+      "status": "planned",
+      "last_checked_at": null
+    },
+    {
+      "id": "jaxa",
+      "name": "JAXA Earth Observation",
+      "scope": "Japan / Global",
+      "url": "https://earth.jaxa.jp/",
+      "kind": "EO data/news",
+      "topics": [
+        "imagery",
+        "water",
+        "climate"
+      ],
+      "status": "planned",
+      "last_checked_at": null
+    },
+    {
+      "id": "jma",
+      "name": "Japan Meteorological Agency",
+      "scope": "Japan",
+      "url": "https://www.jma.go.jp/",
+      "kind": "Observations",
+      "topics": [
+        "climate",
+        "hazards"
+      ],
+      "status": "planned",
+      "last_checked_at": null
+    },
+    {
+      "id": "nies",
+      "name": "National Institute for Environmental Studies",
+      "scope": "Japan",
+      "url": "https://www.nies.go.jp/",
+      "kind": "Environment data",
+      "topics": [
+        "air",
+        "climate",
+        "ecology"
+      ],
+      "status": "planned",
+      "last_checked_at": null
+    },
+    {
+      "id": "nasa",
+      "name": "NASA Earthdata",
+      "scope": "Global",
+      "url": "https://www.earthdata.nasa.gov/",
+      "kind": "Collections & news",
+      "topics": [
+        "imagery",
+        "air",
+        "water",
+        "climate"
+      ],
+      "status": "checked",
+      "last_checked_at": "2026-11-26T21:54+09:00"
+    },
+    {
+      "id": "usgs",
+      "name": "USGS Data & Publications",
+      "scope": "Global / USA",
+      "url": "https://www.usgs.gov/",
+      "kind": "Data releases",
+      "topics": [
+        "terrain",
+        "imagery",
+        "soil",
+        "water"
+      ],
+      "status": "checked",
+      "last_checked_at": "2026-11-26T21:54+09:00"
+    },
+    {
+      "id": "noaa",
+      "name": "NOAA NCEI",
+      "scope": "Global",
+      "url": "https://www.ncei.noaa.gov/",
+      "kind": "Data catalog",
+      "topics": [
+        "climate",
+        "air",
+        "water"
+      ],
+      "status": "planned",
+      "last_checked_at": null
+    },
+    {
+      "id": "cds",
+      "name": "Copernicus Climate Data Store",
+      "scope": "Global",
+      "url": "https://cds.climate.copernicus.eu/",
+      "kind": "Data catalog",
+      "topics": [
+        "climate",
+        "water",
+        "air"
+      ],
+      "status": "planned",
+      "last_checked_at": null
+    },
+    {
+      "id": "ads",
+      "name": "Copernicus Atmosphere Data Store",
+      "scope": "Global",
+      "url": "https://ads.atmosphere.copernicus.eu/",
+      "kind": "Data catalog",
+      "topics": [
+        "air",
+        "climate"
+      ],
+      "status": "planned",
+      "last_checked_at": null
+    },
+    {
+      "id": "worldpop",
+      "name": "WorldPop",
+      "scope": "Global",
+      "url": "https://www.worldpop.org/",
+      "kind": "Datasets",
+      "topics": [
+        "population"
+      ],
+      "status": "planned",
+      "last_checked_at": null
+    },
+    {
+      "id": "who",
+      "name": "WHO Global Health Observatory",
+      "scope": "Global",
+      "url": "https://www.who.int/data/gho",
+      "kind": "Health statistics",
+      "topics": [
+        "health",
+        "population"
+      ],
+      "status": "planned",
+      "last_checked_at": null
+    },
+    {
+      "id": "worldbank",
+      "name": "World Bank Open Data",
+      "scope": "Global",
+      "url": "https://data.worldbank.org/",
+      "kind": "Indicators",
+      "topics": [
+        "socioeconomic",
+        "population",
+        "health"
+      ],
+      "status": "planned",
+      "last_checked_at": null
+    },
+    {
+      "id": "un",
+      "name": "UN Data",
+      "scope": "Global",
+      "url": "https://data.un.org/",
+      "kind": "Statistics",
+      "topics": [
+        "population",
+        "health",
+        "socioeconomic"
+      ],
+      "status": "planned",
+      "last_checked_at": null
+    },
+    {
+      "id": "oecd",
+      "name": "OECD Data Explorer",
+      "scope": "Global",
+      "url": "https://data-explorer.oecd.org/",
+      "kind": "Statistics",
+      "topics": [
+        "health",
+        "socioeconomic"
+      ],
+      "status": "planned",
+      "last_checked_at": null
+    },
+    {
+      "id": "gbif",
+      "name": "GBIF",
+      "scope": "Global",
+      "url": "https://www.gbif.org/",
+      "kind": "Biodiversity data",
+      "topics": [
+        "ecology"
+      ],
+      "status": "planned",
+      "last_checked_at": null
+    },
+    {
+      "id": "soilgrids",
+      "name": "ISRIC SoilGrids",
+      "scope": "Global",
+      "url": "https://soilgrids.org/",
+      "kind": "Soil catalog",
+      "topics": [
+        "soil"
+      ],
+      "status": "planned",
+      "last_checked_at": null
+    },
+    {
+      "id": "datacite",
+      "name": "DataCite Commons",
+      "scope": "Global",
+      "url": "https://commons.datacite.org/",
+      "kind": "DOI discovery",
+      "topics": [
+        "geoai",
+        "soil",
+        "ecology",
+        "health",
+        "imagery"
+      ],
+      "status": "planned",
+      "last_checked_at": null
+    },
+    {
+      "id": "zenodo",
+      "name": "Zenodo",
+      "scope": "Global",
+      "url": "https://zenodo.org/",
+      "kind": "Research data",
+      "topics": [
+        "geoai",
+        "imagery",
+        "soil",
+        "ecology",
+        "health"
+      ],
+      "status": "planned",
+      "last_checked_at": null
+    },
+    {
+      "id": "stac",
+      "name": "Microsoft Planetary Computer Data Catalog",
+      "scope": "Global",
+      "url": "https://planetarycomputer.microsoft.com/catalog",
+      "kind": "STAC collections",
+      "topics": [
+        "imagery",
+        "climate",
+        "vegetation",
+        "terrain"
+      ],
+      "status": "planned",
+      "last_checked_at": null
+    },
+    {
+      "id": "geoportal",
+      "name": "GEO",
+      "scope": "Global",
+      "url": "https://earthobservations.org/",
+      "kind": "EO community",
+      "topics": [
+        "imagery",
+        "climate",
+        "ecology"
+      ],
+      "status": "planned",
+      "last_checked_at": null
+    }
+  ],
+  "datasets": [
+    {
+      "id": "google-gem15-v1",
+      "title": "GEM-15: Near-Global Surface and Terrain Elevation Models (15m), experimental",
+      "category": "terrain",
+      "publisher": "Google Research",
+      "provider": "Google Earth Engine",
+      "region": "Global",
+      "spatial_coverage": "Near-global",
+      "resolution": "15 m",
+      "temporal_coverage": "Source imagery through 2024",
+      "format": "Raster / Earth Engine",
+      "access_status": "registration",
+      "license": "要確認",
+      "tags": [
+        "DEM",
+        "DTM",
+        "DSM",
+        "optical stereo",
+        "Google",
+        "標高"
+      ],
+      "summary_ja": "光学ステレオ衛星画像から推定した地表・地形標高の実験的な15 m格子。",
+      "use_ja": "標高、傾斜、起伏の共変量候補。実験版の精度に注意。",
+      "access_url": "https://developers.google.com/earth-engine/datasets/catalog/projects_climate-and-sustainability_assets_gem-15_v1",
+      "source_id": "gee",
+      "identifier": "projects/climate-and-sustainability/assets/gem-15_v1",
+      "first_seen_at": "2026-11-26T21:54+09:00",
+      "last_verified_at": "2026-11-26T21:54+09:00",
+      "status": "active"
+    },
+    {
+      "id": "jrc-forest2020-v4",
+      "title": "EC JRC global map of forest cover 2020, V4",
+      "category": "vegetation",
+      "publisher": "European Commission JRC",
+      "provider": "Google Earth Engine",
+      "region": "Global",
+      "spatial_coverage": "Global",
+      "resolution": "10 m",
+      "temporal_coverage": "2020",
+      "format": "Raster / Earth Engine",
+      "access_status": "registration",
+      "license": "要確認",
+      "tags": [
+        "forest",
+        "land cover",
+        "green space",
+        "緑地"
+      ],
+      "summary_ja": "2020年の森林の有無を表す全球地図。",
+      "use_ja": "森林面積割合や緑地曝露。樹冠高とは別の指標。",
+      "access_url": "https://developers.google.com/earth-engine/datasets/catalog/JRC_GFC2020_V4",
+      "source_id": "gee",
+      "identifier": "JRC/GFC2020/V4",
+      "first_seen_at": "2026-11-26T21:54+09:00",
+      "last_verified_at": "2026-11-26T21:54+09:00",
+      "status": "active"
+    },
+    {
+      "id": "biopama-oil-palm-v12",
+      "title": "Global Oil Palm Extent and Planting Year (1990–2021) v1.2",
+      "category": "vegetation",
+      "publisher": "BIOPAMA Programme",
+      "provider": "Google Earth Engine",
+      "region": "Global",
+      "spatial_coverage": "Tropical/subtropical oil-palm regions",
+      "resolution": "10 m extent; 30 m planting year",
+      "temporal_coverage": "1990–2021",
+      "format": "Raster",
+      "access_status": "registration",
+      "license": "要確認",
+      "tags": [
+        "agriculture",
+        "land use",
+        "plantations"
+      ],
+      "summary_ja": "アブラヤシ栽培分布と植栽年。",
+      "use_ja": "農地・土地利用変化の背景評価。",
+      "access_url": "https://developers.google.com/earth-engine/datasets/catalog/BIOPAMA_GlobalOilPalm_v1_2",
+      "source_id": "gee",
+      "identifier": "BIOPAMA/GlobalOilPalm/v1_2",
+      "first_seen_at": "2026-11-26T21:54+09:00",
+      "last_verified_at": "2026-11-26T21:54+09:00",
+      "status": "active"
+    },
+    {
+      "id": "worldpop-r2025a-100m",
+      "title": "WorldPop Global Project Population Data (R2025A): Estimated Residential Population",
+      "category": "population",
+      "publisher": "WorldPop",
+      "provider": "Google Earth Engine",
+      "region": "Global",
+      "spatial_coverage": "Global",
+      "resolution": "100 m",
+      "temporal_coverage": "R2025A; 要確認",
+      "format": "Raster",
+      "access_status": "registration",
+      "license": "CC BY 4.0",
+      "tags": [
+        "population",
+        "population density",
+        "mesh",
+        "denominator",
+        "人口密度"
+      ],
+      "summary_ja": "100 mの居住人口推定格子。",
+      "use_ja": "集計解析の分母、人口密度、バッファ人口推定。モデル推定である点に注意。",
+      "access_url": "https://developers.google.com/earth-engine/datasets/catalog/WorldPop_GP_100m_R2025A_v1_pop",
+      "source_id": "gee",
+      "identifier": "WorldPop/GP/100m/R2025A/v1/pop",
+      "first_seen_at": "2026-11-26T21:54+09:00",
+      "last_verified_at": "2026-11-26T21:54+09:00",
+      "status": "active"
+    },
+    {
+      "id": "nsidc-bedmachine-greenland-v7",
+      "title": "IceBridge BedMachine Greenland, Version 7",
+      "category": "terrain",
+      "publisher": "NASA / NSIDC DAAC (Morlighem et al.)",
+      "provider": "NSIDC",
+      "region": "Other",
+      "spatial_coverage": "Greenland",
+      "resolution": "要確認",
+      "temporal_coverage": "要確認",
+      "format": "Dataset / DOI",
+      "access_status": "public_metadata",
+      "license": "要確認",
+      "tags": [
+        "ice sheet",
+        "bed topography",
+        "bathymetry",
+        "elevation"
+      ],
+      "summary_ja": "グリーンランド氷床基盤地形、海底地形、表面標高・氷厚。",
+      "use_ja": "極域地形・水文・気候変化の背景把握。",
+      "access_url": "https://nsidc.org/data/idbmg4/versions/7",
+      "source_id": "nsidc",
+      "identifier": "10.5067/7U2049INNRMP",
+      "first_seen_at": "2026-11-26T21:54+09:00",
+      "last_verified_at": "2026-11-26T21:54+09:00",
+      "status": "active"
+    },
+    {
+      "id": "nsidc-viirs-snow-nrt-v1",
+      "title": "Near Real-Time VIIRS/JPSS-1 L3 Global Daily Snow Cover, Grain Size & Dust Radiative Forcing, V1",
+      "category": "water",
+      "publisher": "NASA / NSIDC DAAC",
+      "provider": "NSIDC",
+      "region": "Global",
+      "spatial_coverage": "Global",
+      "resolution": "500 m",
+      "temporal_coverage": "2026-09-01 onwards",
+      "format": "Gridded / DOI",
+      "access_status": "public_metadata",
+      "license": "要確認",
+      "tags": [
+        "snow",
+        "VIIRS",
+        "daily",
+        "dust"
+      ],
+      "summary_ja": "積雪割合、粒径、雪の暗化などの準リアルタイム日次データ。",
+      "use_ja": "積雪と季節性に関連する環境条件。",
+      "access_url": "https://doi.org/10.5067/1M2W6PZRN4VD",
+      "source_id": "nsidc",
+      "identifier": "10.5067/1M2W6PZRN4VD",
+      "first_seen_at": "2026-11-26T21:54+09:00",
+      "last_verified_at": "2026-11-26T21:54+09:00",
+      "status": "active"
+    },
+    {
+      "id": "smap-smos-soil-moisture-v2",
+      "title": "SMOS-Based SMAP L2 and SMAP/SMOS L3 Soil Moisture, Version 2",
+      "category": "soil",
+      "publisher": "NASA / NSIDC DAAC",
+      "provider": "NSIDC",
+      "region": "Global",
+      "spatial_coverage": "Global",
+      "resolution": "9 km (L2); L3 verify",
+      "temporal_coverage": "Through 2026-10-09 at update",
+      "format": "Gridded",
+      "access_status": "public_metadata",
+      "license": "要確認",
+      "tags": [
+        "soil moisture",
+        "SMAP",
+        "SMOS",
+        "microwave",
+        "土壌水分"
+      ],
+      "summary_ja": "SMAPとSMOSに基づく土壌水分データ。L2・L3は別製品。",
+      "use_ja": "湿潤度・干ばつの粗解像度指標。",
+      "access_url": "https://nsidc.org/data/data-programs/nsidc-daac/data-updates",
+      "source_id": "nsidc",
+      "identifier": null,
+      "first_seen_at": "2026-11-26T21:54+09:00",
+      "last_verified_at": "2026-11-26T21:54+09:00",
+      "status": "active"
+    },
+    {
+      "id": "smap-level4",
+      "title": "SMAP Level-4 Soil Moisture Products",
+      "category": "soil",
+      "publisher": "NASA / NSIDC DAAC",
+      "provider": "NSIDC",
+      "region": "Global",
+      "spatial_coverage": "Global",
+      "resolution": "要確認",
+      "temporal_coverage": "Reprocessing from 2023-08-01",
+      "format": "Gridded",
+      "access_status": "public_metadata",
+      "license": "要確認",
+      "tags": [
+        "soil moisture",
+        "SMAP",
+        "reprocessing"
+      ],
+      "summary_ja": "L4のマイナーバージョン更新。",
+      "use_ja": "土壌水分の時系列解析。再処理版の混在に注意。",
+      "access_url": "https://nsidc.org/data/user-resources/data-announcements",
+      "source_id": "nsidc",
+      "identifier": null,
+      "first_seen_at": "2026-11-26T21:54+09:00",
+      "last_verified_at": "2026-11-26T21:54+09:00",
+      "status": "active"
+    },
+    {
+      "id": "lsa-saf-endvi",
+      "title": "EPS Normalized Difference Vegetation Index (ENDVI)",
+      "category": "vegetation",
+      "publisher": "EUMETSAT LSA SAF",
+      "provider": "LSA SAF",
+      "region": "Global",
+      "spatial_coverage": "要確認",
+      "resolution": "要確認",
+      "temporal_coverage": "2007 onwards / NRT",
+      "format": "NetCDF / OPeNDAP",
+      "access_status": "public_metadata",
+      "license": "要確認",
+      "tags": [
+        "NDVI",
+        "vegetation",
+        "NetCDF",
+        "緑度"
+      ],
+      "summary_ja": "既存ENDVIにNetCDFの配布形式を追加。",
+      "use_ja": "緑度の長期時系列。形式変更と値の変更を区別。",
+      "access_url": "https://lsa-saf.eumetsat.int/en/news/notifications/",
+      "source_id": "eumetsat",
+      "identifier": "ENDVI",
+      "first_seen_at": "2026-11-26T21:54+09:00",
+      "last_verified_at": "2026-11-26T21:54+09:00",
+      "status": "active"
+    },
+    {
+      "id": "eobs",
+      "title": "E-OBS gridded daily climate observations",
+      "category": "climate",
+      "publisher": "ECA&D / Copernicus",
+      "provider": "E-OBS Data access",
+      "region": "Europe",
+      "spatial_coverage": "Europe",
+      "resolution": "複数格子・要確認",
+      "temporal_coverage": "Long-term / ongoing",
+      "format": "NetCDF",
+      "access_status": "restricted",
+      "license": "非商用研究・教育に限定（公式規約）",
+      "tags": [
+        "temperature",
+        "precipitation",
+        "weather",
+        "気温",
+        "降水量"
+      ],
+      "summary_ja": "欧州の観測に基づく気温・降水等の格子データ。",
+      "use_ja": "欧州での気象曝露。利用条件を確認。",
+      "access_url": "https://surfobs.climate.copernicus.eu/dataaccess/access_eobs.php",
+      "source_id": "eobs",
+      "identifier": null,
+      "first_seen_at": "2026-11-26T21:54+09:00",
+      "last_verified_at": "2026-11-26T21:54+09:00",
+      "status": "active"
+    },
+    {
+      "id": "gsi-dem",
+      "title": "基盤地図情報・数値標高モデル（DEM）",
+      "category": "terrain",
+      "publisher": "国土地理院",
+      "provider": "基盤地図情報ダウンロードサービス",
+      "region": "Japan",
+      "spatial_coverage": "全国・製品別",
+      "resolution": "1 m / 5 m / 10 m",
+      "temporal_coverage": "区画による",
+      "format": "GML / ZIP",
+      "access_status": "registration",
+      "license": "測量法・利用条件確認",
+      "tags": [
+        "DEM",
+        "LiDAR",
+        "標高",
+        "地形",
+        "Japan"
+      ],
+      "summary_ja": "航空レーザ等に基づく数値標高モデル。",
+      "use_ja": "地点周辺の標高、傾斜、地形。",
+      "access_url": "https://service.gsi.go.jp/kiban/app/map/",
+      "source_id": "gsi",
+      "identifier": null,
+      "first_seen_at": "2026-11-26T21:54+09:00",
+      "last_verified_at": "2026-11-26T21:54+09:00",
+      "status": "active"
+    },
+    {
+      "id": "gsi-fgd",
+      "title": "基盤地図情報（基本項目）",
+      "category": "administrative",
+      "publisher": "国土地理院",
+      "provider": "基盤地図情報ダウンロードサービス",
+      "region": "Japan",
+      "spatial_coverage": "Japan",
+      "resolution": "項目依存",
+      "temporal_coverage": "最新版・要確認",
+      "format": "GML / ZIP",
+      "access_status": "registration",
+      "license": "測量法・利用条件確認",
+      "tags": [
+        "base map",
+        "boundary",
+        "GIS",
+        "Japan"
+      ],
+      "summary_ja": "空間解析の基盤となる基本地図情報。",
+      "use_ja": "集計区域とGIS基盤。",
+      "access_url": "https://service.gsi.go.jp/kiban/app/map/",
+      "source_id": "gsi",
+      "identifier": null,
+      "first_seen_at": "2026-11-26T21:54+09:00",
+      "last_verified_at": "2026-11-26T21:54+09:00",
+      "status": "active"
+    },
+    {
+      "id": "jp-pop-estimates",
+      "title": "人口推計（各月1日現在人口）",
+      "category": "population",
+      "publisher": "総務省統計局",
+      "provider": "e-Stat",
+      "region": "Japan",
+      "spatial_coverage": "Japan; table-dependent",
+      "resolution": "統計表単位",
+      "temporal_coverage": "Monthly",
+      "format": "Excel / database",
+      "access_status": "public",
+      "license": "掲載元確認",
+      "tags": [
+        "人口",
+        "年齢",
+        "性別",
+        "population",
+        "denominator"
+      ],
+      "summary_ja": "年齢階級・男女別人口等。",
+      "use_ja": "年齢調整、人口分母と経時的背景。",
+      "access_url": "https://www.stat.go.jp/data/jinsui/8.html",
+      "source_id": "statjp",
+      "identifier": null,
+      "first_seen_at": "2026-11-26T21:54+09:00",
+      "last_verified_at": "2026-11-26T21:54+09:00",
+      "status": "active"
+    },
+    {
+      "id": "miyagi-pop-estimate",
+      "title": "宮城県推計人口（月報）",
+      "category": "population",
+      "publisher": "宮城県統計課",
+      "provider": "宮城県公式サイト",
+      "region": "Miyagi / Tohoku",
+      "spatial_coverage": "宮城県・市町村",
+      "resolution": "市町村",
+      "temporal_coverage": "Monthly",
+      "format": "Excel / PDF",
+      "access_status": "public",
+      "license": "掲載元確認",
+      "tags": [
+        "Miyagi",
+        "Tohoku",
+        "人口",
+        "municipality",
+        "自然増減",
+        "社会増減"
+      ],
+      "summary_ja": "市町村の推計人口、自然・社会増減。",
+      "use_ja": "宮城県の環境・健康情報との地域別背景人口の突合。",
+      "access_url": "https://www.pref.miyagi.jp/soshiki/toukei/suikei-top.html",
+      "source_id": "miyagi",
+      "identifier": null,
+      "first_seen_at": "2026-11-26T21:54+09:00",
+      "last_verified_at": "2026-11-26T21:54+09:00",
+      "status": "active"
+    },
+    {
+      "id": "miyagi-resident-register",
+      "title": "住民基本台帳人口及び世帯数（月報）",
+      "category": "population",
+      "publisher": "宮城県統計課",
+      "provider": "宮城県公式サイト",
+      "region": "Miyagi / Tohoku",
+      "spatial_coverage": "宮城県・市町村",
+      "resolution": "市町村",
+      "temporal_coverage": "Monthly",
+      "format": "Excel / PDF",
+      "access_status": "public",
+      "license": "掲載元確認",
+      "tags": [
+        "Miyagi",
+        "世帯数",
+        "人口",
+        "resident register"
+      ],
+      "summary_ja": "住民基本台帳に基づく市町村別人口・世帯数。",
+      "use_ja": "人口・世帯構成。推計人口と定義が異なる。",
+      "access_url": "https://www.pref.miyagi.jp/soshiki/toukei/juki-tsuki.html",
+      "source_id": "miyagi",
+      "identifier": null,
+      "first_seen_at": "2026-11-26T21:54+09:00",
+      "last_verified_at": "2026-11-26T21:54+09:00",
+      "status": "active"
+    },
+    {
+      "id": "japan-vital-flash",
+      "title": "人口動態統計速報（Vital Statistics preliminary release）",
+      "category": "health",
+      "publisher": "厚生労働省",
+      "provider": "厚労省 / e-Stat",
+      "region": "Japan",
+      "spatial_coverage": "Japan; 集計表依存",
+      "resolution": "集計表単位",
+      "temporal_coverage": "Monthly",
+      "format": "Excel / PDF / e-Stat",
+      "access_status": "public",
+      "license": "掲載元確認",
+      "tags": [
+        "mortality",
+        "出生",
+        "死亡",
+        "婚姻",
+        "人口動態",
+        "Japan"
+      ],
+      "summary_ja": "出生、死亡、婚姻、離婚、死産に関する届出ベース速報集計。",
+      "use_ja": "死亡や出生の時系列。概数・確定数と定義が異なる。",
+      "access_url": "https://www.mhlw.go.jp/toukei/saikin/",
+      "source_id": "mhlw",
+      "identifier": null,
+      "first_seen_at": "2026-11-26T21:54+09:00",
+      "last_verified_at": "2026-11-26T21:54+09:00",
+      "status": "active"
+    },
+    {
+      "id": "japan-vital-monthly",
+      "title": "人口動態統計月報（概数）",
+      "category": "health",
+      "publisher": "厚生労働省",
+      "provider": "厚労省 / e-Stat",
+      "region": "Japan",
+      "spatial_coverage": "Japan; 集計表依存",
+      "resolution": "集計表単位",
+      "temporal_coverage": "Monthly",
+      "format": "Tables / PDF / e-Stat",
+      "access_status": "public",
+      "license": "掲載元確認",
+      "tags": [
+        "mortality",
+        "birth",
+        "death",
+        "死亡",
+        "人口動態"
+      ],
+      "summary_ja": "国内で発生した日本人に関する出生・死亡等の概数。",
+      "use_ja": "死亡等の人口疫学的時系列。速報と区別。",
+      "access_url": "https://www.mhlw.go.jp/toukei/saikin/",
+      "source_id": "mhlw",
+      "identifier": null,
+      "first_seen_at": "2026-11-26T21:54+09:00",
+      "last_verified_at": "2026-11-26T21:54+09:00",
+      "status": "active"
+    },
+    {
+      "id": "japan-medical-facility",
+      "title": "医療施設調査（Medical institutions survey）",
+      "category": "health",
+      "publisher": "厚生労働省",
+      "provider": "e-Stat",
+      "region": "Japan",
+      "spatial_coverage": "全国 / 都道府県",
+      "resolution": "都道府県等（表による）",
+      "temporal_coverage": "Monthly and annual",
+      "format": "CSV / Excel / DB",
+      "access_status": "public",
+      "license": "掲載元確認",
+      "tags": [
+        "healthcare",
+        "hospital",
+        "医療施設",
+        "病床",
+        "accessibility"
+      ],
+      "summary_ja": "医療施設数、病床数等の公表統計。",
+      "use_ja": "地域医療資源の比較、調整変数。",
+      "access_url": "https://www.e-stat.go.jp/stat-search/files?bunya_l=15&layout=dataset",
+      "source_id": "estat",
+      "identifier": null,
+      "first_seen_at": "2026-11-26T21:54+09:00",
+      "last_verified_at": "2026-11-26T21:54+09:00",
+      "status": "active"
+    },
+    {
+      "id": "japan-hospital-report",
+      "title": "病院報告（Hospital report）",
+      "category": "health",
+      "publisher": "厚生労働省",
+      "provider": "e-Stat",
+      "region": "Japan",
+      "spatial_coverage": "Japan; table-dependent",
+      "resolution": "集計表単位",
+      "temporal_coverage": "Monthly",
+      "format": "e-Stat tables",
+      "access_status": "public",
+      "license": "掲載元確認",
+      "tags": [
+        "healthcare",
+        "hospital",
+        "patients",
+        "病院報告"
+      ],
+      "summary_ja": "病院・療養病床を有する診療所の患者利用状況。",
+      "use_ja": "地域医療利用の集計指標。",
+      "access_url": "https://www.e-stat.go.jp/stat-search/files?tstat=000001030749",
+      "source_id": "estat",
+      "identifier": null,
+      "first_seen_at": "2026-11-26T21:54+09:00",
+      "last_verified_at": "2026-11-26T21:54+09:00",
+      "status": "active"
+    },
+    {
+      "id": "copernicus-protected2021",
+      "title": "Copernicus Land Monitoring Service: Protected Areas 2021",
+      "category": "ecology",
+      "publisher": "Copernicus Land Monitoring Service",
+      "provider": "CDSE",
+      "region": "Europe",
+      "spatial_coverage": "EEA32 & UK; Natura 2000 and Emerald sites",
+      "resolution": "High resolution; 要確認",
+      "temporal_coverage": "2021",
+      "format": "Geospatial land use/cover",
+      "access_status": "registration",
+      "license": "要確認",
+      "tags": [
+        "protected areas",
+        "land cover",
+        "biodiversity",
+        "Natura 2000"
+      ],
+      "summary_ja": "保護地域内の土地利用・被覆を分類。",
+      "use_ja": "保護地域・自然環境への接近性と景観評価。",
+      "access_url": "https://land.copernicus.eu/en/news/new-product-release-protected-areas-2021",
+      "source_id": "clms",
+      "identifier": null,
+      "first_seen_at": "2026-11-26T21:54+09:00",
+      "last_verified_at": "2026-11-26T21:54+09:00",
+      "status": "active"
+    },
+    {
+      "id": "egms-basic",
+      "title": "European Ground Motion Service (EGMS): Basic",
+      "category": "hazards",
+      "publisher": "Copernicus Land Monitoring Service",
+      "provider": "EGMS Explorer",
+      "region": "Europe",
+      "spatial_coverage": "Europe",
+      "resolution": "Point/vector; 要確認",
+      "temporal_coverage": "2016 onwards",
+      "format": "Vector / API",
+      "access_status": "registration",
+      "license": "要確認",
+      "tags": [
+        "InSAR",
+        "ground motion",
+        "subsidence",
+        "deformation"
+      ],
+      "summary_ja": "地盤変動の時系列・地理情報。",
+      "use_ja": "地盤沈下・地形変化の背景評価。",
+      "access_url": "https://land.copernicus.eu/en/products/european-ground-motion-service/egms-basic",
+      "source_id": "clms",
+      "identifier": null,
+      "first_seen_at": "2026-11-26T21:54+09:00",
+      "last_verified_at": "2026-11-26T21:54+09:00",
+      "status": "active"
+    },
+    {
+      "id": "copernicus-dem",
+      "title": "Copernicus DEM (2024_1 delivery)",
+      "category": "terrain",
+      "publisher": "Copernicus",
+      "provider": "Copernicus Browser / CDSE",
+      "region": "Global",
+      "spatial_coverage": "Global; product-dependent",
+      "resolution": "GLO-30 / GLO-90 等",
+      "temporal_coverage": "2024_1 delivery",
+      "format": "Raster / view service",
+      "access_status": "registration",
+      "license": "製品の利用条件確認",
+      "tags": [
+        "DEM",
+        "terrain",
+        "Copernicus"
+      ],
+      "summary_ja": "全球標高製品2024_1版。",
+      "use_ja": "標高、起伏、傾斜。",
+      "access_url": "https://dataspace.copernicus.eu/news/2026-10-26-copernicus-dem-view-service-dataset-update",
+      "source_id": "cdse",
+      "identifier": null,
+      "first_seen_at": "2026-11-26T21:54+09:00",
+      "last_verified_at": "2026-11-26T21:54+09:00",
+      "status": "active"
+    },
+    {
+      "id": "sentinel5p-l2",
+      "title": "Copernicus Sentinel-5P TROPOMI Level-2 atmospheric products",
+      "category": "air",
+      "publisher": "ESA / Copernicus",
+      "provider": "CDSE",
+      "region": "Global",
+      "spatial_coverage": "Global",
+      "resolution": "製品別",
+      "temporal_coverage": "Ongoing",
+      "format": "L2 atmospheric products",
+      "access_status": "registration",
+      "license": "Copernicus利用条件確認",
+      "tags": [
+        "NO2",
+        "SO2",
+        "CO",
+        "ozone",
+        "aerosol",
+        "CH4",
+        "HCHO",
+        "TROPOMI"
+      ],
+      "summary_ja": "衛星観測による大気の微量気体・エアロゾル等。",
+      "use_ja": "大気曝露候補。気柱量と地表濃度を区別。",
+      "access_url": "https://dataspace.copernicus.eu/",
+      "source_id": "sentinel",
+      "identifier": null,
+      "first_seen_at": "2026-11-26T21:54+09:00",
+      "last_verified_at": "2026-11-26T21:54+09:00",
+      "status": "active"
+    },
+    {
+      "id": "google-aef-v1",
+      "title": "Google Satellite Embedding V1 — AlphaEarth Foundations",
+      "category": "geoai",
+      "publisher": "Google Earth Engine / Google DeepMind",
+      "provider": "Google Earth Engine",
+      "region": "Global",
+      "spatial_coverage": "Global land",
+      "resolution": "10 m",
+      "temporal_coverage": "2017–2024 (catalog checked)",
+      "format": "Raster / 64-dimensional vectors",
+      "access_status": "registration",
+      "license": "要確認",
+      "tags": [
+        "AlphaEarth",
+        "GeoAI",
+        "embeddings",
+        "annual",
+        "Google"
+      ],
+      "summary_ja": "地球観測情報を10 m格子の年単位64次元埋め込みに統合。",
+      "use_ja": "土地環境の類似性、クラスタリング、空間モデリング。",
+      "access_url": "https://developers.google.com/earth-engine/datasets/catalog/GOOGLE_SATELLITE_EMBEDDING_V1_ANNUAL",
+      "source_id": "gee",
+      "identifier": "GOOGLE/SATELLITE_EMBEDDING/V1/ANNUAL",
+      "first_seen_at": "2026-11-26T21:54+09:00",
+      "last_verified_at": "2026-11-26T21:54+09:00",
+      "status": "reference"
+    },
+    {
+      "id": "gedi-grid-6km",
+      "title": "Gridded GEDI Vegetation Structure Metrics and Biomass Density, 6KM",
+      "category": "vegetation",
+      "publisher": "NASA / LARSE",
+      "provider": "Google Earth Engine",
+      "region": "Global",
+      "spatial_coverage": "Near-global GEDI coverage",
+      "resolution": "6 km",
+      "temporal_coverage": "要確認",
+      "format": "Raster",
+      "access_status": "registration",
+      "license": "Public domain according to catalog",
+      "tags": [
+        "GEDI",
+        "canopy height",
+        "LiDAR",
+        "biomass",
+        "樹冠高"
+      ],
+      "summary_ja": "GEDI由来の樹冠高・樹冠被覆率・垂直構造等。",
+      "use_ja": "緑地の立体構造の広域評価。",
+      "access_url": "https://developers.google.com/earth-engine/datasets/catalog/LARSE_GEDI_GRIDDEDVEG_002_V1_6KM",
+      "source_id": "gee",
+      "identifier": null,
+      "first_seen_at": "2026-11-26T21:54+09:00",
+      "last_verified_at": "2026-11-26T21:54+09:00",
+      "status": "reference"
+    },
+    {
+      "id": "plateau-models",
+      "title": "PLATEAU 3D City Models",
+      "category": "urban",
+      "publisher": "国土交通省",
+      "provider": "Project PLATEAU",
+      "region": "Japan",
+      "spatial_coverage": "整備済都市",
+      "resolution": "LOD/製品別",
+      "temporal_coverage": "都市・年度別",
+      "format": "CityGML and derived formats",
+      "access_status": "public_metadata",
+      "license": "配布先条件確認",
+      "tags": [
+        "PLATEAU",
+        "3D",
+        "buildings",
+        "urban",
+        "Japan"
+      ],
+      "summary_ja": "都市ごとに整備される3D都市モデル公開カタログ。",
+      "use_ja": "建物・都市形状・都市化・生活環境指標。",
+      "access_url": "https://www.mlit.go.jp/plateau/open-data/",
+      "source_id": "plateau",
+      "identifier": null,
+      "first_seen_at": "2026-11-26T21:54+09:00",
+      "last_verified_at": "2026-11-26T21:54+09:00",
+      "status": "reference"
+    },
+    {
+      "id": "ec-jp-census2025",
+      "title": "令和7年国勢調査（2025 Census）",
+      "category": "population",
+      "publisher": "総務省統計局",
+      "provider": "e-Stat",
+      "region": "Japan",
+      "spatial_coverage": "全国・市区町村等",
+      "resolution": "統計表依存",
+      "temporal_coverage": "2025",
+      "format": "Tables / e-Stat",
+      "access_status": "public",
+      "license": "掲載元確認",
+      "tags": [
+        "census",
+        "population",
+        "households",
+        "Japan"
+      ],
+      "summary_ja": "2025年国勢調査の公表結果への入口。",
+      "use_ja": "母集団構成、人口・世帯・社会経済指標。",
+      "access_url": "https://www.stat.go.jp/data/kokusei/2025/kekka.html",
+      "source_id": "statjp",
+      "identifier": null,
+      "first_seen_at": "2026-11-26T21:54+09:00",
+      "last_verified_at": "2026-11-26T21:54+09:00",
+      "status": "reference"
+    }
+  ],
+  "events": [
+    {
+      "id": "gsi-dem--2026-10-07--correction",
+      "dataset_id": "gsi-dem",
+      "date": "2026-10-07",
+      "date_basis": "official_release",
+      "type": "correction",
+      "title": "1m DEM data correction",
+      "summary_ja": "一部の九州の2次メッシュの誤りを修正したデータに差し替え。",
+      "evidence_url": "https://service.gsi.go.jp/kiban/",
+      "observed_at": "2026-11-26T21:54+09:00",
+      "mode": "retrospective"
+    },
+    {
+      "id": "google-gem15-v1--2026-10-13--catalog_added",
+      "dataset_id": "google-gem15-v1",
+      "date": "2026-10-13",
+      "date_basis": "catalog_entry",
+      "type": "catalog_added",
+      "title": "GEM-15 added to Earth Engine",
+      "summary_ja": "GEEへの追加日であり初回公開日とは区別。",
+      "evidence_url": "https://developers.google.com/earth-engine/docs/release-notes",
+      "observed_at": "2026-11-26T21:54+09:00",
+      "mode": "retrospective"
+    },
+    {
+      "id": "jrc-forest2020-v4--2026-10-13--catalog_added",
+      "dataset_id": "jrc-forest2020-v4",
+      "date": "2026-10-13",
+      "date_basis": "catalog_entry",
+      "type": "catalog_added",
+      "title": "Forest cover V4 added",
+      "summary_ja": "GEEカタログへの追加。",
+      "evidence_url": "https://developers.google.com/earth-engine/docs/release-notes",
+      "observed_at": "2026-11-26T21:54+09:00",
+      "mode": "retrospective"
+    },
+    {
+      "id": "eobs--2026-10-15--data_update",
+      "dataset_id": "eobs",
+      "date": "2026-10-15",
+      "date_basis": "official_release",
+      "type": "data_update",
+      "title": "E-OBS monthly update",
+      "summary_ja": "公式データアクセスのお知らせに掲載。",
+      "evidence_url": "https://surfobs.climate.copernicus.eu/dataaccess/index.php",
+      "observed_at": "2026-11-26T21:54+09:00",
+      "mode": "retrospective"
+    },
+    {
+      "id": "lsa-saf-endvi--2026-10-15--format_update",
+      "dataset_id": "lsa-saf-endvi",
+      "date": "2026-10-15",
+      "date_basis": "access_change",
+      "type": "format_update",
+      "title": "ENDVI in NetCDF",
+      "summary_ja": "製品内容を変更せずNetCDF配布。",
+      "evidence_url": "https://lsa-saf.eumetsat.int/en/news/notifications/",
+      "observed_at": "2026-11-26T21:54+09:00",
+      "mode": "retrospective"
+    },
+    {
+      "id": "nsidc-bedmachine-greenland-v7--2026-10-15--new_version",
+      "dataset_id": "nsidc-bedmachine-greenland-v7",
+      "date": "2026-10-15",
+      "date_basis": "official_release",
+      "type": "new_version",
+      "title": "BedMachine Greenland v7",
+      "summary_ja": "新バージョンを公開。",
+      "evidence_url": "https://nsidc.org/data/user-resources/data-announcements/new-version-release-icebridge-bedmachine-greenland-version-7",
+      "observed_at": "2026-11-26T21:54+09:00",
+      "mode": "retrospective"
+    },
+    {
+      "id": "smap-smos-soil-moisture-v2--2026-10-19--data_update",
+      "dataset_id": "smap-smos-soil-moisture-v2",
+      "date": "2026-10-19",
+      "date_basis": "official_release",
+      "type": "data_update",
+      "title": "SMAP/SMOS soil moisture extended",
+      "summary_ja": "2026年10月9日までのデータ追加。",
+      "evidence_url": "https://nsidc.org/data/data-programs/nsidc-daac/data-updates",
+      "observed_at": "2026-11-26T21:54+09:00",
+      "mode": "retrospective"
+    },
+    {
+      "id": "jp-pop-estimates--2026-10-20--data_update",
+      "dataset_id": "jp-pop-estimates",
+      "date": "2026-10-20",
+      "date_basis": "official_release",
+      "type": "data_update",
+      "title": "October 2026 population estimates",
+      "summary_ja": "10月1日概算値・5月1日確定値等。",
+      "evidence_url": "https://www.stat.go.jp/info/mail/pdf/20261020_no1909.pdf",
+      "observed_at": "2026-11-26T21:54+09:00",
+      "mode": "retrospective"
+    },
+    {
+      "id": "nsidc-viirs-snow-nrt-v1--2026-10-20--new_dataset",
+      "dataset_id": "nsidc-viirs-snow-nrt-v1",
+      "date": "2026-10-20",
+      "date_basis": "official_release",
+      "type": "new_dataset",
+      "title": "VIIRS/JPSS-1 NRT snow data",
+      "summary_ja": "新規公開。",
+      "evidence_url": "https://nsidc.org/data/user-resources/data-announcements/new-data-set-release-near-real-time-viirsjpss-1-l3-global-daily-500m-sin-grid-snow-cover-grain-size",
+      "observed_at": "2026-11-26T21:54+09:00",
+      "mode": "retrospective"
+    },
+    {
+      "id": "biopama-oil-palm-v12--2026-10-21--catalog_added",
+      "dataset_id": "biopama-oil-palm-v12",
+      "date": "2026-10-21",
+      "date_basis": "catalog_entry",
+      "type": "catalog_added",
+      "title": "Oil palm v1.2 added",
+      "summary_ja": "GEEに追加。",
+      "evidence_url": "https://developers.google.com/earth-engine/docs/release-notes",
+      "observed_at": "2026-11-26T21:54+09:00",
+      "mode": "retrospective"
+    },
+    {
+      "id": "japan-vital-flash--2026-10-23--data_update",
+      "dataset_id": "japan-vital-flash",
+      "date": "2026-10-23",
+      "date_basis": "official_release",
+      "type": "data_update",
+      "title": "人口動態統計速報 2026年8月",
+      "summary_ja": "8月分速報公表。",
+      "evidence_url": "https://www.mhlw.go.jp/toukei/saikin/hw/jinkou/geppo/s2026/dl/202608.pdf",
+      "observed_at": "2026-11-26T21:54+09:00",
+      "mode": "retrospective"
+    },
+    {
+      "id": "smap-level4--2026-10-23--correction",
+      "dataset_id": "smap-level4",
+      "date": "2026-10-23",
+      "date_basis": "official_release",
+      "type": "correction",
+      "title": "SMAP Level-4 minor version",
+      "summary_ja": "品質管理・位置情報補正を含むマイナー版更新。",
+      "evidence_url": "https://nsidc.org/data/user-resources/data-announcements",
+      "observed_at": "2026-11-26T21:54+09:00",
+      "mode": "retrospective"
+    },
+    {
+      "id": "copernicus-dem--2026-10-26--access_update",
+      "dataset_id": "copernicus-dem",
+      "date": "2026-10-26",
+      "date_basis": "access_change",
+      "type": "access_update",
+      "title": "DEM view service aligned with 2024_1",
+      "summary_ja": "すでにダウンロード可能だった版に閲覧サービスを合わせた。",
+      "evidence_url": "https://dataspace.copernicus.eu/news/2026-10-26-copernicus-dem-view-service-dataset-update",
+      "observed_at": "2026-11-26T21:54+09:00",
+      "mode": "retrospective"
+    },
+    {
+      "id": "worldpop-r2025a-100m--2026-10-27--catalog_added",
+      "dataset_id": "worldpop-r2025a-100m",
+      "date": "2026-10-27",
+      "date_basis": "catalog_entry",
+      "type": "catalog_added",
+      "title": "WorldPop R2025A added",
+      "summary_ja": "GEEカタログへの追加。",
+      "evidence_url": "https://developers.google.com/earth-engine/docs/release-notes",
+      "observed_at": "2026-11-26T21:54+09:00",
+      "mode": "retrospective"
+    },
+    {
+      "id": "eobs--2026-10-29--new_version",
+      "dataset_id": "eobs",
+      "date": "2026-10-29",
+      "date_basis": "official_release",
+      "type": "new_version",
+      "title": "E-OBS v34.0e",
+      "summary_ja": "公式データアクセスのお知らせに掲載。",
+      "evidence_url": "https://surfobs.climate.copernicus.eu/dataaccess/index.php",
+      "observed_at": "2026-11-26T21:54+09:00",
+      "mode": "retrospective"
+    },
+    {
+      "id": "gsi-fgd--2026-10-30--data_update",
+      "dataset_id": "gsi-fgd",
+      "date": "2026-10-30",
+      "date_basis": "official_release",
+      "type": "data_update",
+      "title": "Basic geospatial data updated",
+      "summary_ja": "基本項目の提供データ更新。",
+      "evidence_url": "https://service.gsi.go.jp/kiban/app/newslist/",
+      "observed_at": "2026-11-26T21:54+09:00",
+      "mode": "retrospective"
+    },
+    {
+      "id": "japan-medical-facility--2026-10-30--data_update",
+      "dataset_id": "japan-medical-facility",
+      "date": "2026-10-30",
+      "date_basis": "official_release",
+      "type": "data_update",
+      "title": "医療施設動態調査 2026年8月末",
+      "summary_ja": "8月末概数公表。",
+      "evidence_url": "https://www.mhlw.go.jp/toukei/saikin/",
+      "observed_at": "2026-11-26T21:54+09:00",
+      "mode": "retrospective"
+    },
+    {
+      "id": "miyagi-pop-estimate--2026-10-30--data_update",
+      "dataset_id": "miyagi-pop-estimate",
+      "date": "2026-10-30",
+      "date_basis": "official_release",
+      "type": "data_update",
+      "title": "宮城県推計人口 2026年10月1日",
+      "summary_ja": "10月1日現在の月報公表。",
+      "evidence_url": "https://www.pref.miyagi.jp/release/ho20261030-1.html",
+      "observed_at": "2026-11-26T21:54+09:00",
+      "mode": "retrospective"
+    },
+    {
+      "id": "miyagi-resident-register--2026-10-30--data_update",
+      "dataset_id": "miyagi-resident-register",
+      "date": "2026-10-30",
+      "date_basis": "official_posting",
+      "type": "data_update",
+      "title": "宮城県住民基本台帳人口 2026年9月末",
+      "summary_ja": "県の公表資料一覧の日付。",
+      "evidence_url": "https://www.pref.miyagi.jp/life/8/42/index.html",
+      "observed_at": "2026-11-26T21:54+09:00",
+      "mode": "retrospective"
+    },
+    {
+      "id": "egms-basic--2026-11-04--data_update",
+      "dataset_id": "egms-basic",
+      "date": "2026-11-04",
+      "date_basis": "official_release",
+      "type": "data_update",
+      "title": "European Ground Motion Service 2025 update",
+      "summary_ja": "CLMSニュースで更新告知。",
+      "evidence_url": "https://land.copernicus.eu/en/news",
+      "observed_at": "2026-11-26T21:54+09:00",
+      "mode": "retrospective"
+    },
+    {
+      "id": "japan-vital-monthly--2026-11-04--data_update",
+      "dataset_id": "japan-vital-monthly",
+      "date": "2026-11-04",
+      "date_basis": "official_release",
+      "type": "data_update",
+      "title": "人口動態統計月報（概数）2026年6月",
+      "summary_ja": "6月分概数公表。",
+      "evidence_url": "https://www.mhlw.go.jp/toukei/saikin/",
+      "observed_at": "2026-11-26T21:54+09:00",
+      "mode": "retrospective"
+    },
+    {
+      "id": "copernicus-protected2021--2026-11-06--new_dataset",
+      "dataset_id": "copernicus-protected2021",
+      "date": "2026-11-06",
+      "date_basis": "official_release",
+      "type": "new_dataset",
+      "title": "Protected Areas 2021 published",
+      "summary_ja": "新しい保護地域レイヤー公開。",
+      "evidence_url": "https://land.copernicus.eu/en/news/new-product-release-protected-areas-2021",
+      "observed_at": "2026-11-26T21:54+09:00",
+      "mode": "retrospective"
+    },
+    {
+      "id": "japan-hospital-report--2026-11-06--data_update",
+      "dataset_id": "japan-hospital-report",
+      "date": "2026-11-06",
+      "date_basis": "official_release",
+      "type": "data_update",
+      "title": "病院報告 2026年8月分概数",
+      "summary_ja": "月次統計公表。",
+      "evidence_url": "https://www.mhlw.go.jp/toukei/saikin/",
+      "observed_at": "2026-11-26T21:54+09:00",
+      "mode": "retrospective"
+    },
+    {
+      "id": "japan-medical-facility--2026-11-10--data_update",
+      "dataset_id": "japan-medical-facility",
+      "date": "2026-11-10",
+      "date_basis": "official_release",
+      "type": "data_update",
+      "title": "令和7年医療施設動態調査（年次表）",
+      "summary_ja": "全国編のCSV統計表等を公開。",
+      "evidence_url": "https://www.e-stat.go.jp/stat-search/files?bunya_l=15&layout=dataset",
+      "observed_at": "2026-11-26T21:54+09:00",
+      "mode": "retrospective"
+    },
+    {
+      "id": "sentinel5p-l2--2026-11-11--new_version",
+      "dataset_id": "sentinel5p-l2",
+      "date": "2026-11-11",
+      "date_basis": "official_release",
+      "type": "new_version",
+      "title": "Sentinel-5P operational processor update",
+      "summary_ja": "処理系を更新し新しい版を提供。",
+      "evidence_url": "https://sentinels.copernicus.eu/view-data-product/-/asset_publisher/hnTU9TvUYa5r/content/copernicus-sentinel-5-precursor-s5p-products-improvement-operational-switch-5",
+      "observed_at": "2026-11-26T21:54+09:00",
+      "mode": "retrospective"
+    },
+    {
+      "id": "eobs--2026-11-12--data_update",
+      "dataset_id": "eobs",
+      "date": "2026-11-12",
+      "date_basis": "official_release",
+      "type": "data_update",
+      "title": "E-OBS monthly update",
+      "summary_ja": "公式データアクセスのお知らせに掲載。",
+      "evidence_url": "https://surfobs.climate.copernicus.eu/dataaccess/index.php",
+      "observed_at": "2026-11-26T21:54+09:00",
+      "mode": "retrospective"
+    },
+    {
+      "id": "jp-pop-estimates--2026-11-20--data_update",
+      "dataset_id": "jp-pop-estimates",
+      "date": "2026-11-20",
+      "date_basis": "official_release",
+      "type": "data_update",
+      "title": "November 2026 population estimates",
+      "summary_ja": "11月概算値・6月確定値等。",
+      "evidence_url": "https://www.e-stat.go.jp/stat-search/files?layout=datalist&lid=000001495016&page=1",
+      "observed_at": "2026-11-26T21:54+09:00",
+      "mode": "retrospective"
+    },
+    {
+      "id": "japan-vital-flash--2026-11-24--data_update",
+      "dataset_id": "japan-vital-flash",
+      "date": "2026-11-24",
+      "date_basis": "official_release",
+      "type": "data_update",
+      "title": "人口動態統計速報 2026年9月",
+      "summary_ja": "9月分速報公表。",
+      "evidence_url": "https://www.mhlw.go.jp/toukei/saikin/hw/jinkou/geppo/s2026/09.html",
+      "observed_at": "2026-11-26T21:54+09:00",
+      "mode": "retrospective"
+    }
+  ],
+  "runs": [
+    {
+      "id": "initialize-2026-11-26",
+      "day": "2026-11-26",
+      "observed_at": "2026-11-26T21:54+09:00",
+      "mode": "retrospective",
+      "status": "completed_partial",
+      "window_start": "2026-10-01",
+      "window_end": "2026-11-26",
+      "sources_checked": [
+        "gee",
+        "nsidc",
+        "eumetsat",
+        "clms",
+        "cdse",
+        "sentinel",
+        "eobs",
+        "gsi",
+        "estat",
+        "statjp",
+        "mhlw",
+        "miyagi",
+        "mlit",
+        "sourcecoop",
+        "plateau",
+        "digitaljp",
+        "nasa",
+        "usgs"
+      ],
+      "new_datasets": 27,
+      "new_events": 28,
+      "note_ja": "2026年11月26日の遡及調査記録を復元。公開・更新日は出典の発表日、観測日時は初回整理時刻（分精度）。期間中に毎日実行したことや網羅性を意味しない。"
+    }
+  ]
+}

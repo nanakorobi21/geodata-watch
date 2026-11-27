@@ -1,2 +1,27 @@
-# geodata-watch
-An evolving open geospatial and spatial epidemiology data catalog, maintained by daily AI-assisted discovery with verifiable sources.
+# GeoData Watch
+**Spatial Epidemiology Open Data Monitor** — https://nanakorobi21.github.io/geodata-watch/
+
+A living catalog of public metadata and access points relevant to spatial epidemiology. Global coverage, with focus on Japan, Miyagi and Tohoku. Data ownership and usage terms remain with the original providers. No individual health records, non-public data, or mirrored source datasets.
+
+## Initial history and actual updates
+The 2026-10-01 to 2026-11-26 interval was reconstructed from official announcements on 2026-11-26 (27 datasets, 28 dated events, 37 monitoring sources/candidates). This is a retrospective record, not 57 past daily AI runs. On 2026-11-27 a real additional search recorded new findings in a monthly shard, with actual discovery timestamps. Release dates may precede discovery dates. A day with no evidence is not a claim that no new data existed.
+
+## Features
+English/Japanese UI, research-topic classification (15 categories), multiple searchable tags, agency/region/access filters, data and source links, potential research applications, CSV and merged JSON export, official release timeline, cumulative event chart, actual AI activity logs and source registry.
+
+## Data architecture
+- docs/data/catalog.json: initial source registry, dataset metadata, dated events and initialization log (immutable seed).
+- docs/data/index.json: monthly shard manifest, compact dataset identities, event/run IDs, actual update timestamp.
+- docs/data/months/YYYY-MM.json: monthly observation shards with dataset upserts, unique events, new sources, and actual run logs. Monthly file and index are updated together in a single commit.
+- tools/catalog.py: integrity validation, reindexing and merged JSON export.
+- AGENT_RUNBOOK.md: daily collection/curation protocol.
+
+One record per meaningful product or statistical series. Updates create events rather than clone all metadata. A separate independently usable version may have its own ID. Catalog additions, actual new data, new versions, data updates, corrections, and distribution changes are separately identified. Unknown properties are marked rather than inferred.
+
+## Run locally
+    python3 tools/catalog.py validate
+    python3 -m http.server 8000 --directory docs
+Open http://localhost:8000/. Merged JSON: python3 tools/catalog.py export --output /tmp/geodata-watch.json
+
+## Deployment and operation
+GitHub Pages source: main /docs. The static UI requires no database and makes no inference calls when viewed. A separate authorized scheduled AI task searches public sources, verifies evidence and changes only docs/data/ with the procedure in AGENT_RUNBOOK.md. GitHub history records each update. The publication build may lag behind the commit. The task depends on ChatGPT scheduling and GitHub access; it is not a GitHub Actions LLM job. Use source evidence and access terms before research; metadata review is not a download or scientific validation.

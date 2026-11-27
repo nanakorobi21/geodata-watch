@@ -1,0 +1,19 @@
+import importlib.util,json,unittest
+from pathlib import Path
+p=Path(__file__).resolve().parents[1]/'tools'/'catalog.py'
+spec=importlib.util.spec_from_file_location('catalog',p)
+cat=importlib.util.module_from_spec(spec);spec.loader.exec_module(cat)
+class CatalogTest(unittest.TestCase):
+ def test_catalog(self):
+  c=cat.load();r=cat.validate(c)
+  self.assertGreaterEqual(r['datasets'],27);self.assertGreaterEqual(r['events'],28)
+  self.assertEqual(len(c['categories']),15)
+ def test_duplicate_event(self):
+  c=cat.read(cat.DATA/'catalog.json')
+  sh={'schema_version':1,'month':'2026-11','datasets':[],'sources':[],'runs':[],'events':[c['events'][0]]}
+  with self.assertRaises(AssertionError):cat.merge(c,[sh])
+ def test_first_seen_immutable(self):
+  c=cat.read(cat.DATA/'catalog.json');d=dict(c['datasets'][0],first_seen_at='2026-11-27T00:00+09:00')
+  sh={'schema_version':1,'month':'2026-11','datasets':[d],'sources':[],'runs':[],'events':[]}
+  with self.assertRaises(AssertionError):cat.merge(c,[sh])
+if __name__=='__main__':unittest.main()
