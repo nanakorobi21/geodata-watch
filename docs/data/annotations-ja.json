@@ -1,0 +1,1033 @@
+{
+  "schema_version": 1,
+  "datasets": {
+    "google-gem15-v1": {
+      "title": "全球15 m標高・地表面モデル（GEM-15）",
+      "coverage": "ほぼ全球",
+      "resolution": "15 m",
+      "period": "2024年までの入力画像",
+      "format": "格子データ（GEE）",
+      "tags": [
+        "標高",
+        "DEM",
+        "DSM"
+      ],
+      "caution": "実験版。地表面標高と地形標高を区別し、局所の精度・対象域を製品仕様で確認。"
+    },
+    "jrc-forest2020-v4": {
+      "title": "全球10 m森林被覆マップ（JRC v4）",
+      "coverage": "全球陸域",
+      "resolution": "10 m",
+      "period": "2020年",
+      "format": "格子データ（GEE）",
+      "tags": [
+        "森林被覆",
+        "土地利用",
+        "緑地"
+      ],
+      "caution": "2020年の分類マップ。森林の定義、精度、他の植生分類との違いを確認。"
+    },
+    "biopama-oil-palm-v12": {
+      "title": "全球アブラヤシ分布・植栽年（v1.2）",
+      "coverage": "熱帯・亜熱帯のアブラヤシ地域",
+      "resolution": "分布10 m・植栽年30 m",
+      "period": "1990～2021年",
+      "format": "格子データ",
+      "tags": [
+        "アブラヤシ",
+        "土地利用",
+        "植栽年"
+      ],
+      "caution": "栽培域の分類推定。分類されない小規模農園等や時期の違いに注意。"
+    },
+    "worldpop-r2025a-100m": {
+      "title": "WorldPop 100 m居住人口推計（R2025A）",
+      "coverage": "全球",
+      "resolution": "100 m",
+      "period": "R2025A・収録年は配布先",
+      "format": "格子データ",
+      "tags": [
+        "人口分布",
+        "人口密度",
+        "人口分母"
+      ],
+      "caution": "統計を空間配分した推定人口。個人の所在地を示さず、国勢調査・境界・基準年と照合する。"
+    },
+    "nsidc-bedmachine-greenland-v7": {
+      "title": "グリーンランド氷床・基盤地形（BedMachine v7）",
+      "coverage": "グリーンランド",
+      "resolution": "配布先で確認",
+      "period": "配布先で確認",
+      "format": "データセット／DOI",
+      "tags": [
+        "氷床",
+        "標高",
+        "地形"
+      ],
+      "caution": "氷床表面と基盤地形の変数を区別。実際の観測時期は入力別に確認。"
+    },
+    "nsidc-viirs-snow-nrt-v1": {
+      "title": "VIIRS 全球積雪・雪粒径・ダスト放射強制力（速報）",
+      "coverage": "全球",
+      "resolution": "500 m",
+      "period": "2026年9月1日～",
+      "format": "格子データ／DOI",
+      "tags": [
+        "積雪",
+        "雪粒径",
+        "放射"
+      ],
+      "caution": "速報版。雲・観測欠損・品質フラグや確定処理後の違いを確認。"
+    },
+    "smap-smos-soil-moisture-v2": {
+      "title": "SMAP・SMOS土壌水分（v2）",
+      "coverage": "全球",
+      "resolution": "L2 9 km・L3は仕様確認",
+      "period": "2026年10月9日までの処理（更新時点）",
+      "format": "格子データ",
+      "tags": [
+        "土壌水分",
+        "衛星",
+        "マイクロ波"
+      ],
+      "caution": "表層水分の空間推定。深度・観測法・空間支持を地上採取値と区別。"
+    },
+    "smap-level4": {
+      "title": "SMAP L4土壌水分",
+      "coverage": "全球",
+      "resolution": "配布先で確認",
+      "period": "2023年8月1日以降再処理",
+      "format": "格子データ",
+      "tags": [
+        "土壌水分",
+        "データ同化",
+        "SMAP"
+      ],
+      "caution": "モデル同化製品。表層と根域の水分を区別し、再処理版を混在させない。"
+    },
+    "lsa-saf-endvi": {
+      "title": "気象衛星NDVI植生活性指標（ENDVI）",
+      "coverage": "配布先で確認",
+      "resolution": "配布先で確認",
+      "period": "2007年～・速報",
+      "format": "NetCDF／OPeNDAP",
+      "tags": [
+        "NDVI",
+        "緑化",
+        "植生活性"
+      ],
+      "caution": "植生指数は緑量・樹冠高そのものではない。雲・季節性・提供領域を確認。"
+    },
+    "eobs": {
+      "title": "欧州の日別格子気象観測（E-OBS）",
+      "coverage": "欧州",
+      "resolution": "複数格子・配布先で確認",
+      "period": "長期・継続更新",
+      "format": "NetCDF",
+      "tags": [
+        "気温",
+        "降水",
+        "観測"
+      ],
+      "caution": "観測所の補間推定。局所気温、観測密度・不確実性に注意。"
+    },
+    "gsi-dem": {
+      "title": "国土地理院 数値標高モデル（DEM）",
+      "coverage": "全国・製品別",
+      "resolution": "1・5・10 m",
+      "period": "区画別",
+      "format": "GML／ZIP",
+      "tags": [
+        "標高",
+        "地形",
+        "DEM"
+      ],
+      "caution": "提供範囲、測量時点・標高基準・測量方式が異なる。目的に応じた解像度を選択。"
+    },
+    "gsi-fgd": {
+      "title": "国土地理院 基盤地図情報（基本項目）",
+      "coverage": "全国",
+      "resolution": "項目別",
+      "period": "最新版・項目別",
+      "format": "GML／ZIP",
+      "tags": [
+        "基盤地図",
+        "行政界",
+        "GIS"
+      ],
+      "caution": "基本測量成果の項目・更新時期を確認。地物位置は用途に応じて精度評価。"
+    },
+    "jp-pop-estimates": {
+      "title": "日本の人口推計（月次）",
+      "coverage": "全国・統計表別",
+      "resolution": "公表集計単位",
+      "period": "月次",
+      "format": "Excel／統計データベース",
+      "tags": [
+        "人口",
+        "年齢",
+        "人口分母"
+      ],
+      "caution": "推計値・概算値・確定値の違いと国勢調査による基準切替に注意。"
+    },
+    "miyagi-pop-estimate": {
+      "title": "宮城県推計人口（月報）",
+      "coverage": "宮城県・市町村",
+      "resolution": "市町村",
+      "period": "月次",
+      "format": "Excel／PDF",
+      "tags": [
+        "宮城",
+        "人口",
+        "市町村"
+      ],
+      "caution": "住民基本台帳人口とは定義が異なる。基準人口と統計日を合わせる。"
+    },
+    "miyagi-resident-register": {
+      "title": "宮城県 住民基本台帳人口・世帯数",
+      "coverage": "宮城県・市町村",
+      "resolution": "市町村",
+      "period": "月次",
+      "format": "Excel／PDF",
+      "tags": [
+        "宮城",
+        "住民基本台帳",
+        "世帯"
+      ],
+      "caution": "登録人口の集計。実居住人口推計とは差があり、集計基準日に注意。"
+    },
+    "japan-vital-flash": {
+      "title": "人口動態統計速報（月次）",
+      "coverage": "全国・統計表別",
+      "resolution": "公表集計単位",
+      "period": "月次",
+      "format": "Excel／PDF／e-Stat",
+      "tags": [
+        "出生",
+        "死亡",
+        "人口動態"
+      ],
+      "caution": "速報は後続概数・確定数と異なり、対象集計範囲の違いを確認。"
+    },
+    "japan-vital-monthly": {
+      "title": "人口動態統計月報（概数）",
+      "coverage": "全国・統計表別",
+      "resolution": "公表集計単位",
+      "period": "月次・年計",
+      "format": "統計表／PDF／e-Stat",
+      "tags": [
+        "死亡",
+        "出生",
+        "人口動態"
+      ],
+      "caution": "概数は後日修正される。速報・確定数、集計対象国籍等を区別。"
+    },
+    "japan-medical-facility": {
+      "title": "医療施設調査",
+      "coverage": "全国・都道府県等",
+      "resolution": "都道府県等（表別）",
+      "period": "月次・年次",
+      "format": "CSV／Excel／統計DB",
+      "tags": [
+        "医療施設",
+        "医療資源",
+        "地域格差"
+      ],
+      "caution": "施設数・病床等の定義、診療科や施設種別、基準時点を確認。"
+    },
+    "japan-hospital-report": {
+      "title": "病院報告（月次）",
+      "coverage": "全国・統計表別",
+      "resolution": "公表集計単位",
+      "period": "月次",
+      "format": "e-Stat統計表",
+      "tags": [
+        "病院",
+        "受診",
+        "病床"
+      ],
+      "caution": "施設報告の集計。個人罹患率や医療需要の直接測定ではない。"
+    },
+    "copernicus-protected2021": {
+      "title": "Copernicus 保護区域の土地被覆（2021）",
+      "coverage": "EEA32・英国等（対象保護区域）",
+      "resolution": "製品仕様を確認",
+      "period": "2021年",
+      "format": "GIS土地被覆データ",
+      "tags": [
+        "保護地域",
+        "自然環境",
+        "植生"
+      ],
+      "caution": "対象となる保護区域内のデータ。全欧州の土地被覆とは区別。"
+    },
+    "egms-basic": {
+      "title": "欧州地表変動観測（EGMS Basic）",
+      "coverage": "欧州",
+      "resolution": "観測点・ベクトル",
+      "period": "2016年～",
+      "format": "GISベクトル／API",
+      "tags": [
+        "地表変動",
+        "InSAR",
+        "地盤沈下"
+      ],
+      "caution": "レーダー視線方向の変位を含む。基準点・観測方向と品質を確認。"
+    },
+    "copernicus-dem": {
+      "title": "Copernicus 全球標高モデル（2024_1）",
+      "coverage": "全球・製品別",
+      "resolution": "GLO-30／GLO-90等",
+      "period": "2024_1版",
+      "format": "格子データ／閲覧サービス",
+      "tags": [
+        "標高",
+        "DEM",
+        "地形"
+      ],
+      "caution": "製品の地表面・標高基準・利用規約を確認。GEE版と重複取得不要。"
+    },
+    "sentinel5p-l2": {
+      "title": "Sentinel-5P 大気組成観測（TROPOMI L2）",
+      "coverage": "全球",
+      "resolution": "観測製品別",
+      "period": "継続観測",
+      "format": "衛星L2製品",
+      "tags": [
+        "大気汚染",
+        "NO₂",
+        "衛星"
+      ],
+      "caution": "大気柱量と地上濃度は異なる。品質フラグ・雲・測定時刻に注意。"
+    },
+    "google-aef-v1": {
+      "title": "AlphaEarth 全球10 m衛星埋め込みベクトル",
+      "coverage": "全球陸域",
+      "resolution": "10 m",
+      "period": "2017～2024年（確認時点）",
+      "format": "格子／64次元ベクトル",
+      "tags": [
+        "GeoAI",
+        "衛星埋め込み",
+        "特徴量"
+      ],
+      "caution": "特徴ベクトルはNDVI等の物理量ではない。目的別の学習・検証が必要。"
+    },
+    "gedi-grid-6km": {
+      "title": "GEDI 植生構造・バイオマス密度（6 km）",
+      "coverage": "GEDI観測対象域",
+      "resolution": "6 km",
+      "period": "配布先で確認",
+      "format": "格子データ",
+      "tags": [
+        "樹高",
+        "植生構造",
+        "LiDAR"
+      ],
+      "caution": "観測フットプリントの集約。局所の樹高と格子代表値を区別。"
+    },
+    "plateau-models": {
+      "title": "PLATEAU 全国3D都市モデル",
+      "coverage": "整備済み都市",
+      "resolution": "製品・詳細度別",
+      "period": "都市・年度別",
+      "format": "CityGML・派生形式",
+      "tags": [
+        "3D都市",
+        "建物",
+        "都市環境"
+      ],
+      "caution": "都市・年度ごとの整備範囲、詳細度、測量時点・座標系を確認。"
+    },
+    "ec-jp-census2025": {
+      "title": "令和7年国勢調査（2025年）",
+      "coverage": "全国・市区町村等",
+      "resolution": "統計表別",
+      "period": "2025年",
+      "format": "e-Stat統計表",
+      "tags": [
+        "国勢調査",
+        "人口",
+        "世帯"
+      ],
+      "caution": "速報と確報を区別。小地域集計・境界、秘匿や不詳補完の扱いを確認。"
+    },
+    "jaxa-gsmap-v9-operational": {
+      "title": "JAXA 全球降水マップ（GSMaP v9）",
+      "coverage": "全球",
+      "resolution": "0.1° × 0.1°",
+      "period": "毎時・2026年10月16日以降（確認時点）",
+      "format": "格子データ（GEE）",
+      "tags": [
+        "降水",
+        "衛星",
+        "GSMaP"
+      ],
+      "caution": "衛星推定降水。地上雨量計との違い、時間・品質・極端降水の精度に注意。"
+    },
+    "jrc-forest-types-2020-v2": {
+      "title": "JRC 全球10 m森林タイプ分類（2020年 v2）",
+      "coverage": "全球",
+      "resolution": "10 m",
+      "period": "2020年",
+      "format": "格子データ",
+      "tags": [
+        "森林タイプ",
+        "土地被覆",
+        "分類"
+      ],
+      "caution": "森林被覆の有無と森林タイプの分類は別。クラス定義を確認。"
+    },
+    "nasa-viirs-vj213a1-v2": {
+      "title": "NOAA-21 VIIRS 植生指数（16日・500 m）",
+      "coverage": "全球",
+      "resolution": "500 m",
+      "period": "2023年2月10日～・16日合成",
+      "format": "格子データ（GEE）",
+      "tags": [
+        "NDVI",
+        "EVI",
+        "植生活性"
+      ],
+      "caution": "16日間合成。日別値ではなく、品質フラグ・季節差に注意。"
+    },
+    "nasa-viirs-vj209h1-v2": {
+      "title": "NOAA-21 VIIRS 地表反射率（8日・500 m）",
+      "coverage": "全球",
+      "resolution": "500 m",
+      "period": "8日合成（収録は配布先）",
+      "format": "格子データ（GEE）",
+      "tags": [
+        "地表反射率",
+        "衛星",
+        "植生"
+      ],
+      "caution": "雲・大気補正・観測角度・合成期間を確認して指数を計算。"
+    },
+    "nsidc-glims-v1": {
+      "title": "GLIMS 世界の氷河分布データベース",
+      "coverage": "世界各地の山岳氷河・氷冠",
+      "resolution": "境界ベクトル・取得尺度別",
+      "period": "複数年",
+      "format": "GISベクトル",
+      "tags": [
+        "氷河",
+        "雪氷",
+        "地球温暖化"
+      ],
+      "caution": "氷河輪郭は地域・取得年により異なる。同一時点の全球分布ではない。"
+    },
+    "nsidc-measures-precip-phase-rate-v1": {
+      "title": "ATMS衛星降水相・降水強度推定",
+      "coverage": "Suomi NPP ATMS観測幅",
+      "resolution": "約15 × 15 km",
+      "period": "2012年1月～2023年12月",
+      "format": "衛星派生データ／DOI",
+      "tags": [
+        "降水相",
+        "雨雪",
+        "衛星"
+      ],
+      "caution": "雨・雪のモデル推定。観測スワス・時間の欠測、地上値との差に注意。"
+    },
+    "jp-resident-migration": {
+      "title": "住民基本台帳人口移動報告",
+      "coverage": "全国・都道府県・21大都市等",
+      "resolution": "行政区域",
+      "period": "月次",
+      "format": "Excel／統計DB",
+      "tags": [
+        "人口移動",
+        "転入転出",
+        "人口"
+      ],
+      "caution": "移動事象の集計。特定個人の移動経路ではなく登録ベース。"
+    },
+    "japan-longterm-care-status": {
+      "title": "介護保険事業状況報告",
+      "coverage": "全国・表別",
+      "resolution": "公表集計単位",
+      "period": "月次・年次",
+      "format": "統計表／PDF",
+      "tags": [
+        "介護",
+        "高齢者",
+        "地域福祉"
+      ],
+      "caution": "認定・給付・被保険者等の定義と保険者単位、暫定・確定区分を確認。"
+    },
+    "lst-gapless-daily-1km": {
+      "title": "全球1 km日別地表面温度（欠測補完）",
+      "coverage": "北緯70°～南緯60°",
+      "resolution": "1 km",
+      "period": "2003～2023年（日別）",
+      "format": "GeoTIFF／ZIP",
+      "tags": [
+        "地表面温度",
+        "暑熱",
+        "LST"
+      ],
+      "caution": "補完推定値。気温や個人の体感温度とは異なる。欠測補完・検証精度を確認。"
+    },
+    "european-forest-types-grid": {
+      "title": "欧州森林タイプ分類マップ",
+      "coverage": "欧州",
+      "resolution": "配布先で確認",
+      "period": "配布先で確認",
+      "format": "格子地図",
+      "tags": [
+        "森林",
+        "植生タイプ",
+        "土地被覆"
+      ],
+      "caution": "分類体系の違い・検証範囲に注意。時系列変化には年別データが必要。"
+    },
+    "glosvet": {
+      "title": "全球・土壌と植生の表面温度（GloSVeT）",
+      "coverage": "全球陸域",
+      "resolution": "0.05°",
+      "period": "2003～2023年（月別）",
+      "format": "GeoTIFF",
+      "tags": [
+        "土壌温度",
+        "植生温度",
+        "暑熱"
+      ],
+      "caution": "温度成分の分離推定。月平均であり短期の極端暑熱は別データが必要。"
+    },
+    "spams10": {
+      "title": "泥炭地地表変位パラメータ（SPAMS10）",
+      "coverage": "オランダ・クリンペネルワールト",
+      "resolution": "配布先で確認",
+      "period": "配布先で確認",
+      "format": "データ・JSON仕様",
+      "tags": [
+        "泥炭",
+        "地盤沈下",
+        "InSAR"
+      ],
+      "caution": "対象地域固有のモデルパラメータ。他地域への適用には検証が必要。"
+    },
+    "global-tbase": {
+      "title": "全球の住宅冷暖房需要・基準温度",
+      "coverage": "全球地域",
+      "resolution": "地域単位",
+      "period": "配布先で確認",
+      "format": "格子・地域データ",
+      "tags": [
+        "冷暖房",
+        "熱環境",
+        "住宅"
+      ],
+      "caution": "基準温度はエネルギーモデルの閾値。屋内実測温度や健康閾値ではない。"
+    },
+    "opensat4weather": {
+      "title": "衛星通信リンクの降水観測（OpenSat4Weather）",
+      "coverage": "対象リンク・研究地域",
+      "resolution": "観測リンク",
+      "period": "2022年8～12月",
+      "format": "時系列",
+      "tags": [
+        "降水",
+        "通信リンク",
+        "気象"
+      ],
+      "caution": "リンク間の減衰等から推定・観測。観測点や期間の限定に注意。"
+    },
+    "coastal-rrs-china-us": {
+      "title": "中国・米国沿岸の衛星反射率",
+      "coverage": "中国・米国沿岸",
+      "resolution": "0.01°",
+      "period": "月別合成（配布先で確認）",
+      "format": "GeoTIFF",
+      "tags": [
+        "水色",
+        "沿岸",
+        "水質"
+      ],
+      "caution": "反射率から水質量へ変換する場合は別途校正・アルゴリズムが必要。"
+    },
+    "global-gwsa-1km": {
+      "title": "全球1 km地下水貯留量偏差",
+      "coverage": "全球陸域",
+      "resolution": "1 km",
+      "period": "2002年4月～2020年12月（月別）",
+      "format": "多バンドTIFF",
+      "tags": [
+        "地下水",
+        "水資源",
+        "GRACE"
+      ],
+      "caution": "ダウンスケール推定。局所井戸の水位・水質とは異なる。"
+    },
+    "mlawind": {
+      "title": "ほぼ全球の月別海上風（MLAWind）",
+      "coverage": "南緯60°～北緯60°の海域",
+      "resolution": "1° × 1°",
+      "period": "1950～2023年（月別）",
+      "format": "格子データ",
+      "tags": [
+        "風速",
+        "海洋",
+        "気象"
+      ],
+      "caution": "長期再構成の月平均。日別・局所風の詳細には適さない。"
+    },
+    "sstci-daily": {
+      "title": "土壌水分・温度の複合極端指標（SSTCI）",
+      "coverage": "全球陸域",
+      "resolution": "配布先で確認",
+      "period": "1961～2023年（日別）",
+      "format": "NetCDF",
+      "tags": [
+        "干ばつ",
+        "暑熱",
+        "複合極端"
+      ],
+      "caution": "指数の標準化条件を確認。実際の健康影響を直接示すものではない。"
+    },
+    "japan-monthly-fossil-co2": {
+      "title": "日本の化石燃料由来CO₂排出量（月次）",
+      "coverage": "日本・全国集計",
+      "resolution": "国・部門別",
+      "period": "月次更新",
+      "format": "統計表",
+      "tags": [
+        "CO₂排出",
+        "エネルギー",
+        "日本"
+      ],
+      "caution": "全国の排出推計。大気中濃度や地域単位の排出量ではない。"
+    },
+    "deforestation-consumption-emissions": {
+      "title": "全球・消費由来森林減少炭素排出（約1 km）",
+      "coverage": "全球",
+      "resolution": "約1 km（30秒角）",
+      "period": "2001～2020年（年次）",
+      "format": "GeoTIFF",
+      "tags": [
+        "森林減少",
+        "炭素",
+        "消費"
+      ],
+      "caution": "消費と森林減少の配分モデル。現地で直接測定した排出量ではない。"
+    },
+    "cora-oa": {
+      "title": "全球海洋水温・塩分格子（CORA OA）",
+      "coverage": "全球海洋・深度0～5500 m",
+      "resolution": "格子・製品別",
+      "period": "1960～2024年",
+      "format": "海洋格子データ",
+      "tags": [
+        "海洋水温",
+        "塩分",
+        "長期観測"
+      ],
+      "caution": "観測の統合・補間結果。観測密度と深度別不確実性に注意。"
+    },
+    "vulcan-ahf": {
+      "title": "米国の人為起源排熱推定（Vulcan）",
+      "coverage": "米国",
+      "resolution": "配布先で確認",
+      "period": "年次・配布先確認",
+      "format": "格子データ",
+      "tags": [
+        "人工排熱",
+        "都市熱",
+        "エネルギー"
+      ],
+      "caution": "年平均の人工排熱。気温・熱波時の時間変動や個別建物排熱とは区別。"
+    },
+    "parallelclim-westus": {
+      "title": "米国西部の長期日別気象（ParallelClim）",
+      "coverage": "米国西部",
+      "resolution": "約4 km",
+      "period": "1951～2025年（日別）",
+      "format": "気象格子",
+      "tags": [
+        "気温",
+        "降水",
+        "長期気象"
+      ],
+      "caution": "観測由来の格子と反実仮想データを混同しない。局所気温との違いを確認。"
+    },
+    "gsi-slope-quartermesh": {
+      "title": "全国250 mメッシュ平均傾斜マップ",
+      "coverage": "全国",
+      "resolution": "約250 m",
+      "period": "2022年8月時点のDEM",
+      "format": "GeoTIFF",
+      "tags": [
+        "傾斜",
+        "地形",
+        "250 m"
+      ],
+      "caution": "10 m DEMから平均化した値。道路・歩道そのものの勾配ではない。"
+    },
+    "gsi-historic-terrain": {
+      "title": "過去の地形・航空写真由来1 mオルソ画像",
+      "coverage": "公開地区（仙台・大崎等）",
+      "resolution": "オルソ1 m・DEM/DSM製品別",
+      "period": "歴史的航空写真取得年",
+      "format": "DSM／DEM／オルソ画像",
+      "tags": [
+        "過去地形",
+        "航空写真",
+        "仙台"
+      ],
+      "caution": "対象時点・写真の撮影条件・地形推定の誤差に注意。全時代・全国の連続データではない。"
+    },
+    "gsi-tohoku-gnss-aseismic": {
+      "title": "東北沖非地震性すべりのGNSS観測",
+      "coverage": "東北沖・対象観測局",
+      "resolution": "観測地点",
+      "period": "2025年秋以降の現象",
+      "format": "ASCII",
+      "tags": [
+        "地殻変動",
+        "GNSS",
+        "東北"
+      ],
+      "caution": "現象解析用の観測データ。地震発生予測や特定地点の安全保証ではない。"
+    },
+    "nict-pisar-x3": {
+      "title": "航空機搭載SAR観測（Pi-SAR X3）",
+      "coverage": "観測対象地区",
+      "resolution": "製品別",
+      "period": "過去の航空機観測",
+      "format": "SAR製品",
+      "tags": [
+        "航空機",
+        "SAR",
+        "地表面"
+      ],
+      "caution": "国内大学・行政等の対象機関と登録要件あり。全地域連続データではない。"
+    },
+    "dep-vegetation-height": {
+      "title": "太平洋島嶼地域10 m樹冠高",
+      "coverage": "太平洋島嶼地域",
+      "resolution": "10 m",
+      "period": "2020年～・四半期",
+      "format": "格子／STAC",
+      "tags": [
+        "樹冠高",
+        "緑地",
+        "Sentinel-2"
+      ],
+      "caution": "衛星由来のモデル推定。信頼度・植生種別・対象地域を確認。"
+    },
+    "dep-intertidal": {
+      "title": "太平洋島嶼地域30 m潮間帯標高・露出",
+      "coverage": "太平洋島嶼の沿岸",
+      "resolution": "30 m",
+      "period": "製品版別",
+      "format": "格子／STAC",
+      "tags": [
+        "潮間帯",
+        "沿岸",
+        "標高"
+      ],
+      "caution": "潮位基準・時期・露出頻度を確認。陸上DEMと同じ意味ではない。"
+    },
+    "dep-seagrass": {
+      "title": "太平洋島嶼地域10 m海草分布",
+      "coverage": "太平洋島嶼地域",
+      "resolution": "10 m",
+      "period": "2017年～（年次）",
+      "format": "格子／STAC",
+      "tags": [
+        "海草",
+        "沿岸生態系",
+        "水域"
+      ],
+      "caution": "光学衛星の分類であり水深・濁度・雲の影響を受ける。"
+    },
+    "ghsl-ghs-age": {
+      "title": "全球の建築物ストック年代推定（GHS-AGE）",
+      "coverage": "全球",
+      "resolution": "製品別",
+      "period": "1975～2020年の年代区分",
+      "format": "格子／COG",
+      "tags": [
+        "建築年代",
+        "都市化",
+        "住宅環境"
+      ],
+      "caution": "格子の代表的建築年代。特定建物の築年や居住者の情報ではない。"
+    },
+    "overture-maps": {
+      "title": "Overture Maps 全球基盤地図",
+      "coverage": "全球",
+      "resolution": "ベクトル地物・テーマ別",
+      "period": "月次版",
+      "format": "GeoParquet／GeoJSON",
+      "tags": [
+        "建物",
+        "道路",
+        "施設",
+        "地図"
+      ],
+      "caution": "テーマ・元データ別のライセンスと更新品質を確認。施設の営業状態は別途確認。"
+    },
+    "tsukuba-roadkill": {
+      "title": "つくば市のロードキル市民科学データ",
+      "coverage": "茨城県つくば市",
+      "resolution": "生物出現記録",
+      "period": "11年間",
+      "format": "Darwin Core Archive",
+      "tags": [
+        "市民科学",
+        "交通",
+        "都市生態"
+      ],
+      "caution": "通報・回収の観測努力や位置の精度に偏りがある。発生率には分母が必要。"
+    },
+    "us-census-idb": {
+      "title": "世界人口推計・将来推計（米国国勢調査局 IDB）",
+      "coverage": "世界各国・地域（日本含む）",
+      "resolution": "行政区分",
+      "period": "2100年までの予測等（国別）",
+      "format": "統計表／ダッシュボード",
+      "tags": [
+        "人口推計",
+        "年齢構成",
+        "将来人口"
+      ],
+      "caution": "推計・予測と実測統計を区別。国別モデル前提と基準時点を確認。"
+    },
+    "oecd-europe-health-2026": {
+      "title": "欧州の健康・医療指標2026（OECD）",
+      "coverage": "欧州40か国（報告対象）",
+      "resolution": "国単位",
+      "period": "指標別の最新報告年",
+      "format": "統計ダッシュボード",
+      "tags": [
+        "健康指標",
+        "医療費",
+        "医療アクセス"
+      ],
+      "caution": "国家単位の比較。指標定義と各国の調査時期を確認。"
+    },
+    "sendai-chome-age": {
+      "title": "仙台市 町名別年齢別住民基本台帳人口",
+      "coverage": "仙台市・町丁目／大字／小字",
+      "resolution": "行政区分・年齢別",
+      "period": "2026年10月1日・過去分",
+      "format": "Excel／5歳階級CSV",
+      "tags": [
+        "仙台",
+        "町丁目",
+        "年齢",
+        "人口"
+      ],
+      "caution": "少数値に秘匿措置あり。秘匿値を推定・復元せず、境界年を合わせる。"
+    },
+    "sendai-pop-dynamics": {
+      "title": "仙台市 推計人口・人口動態（月次）",
+      "coverage": "仙台市・各区",
+      "resolution": "市・行政区",
+      "period": "月次",
+      "format": "CSV／Excel",
+      "tags": [
+        "仙台",
+        "出生",
+        "死亡",
+        "人口移動"
+      ],
+      "caution": "国勢調査基準改訂に伴う時系列を確認。登録人口と推計人口の差に注意。"
+    },
+    "japan-kaigo-benefits": {
+      "title": "介護給付費等実態統計",
+      "coverage": "全国・都道府県等（表別）",
+      "resolution": "行政集計単位",
+      "period": "年次・月次",
+      "format": "公表統計表",
+      "tags": [
+        "介護",
+        "給付費",
+        "高齢者"
+      ],
+      "caution": "審査分の集計であり、要介護者全体・健康状態と同義ではない。"
+    },
+    "japan-medias": {
+      "title": "最近の医療費の動向（MEDIAS）",
+      "coverage": "全国・都道府県",
+      "resolution": "都道府県集計",
+      "period": "月次・年次",
+      "format": "PDF統計表",
+      "tags": [
+        "医療費",
+        "受診",
+        "地域比較"
+      ],
+      "caution": "概算医療費・医療保険医療費の定義が異なる。受診実績を疾病罹患率と混同しない。"
+    },
+    "opera-dist-ann-hls": {
+      "title": "OPERA 年次地表・植生攪乱（30 m）",
+      "coverage": "対象陸域",
+      "resolution": "30 m",
+      "period": "年次（収録は配布先）",
+      "format": "格子データ（GEE）",
+      "tags": [
+        "植生攪乱",
+        "土地変化",
+        "衛星"
+      ],
+      "caution": "攪乱の検出指標。原因や土地利用分類を直接特定するものではない。"
+    },
+    "tallo-v1": {
+      "title": "Tallo 全球樹木形態・樹冠構造データベース",
+      "coverage": "全球の調査地点",
+      "resolution": "樹木・地点記録",
+      "period": "元データ2022年版",
+      "format": "BigQuery／地物表",
+      "tags": [
+        "樹高",
+        "樹冠半径",
+        "樹木実測"
+      ],
+      "caution": "現地調査の集成。地点の偏りと樹種・単位を確認して推定モデルに利用。"
+    },
+    "fao-gaul-2025-l2": {
+      "title": "FAO 全球第2行政階層境界（2025）",
+      "coverage": "全球",
+      "resolution": "第2行政階層",
+      "period": "2025年",
+      "format": "GISベクトル（GEE）",
+      "tags": [
+        "行政界",
+        "地域コード",
+        "結合"
+      ],
+      "caution": "各国で第2行政階層の意味が違う。統計上の地域定義と境界年を確認。"
+    },
+    "csiro-bhi-v4": {
+      "title": "CSIRO 全球生物多様性生息環境指標 v4",
+      "coverage": "全球陸域",
+      "resolution": "約1 km（30秒角）",
+      "period": "2000～2024年（年次）",
+      "format": "格子データ（GEE）",
+      "tags": [
+        "生物多様性",
+        "生息地",
+        "生態系"
+      ],
+      "caution": "生息環境のモデル指標。実際の種数や個体数ではない。"
+    },
+    "jp-pref-land-price": {
+      "title": "都道府県地価調査（国土数値情報 L02）",
+      "coverage": "全国",
+      "resolution": "調査地点",
+      "period": "2026年7月1日（年次）",
+      "format": "GISポイント",
+      "tags": [
+        "地価",
+        "地域経済",
+        "土地利用"
+      ],
+      "caution": "地価は地域の背景要因。個人所得・土地の取引価格とは異なる。"
+    },
+    "jp-public-assistance": {
+      "title": "生活保護 被保護者調査（公開集計）",
+      "coverage": "全国・都道府県・指定都市・中核市（表別）",
+      "resolution": "行政集計単位",
+      "period": "月次",
+      "format": "公表統計表",
+      "tags": [
+        "生活保護",
+        "地域格差",
+        "社会経済"
+      ],
+      "caution": "公開集計のみ。個人の受給や状態の推定は行わない。保護率の分母に注意。"
+    },
+    "miyagi-economic-monthly": {
+      "title": "宮城県 経済月報・主要経済指標",
+      "coverage": "宮城県",
+      "resolution": "県単位",
+      "period": "月次・四半期",
+      "format": "Excel／PDF",
+      "tags": [
+        "宮城",
+        "雇用",
+        "経済"
+      ],
+      "caution": "県全体の集計であり市町村・個人の所得を直接示さない。"
+    },
+    "wb-pip": {
+      "title": "世界銀行 貧困・不平等指標（PIP）",
+      "coverage": "世界各国・地域の集計",
+      "resolution": "国・地域",
+      "period": "2024年までの全球推計等・2026年ナウキャスト",
+      "format": "CSV／API",
+      "tags": [
+        "貧困",
+        "格差",
+        "所得"
+      ],
+      "caution": "国・地域の調査と推計の定義・価格基準を確認。小地域の推定には使えない。"
+    },
+    "wb-wdi": {
+      "title": "世界銀行 世界開発指標（WDI）",
+      "coverage": "世界各国・経済圏・地域",
+      "resolution": "国・地域",
+      "period": "指標別・2025年値等",
+      "format": "統計DB／ダウンロード",
+      "tags": [
+        "開発指標",
+        "社会経済",
+        "SDGs"
+      ],
+      "caution": "各指標の定義、収録年、欠損と国別比較可能性を確認。"
+    }
+  },
+  "sources": {
+    "gee": "Google Earth Engine データカタログ",
+    "nsidc": "NASA／NSIDC 雪氷データセンター",
+    "eumetsat": "EUMETSAT 地表解析プロダクト",
+    "clms": "Copernicus 陸域監視サービス",
+    "cdse": "Copernicus データスペース",
+    "sentinel": "ESA Sentinel 公式情報",
+    "eobs": "Copernicus／ECA&D 欧州気象観測",
+    "gsi": "国土地理院",
+    "estat": "政府統計の総合窓口 e-Stat",
+    "statjp": "総務省統計局",
+    "mhlw": "厚生労働省",
+    "miyagi": "宮城県統計",
+    "mlit": "国土交通省 国土数値情報",
+    "sourcecoop": "Source Cooperative 公開データ",
+    "plateau": "PLATEAU 3D都市モデル",
+    "digitaljp": "デジタル庁／政府データポータル",
+    "gspatial": "G空間情報センター",
+    "sendai": "仙台市オープンデータ",
+    "jaxa": "JAXA 地球観測",
+    "jma": "気象庁",
+    "nies": "国立環境研究所",
+    "nasa": "NASA 地球観測データ",
+    "usgs": "米国地質調査所（USGS）",
+    "noaa": "米国海洋大気庁（NOAA）",
+    "cds": "Copernicus 気候データストア",
+    "ads": "Copernicus 大気データストア",
+    "worldpop": "WorldPop 人口データ",
+    "who": "WHO 世界保健観測所",
+    "worldbank": "世界銀行オープンデータ",
+    "un": "国連データ",
+    "oecd": "OECD データ探索",
+    "gbif": "GBIF 地球規模生物多様性情報機構",
+    "soilgrids": "ISRIC SoilGrids 土壌推定",
+    "datacite": "DataCite DOI検索",
+    "zenodo": "Zenodo 研究データリポジトリ",
+    "stac": "Microsoft Planetary Computer カタログ",
+    "geoportal": "地球観測に関する政府間会合（GEO）",
+    "essd": "学術誌 Earth System Science Data",
+    "scientific-data": "学術誌 Scientific Data",
+    "gsi-research": "国土地理院 研究オープンデータ",
+    "nict-sar": "情報通信研究機構 Pi-SAR X3",
+    "aws-open-data": "AWS 公開データレジストリ",
+    "overture": "Overture Maps Foundation",
+    "geoinformatics": "専門メディア GeoInformatics",
+    "geospect": "地理空間情報 Geospect",
+    "ffpri-press": "森林総合研究所 プレスリリース",
+    "uscensus-idb": "米国国勢調査局 国際人口統計",
+    "ncc-cancer-stat": "国立がん研究センター がん統計"
+  }
+}

@@ -33,6 +33,20 @@ def merge(seed,shards):
     assert sid in s,'unknown source';s[sid].update(status='checked',last_checked_at=x['observed_at'])
    if stamp(x['observed_at'])>stamp(result['updated_at']):result['updated_at']=x['observed_at']
  result.update(datasets=list(d.values()),events=list(e.values()),sources=list(s.values()),runs=list(r.values()));return result
+def validate_ja(a):
+ assert all(isinstance(a.get(k),str) and a[k].strip() for k in ('title','coverage','resolution','period','format','caution'))
+ assert isinstance(a.get('tags'),list) and a['tags'] and all(isinstance(t,str) and t.strip() for t in a['tags'])
+def annotations(c,data):
+ p=data/'annotations-ja.json'
+ if not p.exists(): return c
+ a=read(p);assert a['schema_version']==1
+ ds=keyed(c['datasets']);ss=keyed(c['sources'])
+ assert set(a['datasets'])<=set(ds) and set(a['sources'])<=set(ss),'unknown annotation ID'
+ for i,v in a['datasets'].items():
+  validate_ja(v);d=ds[i];d['ja']={**v,**d.get('ja',{})}
+ for i,v in a['sources'].items():
+  assert isinstance(v,str) and v.strip();ss[i].setdefault('name_ja',v)
+ return c
 def validate(c):
  assert c['schema_version']==1;epoch=day(c['epoch']);day(c['backfill_end']);stamp(c['updated_at'])
  cs=keyed(c['categories']);ds=keyed(c['datasets']);ss=keyed(c['sources']);es=keyed(c['events']);rs=keyed(c['runs'])
@@ -45,6 +59,7 @@ def validate(c):
   assert d['category'] in cs and d['source_id'] in ss and d['access_status'] in ACCESS and d['status'] in {'active','reference','retired','deprecated'}
   assert isinstance(d['tags'],list) and all(isinstance(x,str) for x in d['tags']);url(d['access_url'])
   assert stamp(d['last_verified_at'])>=stamp(d['first_seen_at'])
+  if 'ja' in d:validate_ja(d['ja'])
  for e in es.values():
   assert e['dataset_id'] in ds and e['type'] in KINDS
   assert e['mode'] in {'retrospective','live'} and e['date_basis'] in {'official_release','catalog_entry','access_change','official_posting','paper_publication','announcement'}
@@ -69,12 +84,12 @@ def load(data=DATA):
  for m in ms:
   assert dt.date.fromisoformat(m+'-01')
   sh=read(data/'months'/(m+'.json'));assert sh['month']==m;shards.append(sh)
- c=merge(seed,shards);assert idx==make_index(c,ms),'index mismatch';return c
+ c=merge(seed,shards);assert idx==make_index(c,ms),'index mismatch';return annotations(c,data)
 if __name__=='__main__':
  p=argparse.ArgumentParser();p.add_argument('command',choices=['validate','export','reindex']);p.add_argument('--output',type=Path);p.add_argument('--data-dir',type=Path,default=DATA);a=p.parse_args()
  if a.command=='reindex':
   months=sorted(x.stem for x in (a.data_dir/'months').glob('*.json'))
-  c=merge(read(a.data_dir/'catalog.json'),[read(a.data_dir/'months'/f'{m}.json') for m in months]);print(validate(c));write(a.data_dir/'index.json',make_index(c,months))
+  c=merge(read(a.data_dir/'catalog.json'),[read(a.data_dir/'months'/f'{m}.json') for m in months]);print(validate(annotations(c,a.data_dir)));write(a.data_dir/'index.json',make_index(c,months))
  else:
   c=load(a.data_dir);print(validate(c))
   if a.command=='export':assert a.output;write(a.output,c)

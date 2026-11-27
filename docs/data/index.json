@@ -3,8 +3,16 @@
   "months": [
     "2026-11"
   ],
-  "updated_at": "2026-11-27T11:39:44+09:00",
+  "updated_at": "2026-11-27T12:23:02+09:00",
   "datasets": [
+    {
+      "id": "ait-global-no2",
+      "title": "Air Transformer (AiT) global daily nitrogen dioxide",
+      "publisher": "Jiangshan Mu ほか",
+      "category": "air",
+      "identifier": "10.5281/zenodo.13842191",
+      "access_url": "https://doi.org/10.5281/zenodo.13842191"
+    },
     {
       "id": "biopama-oil-palm-v12",
       "title": "Global Oil Palm Extent and Planting Year (1990–2021) v1.2",
@@ -12,6 +20,46 @@
       "category": "vegetation",
       "identifier": "BIOPAMA/GlobalOilPalm/v1_2",
       "access_url": "https://developers.google.com/earth-engine/datasets/catalog/BIOPAMA_GlobalOilPalm_v1_2"
+    },
+    {
+      "id": "blendr-ocean-oxygen",
+      "title": "BLENDR global monthly dissolved oxygen",
+      "publisher": "Mingyu Han ほか",
+      "category": "water",
+      "identifier": "10.5281/zenodo.19705526",
+      "access_url": "https://doi.org/10.5281/zenodo.19705526"
+    },
+    {
+      "id": "central-eu-meteorological",
+      "title": "Spatially resolved meteorological and ancillary data Central Europe",
+      "publisher": "Marc Aurel Vischer ほか",
+      "category": "climate",
+      "identifier": "10.4211/hs.d7f2cbb587ab4a75ac7987854e8f62ca",
+      "access_url": "https://doi.org/10.4211/hs.d7f2cbb587ab4a75ac7987854e8f62ca"
+    },
+    {
+      "id": "china-soc-density",
+      "title": "1 km soil organic carbon density China",
+      "publisher": "Yi Dong ほか",
+      "category": "soil",
+      "identifier": "10.6084/m9.figshare.27290310.v2",
+      "access_url": "https://doi.org/10.6084/m9.figshare.27290310.v2"
+    },
+    {
+      "id": "china-soil-temperature",
+      "title": "Spatially adaptive multi-layer daily soil temperature China",
+      "publisher": "Xuetong Wang ほか",
+      "category": "soil",
+      "identifier": "10.11888/Terre.tpdc.302333",
+      "access_url": "https://doi.org/10.11888/Terre.tpdc.302333"
+    },
+    {
+      "id": "cnps-met",
+      "title": "CNPS-Met 25 km daily China weather and extremes",
+      "publisher": "Feimin Zhang ほか",
+      "category": "climate",
+      "identifier": "10.12072/ncdc.nieer.db6972.2025",
+      "access_url": "https://doi.org/10.12072/ncdc.nieer.db6972.2025"
     },
     {
       "id": "coastal-rrs-china-us",
@@ -46,12 +94,28 @@
       "access_url": "https://doi.org/10.48670/mds-00383"
     },
     {
+      "id": "cropsight-us",
+      "title": "CropSight-US object-based crop type ground truth",
+      "publisher": "Zhijie Zhou ほか",
+      "category": "vegetation",
+      "identifier": "10.5281/zenodo.15702414",
+      "access_url": "https://doi.org/10.5281/zenodo.15702414"
+    },
+    {
       "id": "csiro-bhi-v4",
       "title": "CSIRO Global Biodiversity Indicators v4",
       "publisher": "CSIRO",
       "category": "ecology",
       "identifier": "CSIRO/BHI/v4",
       "access_url": "https://developers.google.com/earth-engine/datasets/catalog/CSIRO_BHI_v4"
+    },
+    {
+      "id": "dayu-gcp",
+      "title": "DaYu-GCP all-day global cloud properties",
+      "publisher": "Lingxiao Zhao ほか",
+      "category": "climate",
+      "identifier": "10.57760/sciencedb.26292",
+      "access_url": "https://doi.org/10.57760/sciencedb.26292"
     },
     {
       "id": "deforestation-consumption-emissions",
@@ -110,6 +174,30 @@
       "access_url": "https://surfobs.climate.copernicus.eu/dataaccess/access_eobs.php"
     },
     {
+      "id": "esa-biomass-v6",
+      "title": "ESA CCI Above-Ground Biomass v6.0",
+      "publisher": "ESA Biomass CCI",
+      "category": "vegetation",
+      "identifier": "ESA/CCI/Above_Ground_Biomass/V6_0",
+      "access_url": "https://developers.google.com/earth-engine/datasets/catalog/ESA_CCI_Above_Ground_Biomass_V6_0"
+    },
+    {
+      "id": "eu-traffic-co2",
+      "title": "High spatiotemporal resolution traffic CO₂ emission maps for 20 European cities",
+      "publisher": "Qinren Shi ほか",
+      "category": "urban",
+      "identifier": "10.5281/zenodo.16600210",
+      "access_url": "https://doi.org/10.5281/zenodo.16600210"
+    },
+    {
+      "id": "europe-forest-structure",
+      "title": "Structural diversity of European forests",
+      "publisher": "Marco Girardello ほか",
+      "category": "vegetation",
+      "identifier": "10.6084/m9.figshare.26058868.v1",
+      "access_url": "https://doi.org/10.6084/m9.figshare.26058868.v1"
+    },
+    {
       "id": "european-forest-types-grid",
       "title": "Gridded European Forest Types map",
       "publisher": "Giannetti et al.",
@@ -126,12 +214,44 @@
       "access_url": "https://developers.google.com/earth-engine/datasets/catalog/FAO_GAUL_2025_level2"
     },
     {
+      "id": "forest-disturbance-regimes",
+      "title": "Global forest disturbance regimes from biomass",
+      "publisher": "Siyuan Wang ほか",
+      "category": "vegetation",
+      "identifier": "10.17617/3.EF4QGR",
+      "access_url": "https://doi.org/10.17617/3.EF4QGR"
+    },
+    {
       "id": "gedi-grid-6km",
       "title": "Gridded GEDI Vegetation Structure Metrics and Biomass Density, 6KM",
       "publisher": "NASA / LARSE",
       "category": "vegetation",
       "identifier": null,
       "access_url": "https://developers.google.com/earth-engine/datasets/catalog/LARSE_GEDI_GRIDDEDVEG_002_V1_6KM"
+    },
+    {
+      "id": "gems-ger",
+      "title": "GEMS-GER benchmark groundwater levels",
+      "publisher": "Marc Ohmer ほか",
+      "category": "water",
+      "identifier": "10.5281/zenodo.15530171",
+      "access_url": "https://doi.org/10.5281/zenodo.15530171"
+    },
+    {
+      "id": "geos-cf-ana-v2",
+      "title": "GEOS-CF ana tavg1hr v2",
+      "publisher": "NASA GMAO",
+      "category": "air",
+      "identifier": "NASA/GEOS-CF/v2/ana/tavg1hr",
+      "access_url": "https://developers.google.com/earth-engine/datasets/catalog/NASA_GEOS-CF_v2_ana_tavg1hr"
+    },
+    {
+      "id": "german-small-lakes",
+      "title": "German Small Lake and Pond Inventory",
+      "publisher": "Alexander Wachholz ほか",
+      "category": "water",
+      "identifier": "10.5281/zenodo.14228168",
+      "access_url": "https://doi.org/10.5281/zenodo.14228168"
     },
     {
       "id": "ghsl-ghs-age",
@@ -142,6 +262,14 @@
       "access_url": "https://registry.opendata.aws/ghs-age/"
     },
     {
+      "id": "glbd-fed",
+      "title": "GLBD-FED global in-situ daily temperature",
+      "publisher": "Su Yang ほか",
+      "category": "climate",
+      "identifier": "10.5281/zenodo.17895292",
+      "access_url": "https://doi.org/10.5281/zenodo.17895292"
+    },
+    {
       "id": "global-gwsa-1km",
       "title": "High-resolution global groundwater storage anomalies (1 km)",
       "publisher": "Chen Zhang et al.",
@@ -150,12 +278,36 @@
       "access_url": "https://doi.org/10.12072/ncdc.hydrology.db7323.2026"
     },
     {
+      "id": "global-snowmelt-onset",
+      "title": "Global snowmelt runoff onset from Sentinel-1 SAR",
+      "publisher": "Eric Gagliano ほか",
+      "category": "water",
+      "identifier": "10.5281/zenodo.16953614",
+      "access_url": "https://doi.org/10.5281/zenodo.16953614"
+    },
+    {
+      "id": "global-storm-surge",
+      "title": "Global storm surges and extreme sea levels ERA5",
+      "publisher": "Natalia Aleksandrova ほか",
+      "category": "hazards",
+      "identifier": "10.24381/cds.a6d42d60",
+      "access_url": "https://doi.org/10.24381/cds.a6d42d60"
+    },
+    {
       "id": "global-tbase",
       "title": "Global residential building energy-demand base temperatures",
       "publisher": "He et al.",
       "category": "urban",
       "identifier": "10.6084/m9.figshare.30646376.v2",
       "access_url": "https://doi.org/10.6084/m9.figshare.30646376.v2"
+    },
+    {
+      "id": "globmap-ffp",
+      "title": "GlobMap FFP Landsat forest fire patches",
+      "publisher": "Jiaying He ほか",
+      "category": "hazards",
+      "identifier": "10.5281/zenodo.17638167",
+      "access_url": "https://doi.org/10.5281/zenodo.17638167"
     },
     {
       "id": "glosvet",
@@ -220,6 +372,38 @@
       "category": "hazards",
       "identifier": null,
       "access_url": "https://research-opendata.gsi.go.jp/tech_data/2026-006-C/2026-006-C-lp.html"
+    },
+    {
+      "id": "hansen-gfc-2025",
+      "title": "Hansen Global Forest Change v1.13",
+      "publisher": "University of Maryland / Hansen ほか",
+      "category": "vegetation",
+      "identifier": "UMD/hansen/global_forest_change_2025_v1_13",
+      "access_url": "https://developers.google.com/earth-engine/datasets/catalog/UMD_hansen_global_forest_change_2025_v1_13"
+    },
+    {
+      "id": "hdm-plot",
+      "title": "HDM-Plot vegetation communities",
+      "publisher": "Yili Jin ほか",
+      "category": "ecology",
+      "identifier": "10.6084/m9.figshare.32706207",
+      "access_url": "https://doi.org/10.6084/m9.figshare.32706207"
+    },
+    {
+      "id": "indicators-climate-2025",
+      "title": "Indicators of Global Climate Change 2025",
+      "publisher": "Piers M. Forster ほか",
+      "category": "climate",
+      "identifier": "10.5281/zenodo.7883757",
+      "access_url": "https://doi.org/10.5281/zenodo.7883757"
+    },
+    {
+      "id": "israd-v2",
+      "title": "International Soil Radiocarbon Database v2.9.8",
+      "publisher": "Sophie F. von Fromm ほか",
+      "category": "soil",
+      "identifier": "10.5281/zenodo.17860507",
+      "access_url": "https://doi.org/10.5281/zenodo.17860507"
     },
     {
       "id": "japan-hospital-report",
@@ -294,6 +478,78 @@
       "access_url": "https://developers.google.com/earth-engine/datasets/catalog/JAXA_GPM_L3_GSMaP_v9_operational"
     },
     {
+      "id": "jp-admin-n03",
+      "title": "全国行政区域（国土数値情報 N03）",
+      "publisher": "国土交通省",
+      "category": "administrative",
+      "identifier": "N03",
+      "access_url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
+    },
+    {
+      "id": "jp-basic-living-2025",
+      "title": "国民生活基礎調査（2025年）",
+      "publisher": "厚生労働省",
+      "category": "socioeconomic",
+      "identifier": null,
+      "access_url": "https://www.e-stat.go.jp/stat-search/files?layout=dataset&month=0&page=1&toukei=00450061&tstat=000001244376&year=20250"
+    },
+    {
+      "id": "jp-cancer-stat",
+      "title": "がん統計・全国がん登録等の公開集計表",
+      "publisher": "国立がん研究センター",
+      "category": "health",
+      "identifier": null,
+      "access_url": "https://ganjoho.jp/reg_stat/statistics/data/dl/index.html"
+    },
+    {
+      "id": "jp-community-health",
+      "title": "地域保健・健康増進事業報告（2024年度）",
+      "publisher": "厚生労働省",
+      "category": "health",
+      "identifier": null,
+      "access_url": "https://www.mhlw.go.jp/toukei/saikin/hw/c-hoken/24/dl/R06gaikyo.pdf"
+    },
+    {
+      "id": "jp-land-price-kouji",
+      "title": "全国地価公示データ（2026年版）",
+      "publisher": "国土交通省",
+      "category": "socioeconomic",
+      "identifier": "L01",
+      "access_url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-L01-2026.html"
+    },
+    {
+      "id": "jp-landslide-zones",
+      "title": "土砂災害警戒区域（国土数値情報 A33）",
+      "publisher": "国土交通省",
+      "category": "hazards",
+      "identifier": "A33",
+      "access_url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-A33-2025.html"
+    },
+    {
+      "id": "jp-life-table2025",
+      "title": "令和7年簡易生命表",
+      "publisher": "厚生労働省",
+      "category": "health",
+      "identifier": null,
+      "access_url": "https://www.mhlw.go.jp/toukei/saikin/hw/life/life25/index.html"
+    },
+    {
+      "id": "jp-national-forest",
+      "title": "国有林野データ（国土数値情報 A45）",
+      "publisher": "国土交通省",
+      "category": "vegetation",
+      "identifier": "A45",
+      "access_url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-A45-2024.html"
+    },
+    {
+      "id": "jp-pluvial-inundation",
+      "title": "雨水出水（内水）浸水想定区域（A51）",
+      "publisher": "国土交通省",
+      "category": "hazards",
+      "identifier": "A51",
+      "access_url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-A51-2025.html"
+    },
+    {
       "id": "jp-pop-estimates",
       "title": "人口推計（各月1日現在人口）",
       "publisher": "総務省統計局",
@@ -318,12 +574,44 @@
       "access_url": "https://www.e-stat.go.jp/stat-search/files?stat_infid=000040521935"
     },
     {
+      "id": "jp-rail-n02",
+      "title": "全国鉄道路線・駅（国土数値情報 N02）",
+      "publisher": "国土交通省",
+      "category": "urban",
+      "identifier": "N02",
+      "access_url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N02-2025.html"
+    },
+    {
       "id": "jp-resident-migration",
       "title": "住民基本台帳人口移動報告（月次）",
       "publisher": "総務省統計局",
       "category": "population",
       "identifier": null,
       "access_url": "https://www.stat.go.jp/data/idou/"
+    },
+    {
+      "id": "jp-road-n13",
+      "title": "全国道路中心線（国土数値情報 N13）",
+      "publisher": "国土交通省",
+      "category": "urban",
+      "identifier": "N13",
+      "access_url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N13-2024.html"
+    },
+    {
+      "id": "jp-station-passengers",
+      "title": "駅別乗降客数（国土数値情報 S12）",
+      "publisher": "国土交通省",
+      "category": "urban",
+      "identifier": "S12",
+      "access_url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-S12-2024.html"
+    },
+    {
+      "id": "jp-wage-pref",
+      "title": "賃金構造基本統計調査（都道府県別）",
+      "publisher": "厚生労働省",
+      "category": "socioeconomic",
+      "identifier": null,
+      "access_url": "https://www.e-stat.go.jp/stat-search/files?cycle=0&tclass=000001229518"
     },
     {
       "id": "jrc-forest-types-2020-v2",
@@ -342,6 +630,14 @@
       "access_url": "https://developers.google.com/earth-engine/datasets/catalog/JRC_GFC2020_V4"
     },
     {
+      "id": "lhsif",
+      "title": "Long-term harmonized multi-satellite SIF (LHSIF)",
+      "publisher": "Chu Zou ほか",
+      "category": "vegetation",
+      "identifier": "10.5281/zenodo.16394372",
+      "access_url": "https://doi.org/10.5281/zenodo.16394372"
+    },
+    {
       "id": "lsa-saf-endvi",
       "title": "EPS Normalized Difference Vegetation Index (ENDVI)",
       "publisher": "EUMETSAT LSA SAF",
@@ -356,6 +652,22 @@
       "category": "climate",
       "identifier": "10.5281/zenodo.17778992",
       "access_url": "https://doi.org/10.5281/zenodo.17778992"
+    },
+    {
+      "id": "map-access-city",
+      "title": "Malaria Atlas Project Accessibility to Cities 2015",
+      "publisher": "Malaria Atlas Project",
+      "category": "urban",
+      "identifier": "projects/malariaatlasproject/assets/accessibility/accessibility_to_cities/2015_v1_0",
+      "access_url": "https://developers.google.com/earth-engine/datasets/catalog/projects_malariaatlasproject_assets_accessibility_accessibility_to_cities_2015_v1_0"
+    },
+    {
+      "id": "map-access-health",
+      "title": "Malaria Atlas Project Accessibility to Healthcare 2019",
+      "publisher": "Malaria Atlas Project",
+      "category": "health",
+      "identifier": "projects/malariaatlasproject/assets/accessibility/accessibility_to_healthcare/2019",
+      "access_url": "https://developers.google.com/earth-engine/datasets/catalog/projects_malariaatlasproject_assets_accessibility_accessibility_to_healthcare_2019"
     },
     {
       "id": "miyagi-economic-monthly",
@@ -390,6 +702,14 @@
       "access_url": "https://doi.org/10.5281/zenodo.17354864"
     },
     {
+      "id": "naip-chm",
+      "title": "A 0.6-meter resolution canopy height model for the contiguous United States",
+      "publisher": "Scott L. Morford ほか",
+      "category": "vegetation",
+      "identifier": "projects/naip-chm/assets/conus-structure-model",
+      "access_url": "http://rangeland.ntsg.umt.edu/data/naip-chm/"
+    },
+    {
       "id": "nasa-viirs-vj209h1-v2",
       "title": "VJ209H1: VIIRS Surface Reflectance 8-Day L3 Global 500m",
       "publisher": "NASA LP DAAC / USGS",
@@ -412,6 +732,14 @@
       "category": "imagery",
       "identifier": null,
       "access_url": "https://pi-sarx3.nict.go.jp/"
+    },
+    {
+      "id": "noaa-viirs-aod-v3",
+      "title": "VIIRS Aerosol Optical Depth and Aerosol Particle Size EDRs V3",
+      "publisher": "NOAA",
+      "category": "air",
+      "identifier": "NOAA/VIIRS/AOD_EDR/V3",
+      "access_url": "https://developers.google.com/earth-engine/datasets/catalog/NOAA_VIIRS_AOD_EDR_V3"
     },
     {
       "id": "nsidc-bedmachine-greenland-v7",
@@ -446,12 +774,36 @@
       "access_url": "https://doi.org/10.5067/1M2W6PZRN4VD"
     },
     {
+      "id": "nz-beachtopo30",
+      "title": "NZ-BeachTopo30 national beach topography",
+      "publisher": "Yuhao Wang ほか",
+      "category": "terrain",
+      "identifier": "10.5281/zenodo.17785546",
+      "access_url": "https://doi.org/10.5281/zenodo.17785546"
+    },
+    {
       "id": "oecd-europe-health-2026",
       "title": "Health at a Glance: Europe 2026 data explorer",
       "publisher": "OECD / European Commission",
       "category": "health",
       "identifier": null,
       "access_url": "https://www.oecd.org/en/data/dashboards/health-at-a-glance-europe-2026-data-explorer.html"
+    },
+    {
+      "id": "openet-ensemble-v21",
+      "title": "OpenET Ensemble Monthly Evapotranspiration v2.1",
+      "publisher": "OpenET Inc.",
+      "category": "water",
+      "identifier": "projects/openet/assets/ensemble/conus/gridmet/monthly/v2_1",
+      "access_url": "https://developers.google.com/earth-engine/datasets/catalog/projects_openet_assets_ensemble_conus_gridmet_monthly_v2_1"
+    },
+    {
+      "id": "openlandmap-soildb",
+      "title": "OpenLandMap-soildb: global 30 m soil information",
+      "publisher": "OpenGeoHub Foundation・研究チーム",
+      "category": "soil",
+      "identifier": "10.5281/zenodo.15470431",
+      "access_url": "https://doi.org/10.5281/zenodo.15470431"
     },
     {
       "id": "opensat4weather",
@@ -470,12 +822,36 @@
       "access_url": "https://developers.google.com/earth-engine/datasets/catalog/OPERA_DIST_L3_DIST-ANN-HLS_V1"
     },
     {
+      "id": "opera-dswx-hls",
+      "title": "OPERA DSWx-HLS V1",
+      "publisher": "NASA JPL",
+      "category": "water",
+      "identifier": "OPERA/DSWX/L3_V1/HLS",
+      "access_url": "https://developers.google.com/earth-engine/datasets/catalog/OPERA_DSWX_L3_V1_HLS"
+    },
+    {
+      "id": "opera-dswx-s1",
+      "title": "OPERA DSWx-S1 V1",
+      "publisher": "NASA JPL",
+      "category": "water",
+      "identifier": "OPERA/DSWX/L3_V1/S1",
+      "access_url": "https://developers.google.com/earth-engine/datasets/catalog/OPERA_DSWX_L3_V1_S1"
+    },
+    {
       "id": "overture-maps",
       "title": "Overture Maps — global open base maps",
       "publisher": "Overture Maps Foundation",
       "category": "urban",
       "identifier": null,
       "access_url": "https://docs.overturemaps.org/getting-data/"
+    },
+    {
+      "id": "ozrica",
+      "title": "OzRiCa Australian riverine carbon database",
+      "publisher": "Francesco Ulloa-Cedamanos ほか",
+      "category": "water",
+      "identifier": "10.4211/hs.9aa735254e7e424ca18603c047d02f50",
+      "access_url": "https://doi.org/10.4211/hs.9aa735254e7e424ca18603c047d02f50"
     },
     {
       "id": "parallelclim-westus",
@@ -494,6 +870,14 @@
       "access_url": "https://www.mlit.go.jp/plateau/open-data/"
     },
     {
+      "id": "potsdam-soil-moisture",
+      "title": "Potsdam Soil Moisture Observatory",
+      "publisher": "Peter M. Grosse ほか",
+      "category": "soil",
+      "identifier": "10.23728/b2share.bxamy-4zh85",
+      "access_url": "https://doi.org/10.23728/b2share.bxamy-4zh85"
+    },
+    {
       "id": "sendai-chome-age",
       "title": "仙台市 町名別年齢別住民基本台帳人口",
       "publisher": "仙台市",
@@ -502,12 +886,36 @@
       "access_url": "https://www.city.sendai.jp/chosatoke/shise/toke/jinko/chomebetsu.html"
     },
     {
+      "id": "sendai-health-yearbook",
+      "title": "仙台市保健統計年報",
+      "publisher": "仙台市",
+      "category": "health",
+      "identifier": null,
+      "access_url": "https://www.city.sendai.jp/hokensomu/kurashi/kenkotofukushi/kenkoiryo/chosa/kekka/nenpo/index.html"
+    },
+    {
       "id": "sendai-pop-dynamics",
       "title": "仙台市 推計人口及び人口動態（月次）",
       "publisher": "仙台市",
       "category": "population",
       "identifier": null,
       "access_url": "https://data.city.sendai.jp/dataset/suirui_jinko"
+    },
+    {
+      "id": "sendai-stat-yearbook",
+      "title": "仙台市統計書（令和7年版）",
+      "publisher": "仙台市",
+      "category": "socioeconomic",
+      "identifier": null,
+      "access_url": "https://www.city.sendai.jp/chosatoke/shise/toke/tokesho/r07-01.html"
+    },
+    {
+      "id": "sentinel1d-preliminary",
+      "title": "Preliminary Copernicus Sentinel-1D dataset",
+      "publisher": "ESA / Copernicus",
+      "category": "imagery",
+      "identifier": null,
+      "access_url": "https://dataspace.copernicus.eu/news/2026-3-30-release-preliminary-copernicus-sentinel-1d-dataset"
     },
     {
       "id": "sentinel5p-l2",
@@ -542,12 +950,28 @@
       "access_url": "https://doi.org/10.4121/dfbe9109-d058-4a64-a5b4-1cc9d9a5f836"
     },
     {
+      "id": "spei-base-211",
+      "title": "SPEIbase v2.11",
+      "publisher": "CSIC",
+      "category": "climate",
+      "identifier": "CSIC/SPEI/2_11",
+      "access_url": "https://developers.google.com/earth-engine/datasets/catalog/CSIC_SPEI_2_11"
+    },
+    {
       "id": "sstci-daily",
       "title": "Standardized Soil Moisture–Temperature Compound Index (SSTCI)",
       "publisher": "Rukhshinda Aftab et al.",
       "category": "hazards",
       "identifier": "10.5281/zenodo.18280747",
       "access_url": "https://doi.org/10.5281/zenodo.18280747"
+    },
+    {
+      "id": "sysu-twsa",
+      "title": "SYSU TWSA v1.0 global terrestrial water storage anomalies",
+      "publisher": "Yuhao Xiong ほか",
+      "category": "water",
+      "identifier": "10.11888/Terre.tpdc.303322",
+      "access_url": "https://doi.org/10.11888/Terre.tpdc.303322"
     },
     {
       "id": "tallo-v1",
@@ -558,6 +982,30 @@
       "access_url": "https://developers.google.com/earth-engine/datasets/catalog/TALLO_TALLO_V1"
     },
     {
+      "id": "tnc-human-modification-300m",
+      "title": "TNC Global Human Modification v3 Change-Consistent",
+      "publisher": "The Nature Conservancy",
+      "category": "urban",
+      "identifier": "TNC/HM/v3/300m_c",
+      "access_url": "https://developers.google.com/earth-engine/datasets/catalog/TNC_HM_v3_300m_c"
+    },
+    {
+      "id": "tnc-human-modification-90m",
+      "title": "TNC Global Human Modification v3 Static Snapshot",
+      "publisher": "The Nature Conservancy",
+      "category": "urban",
+      "identifier": "TNC/HM/v3/90m_s",
+      "access_url": "https://developers.google.com/earth-engine/datasets/catalog/TNC_HM_v3_90m_s"
+    },
+    {
+      "id": "toms-omi-ozone-v4",
+      "title": "TOMS and OMI Merged Ozone Data v4",
+      "publisher": "NASA GES DISC",
+      "category": "air",
+      "identifier": "TOMS/MERGED_V4",
+      "access_url": "https://developers.google.com/earth-engine/datasets/catalog/TOMS_MERGED_V4"
+    },
+    {
       "id": "tsukuba-roadkill",
       "title": "Tsukuba roadkill database (11-year citizen reports)",
       "publisher": "Shoma Jingu et al.",
@@ -566,12 +1014,60 @@
       "access_url": "https://www.gbif.org/dataset/5a831f4f-fa73-4a49-ab0a-890db8e3ad5b/download"
     },
     {
+      "id": "twstore",
+      "title": "TWSTORE multidecadal terrestrial water storage",
+      "publisher": "Charlotte Hacker ほか",
+      "category": "water",
+      "identifier": "10.5281/zenodo.15827789",
+      "access_url": "https://doi.org/10.5281/zenodo.15827789"
+    },
+    {
       "id": "us-census-idb",
       "title": "International Database (IDB): population estimates and projections",
       "publisher": "US Census Bureau",
       "category": "population",
       "identifier": null,
       "access_url": "https://www.census.gov/data-tools/demo/idb/"
+    },
+    {
+      "id": "usda-solus100",
+      "title": "SOLUS Soil properties 100m",
+      "publisher": "USDA-ARS",
+      "category": "soil",
+      "identifier": "USDA/SOLUS100/V0",
+      "access_url": "https://developers.google.com/earth-engine/datasets/catalog/USDA_SOLUS100_V0"
+    },
+    {
+      "id": "usfs-tcc-v2025-6",
+      "title": "USFS Tree Canopy Cover v2025-6",
+      "publisher": "USDA Forest Service",
+      "category": "vegetation",
+      "identifier": "projects/gtac-data-publish/assets/TCC/Product_Version/2025-6",
+      "access_url": "https://developers.google.com/earth-engine/datasets/catalog/projects_gtac-data-publish_assets_TCC_Product_Version_2025-6"
+    },
+    {
+      "id": "viirs-albedo-1km",
+      "title": "VNP43MA3 BRDF/Albedo Daily",
+      "publisher": "NASA LP DAAC",
+      "category": "climate",
+      "identifier": "NASA/VIIRS/002/VNP43MA3",
+      "access_url": "https://developers.google.com/earth-engine/datasets/catalog/NASA_VIIRS_002_VNP43MA3"
+    },
+    {
+      "id": "viirs-burned-v2",
+      "title": "VNP64A1.002 Burned Area Monthly L4 Global",
+      "publisher": "NASA LP DAAC",
+      "category": "hazards",
+      "identifier": "NASA/VIIRS/002/VNP64A1",
+      "access_url": "https://developers.google.com/earth-engine/datasets/catalog/NASA_VIIRS_002_VNP64A1"
+    },
+    {
+      "id": "viirs-phenology-v2",
+      "title": "VNP22Q2.002 Land Surface Phenology Yearly",
+      "publisher": "NASA LP DAAC",
+      "category": "vegetation",
+      "identifier": "NASA/VIIRS/002/VNP22Q2",
+      "access_url": "https://developers.google.com/earth-engine/datasets/catalog/NASA_VIIRS_002_VNP22Q2"
     },
     {
       "id": "vulcan-ahf",
@@ -598,103 +1094,204 @@
       "access_url": "https://data.worldbank.org/"
     },
     {
+      "id": "who-world-health-2026",
+      "title": "World Health Statistics 2026",
+      "publisher": "WHO（世界保健機関）",
+      "category": "health",
+      "identifier": null,
+      "access_url": "https://data.who.int/"
+    },
+    {
       "id": "worldpop-r2025a-100m",
       "title": "WorldPop Global Project Population Data (R2025A): Estimated Residential Population",
       "publisher": "WorldPop",
       "category": "population",
       "identifier": "WorldPop/GP/100m/R2025A/v1/pop",
       "access_url": "https://developers.google.com/earth-engine/datasets/catalog/WorldPop_GP_100m_R2025A_v1_pop"
+    },
+    {
+      "id": "wri-drivers-forest-loss",
+      "title": "WRI/Google DeepMind Global Drivers of Forest Loss v1.3",
+      "publisher": "World Resources Institute / Google DeepMind",
+      "category": "vegetation",
+      "identifier": "projects/landandcarbon/assets/wri_gdm_drivers_forest_loss_1km/v1_3_2001_2025",
+      "access_url": "https://developers.google.com/earth-engine/datasets/catalog/projects_landandcarbon_assets_wri_gdm_drivers_forest_loss_1km_v1_3_2001_2025"
+    },
+    {
+      "id": "yrd-wind-1km",
+      "title": "YRD1km hourly 3D wind field",
+      "publisher": "Zhengyan Zhang ほか",
+      "category": "climate",
+      "identifier": "10.57760/sciencedb.23752",
+      "access_url": "https://doi.org/10.57760/sciencedb.23752"
     }
   ],
   "event_ids": [
+    "ait-global-no2--2026-05-05--research_publication",
     "biopama-oil-palm-v12--2026-10-21--catalog_added",
+    "blendr-ocean-oxygen--2026-06-03--research_publication",
+    "central-eu-meteorological--2026-05-08--research_publication",
+    "china-soc-density--2026-02-02--research_publication",
+    "china-soil-temperature--2026-01-06--research_publication",
+    "cnps-met--2026-06-02--research_publication",
     "coastal-rrs-china-us--2026-10-13--research_publication",
+    "copernicus-dem--2026-07-14--catalog_added",
     "copernicus-dem--2026-10-26--access_update",
     "copernicus-protected2021--2026-11-06--new_dataset",
     "cora-oa--2026-11-24--research_publication",
+    "cropsight-us--2026-05-08--research_publication",
     "csiro-bhi-v4--2026-09-23--catalog_added",
+    "dayu-gcp--2026-03-10--research_publication",
     "deforestation-consumption-emissions--2026-11-17--research_publication",
     "dep-intertidal--2026-09-30--catalog_added",
     "dep-seagrass--2026-09-30--catalog_added",
     "dep-vegetation-height--2026-09-30--catalog_added",
+    "ec-jp-census2025--2026-05-29--data_update",
     "ec-jp-census2025--2026-09-29--data_update",
     "egms-basic--2026-11-04--data_update",
     "eobs--2026-10-15--data_update",
     "eobs--2026-10-29--new_version",
     "eobs--2026-11-12--data_update",
+    "esa-biomass-v6--2026-05-05--catalog_added",
+    "eu-traffic-co2--2026-02-05--research_publication",
+    "europe-forest-structure--2026-04-16--research_publication",
     "european-forest-types-grid--2026-09-04--research_publication",
     "fao-gaul-2025-l2--2026-09-23--catalog_added",
+    "forest-disturbance-regimes--2026-08-18--research_publication",
+    "gems-ger--2026-01-05--research_publication",
+    "geos-cf-ana-v2--2026-07-14--catalog_added",
+    "german-small-lakes--2026-01-06--research_publication",
     "ghsl-ghs-age--2026-10-12--catalog_added",
+    "glbd-fed--2026-08-03--research_publication",
     "global-gwsa-1km--2026-10-19--research_publication",
+    "global-snowmelt-onset--2026-08-14--research_publication",
+    "global-storm-surge--2026-08-04--research_publication",
     "global-tbase--2026-10-09--research_publication",
+    "globmap-ffp--2026-08-20--research_publication",
     "glosvet--2026-09-16--research_publication",
     "google-gem15-v1--2026-10-13--catalog_added",
+    "gsi-dem--2026-03-07--access_update",
     "gsi-dem--2026-10-07--correction",
+    "gsi-fgd--2026-03-07--access_update",
     "gsi-fgd--2026-10-30--data_update",
+    "gsi-historic-terrain--2026-03-30--new_dataset",
+    "gsi-historic-terrain--2026-05-28--data_update",
+    "gsi-historic-terrain--2026-07-16--data_update",
     "gsi-historic-terrain--2026-09-08--format_update",
     "gsi-slope-quartermesh--2026-09-11--new_dataset",
     "gsi-tohoku-gnss-aseismic--2026-09-02--new_dataset",
+    "hansen-gfc-2025--2026-05-12--catalog_added",
+    "hdm-plot--2026-07-02--research_publication",
+    "indicators-climate-2025--2026-06-11--research_publication",
+    "israd-v2--2026-08-10--research_publication",
     "japan-hospital-report--2026-11-06--data_update",
     "japan-kaigo-benefits--2026-09-30--data_update",
     "japan-kaigo-benefits--2026-10-30--data_update",
+    "japan-longterm-care-status--2026-08-27--data_update",
     "japan-longterm-care-status--2026-10-09--data_update",
     "japan-longterm-care-status--2026-11-10--data_update",
+    "japan-medias--2026-08-28--data_update",
     "japan-medias--2026-10-30--data_update",
     "japan-medical-facility--2026-10-30--data_update",
     "japan-medical-facility--2026-11-10--data_update",
     "japan-monthly-fossil-co2--2026-11-03--research_publication",
     "japan-vital-flash--2026-10-23--data_update",
     "japan-vital-flash--2026-11-24--data_update",
+    "japan-vital-monthly--2026-06-03--data_update",
     "japan-vital-monthly--2026-11-04--data_update",
     "jaxa-gsmap-v9-operational--2026-11-17--catalog_added",
+    "jp-admin-n03--2026-04-24--data_update",
+    "jp-basic-living-2025--2026-07-15--data_update",
+    "jp-cancer-stat--2026-04-01--data_update",
+    "jp-community-health--2026-03-17--data_update",
+    "jp-land-price-kouji--2026-03-18--data_update",
+    "jp-landslide-zones--2026-05-19--data_update",
+    "jp-life-table2025--2026-07-24--data_update",
+    "jp-national-forest--2026-05-22--data_update",
+    "jp-pluvial-inundation--2026-05-19--data_update",
     "jp-pop-estimates--2026-09-24--data_update",
     "jp-pop-estimates--2026-10-20--data_update",
     "jp-pop-estimates--2026-11-20--data_update",
     "jp-pref-land-price--2026-09-16--data_update",
     "jp-public-assistance--2026-09-02--data_update",
     "jp-public-assistance--2026-11-04--data_update",
+    "jp-rail-n02--2026-04-24--data_update",
     "jp-resident-migration--2026-10-27--data_update",
     "jp-resident-migration--2026-11-26--data_update",
+    "jp-road-n13--2026-04-01--data_update",
+    "jp-station-passengers--2026-04-24--data_update",
+    "jp-wage-pref--2026-03-24--data_update",
     "jrc-forest-types-2020-v2--2026-11-17--catalog_added",
     "jrc-forest2020-v4--2026-10-13--catalog_added",
+    "lhsif--2026-01-05--research_publication",
     "lsa-saf-endvi--2026-10-15--format_update",
     "lst-gapless-daily-1km--2026-09-04--research_publication",
+    "map-access-city--2026-02-03--catalog_added",
+    "map-access-health--2026-02-03--catalog_added",
     "miyagi-economic-monthly--2026-09-30--data_update",
     "miyagi-economic-monthly--2026-11-02--data_update",
     "miyagi-pop-estimate--2026-10-30--data_update",
     "miyagi-resident-register--2026-10-30--data_update",
     "mlawind--2026-11-02--research_publication",
+    "naip-chm--2026-06-05--research_publication",
     "nasa-viirs-vj209h1-v2--2026-11-11--catalog_added",
     "nasa-viirs-vj213a1-v2--2026-11-11--catalog_added",
     "nict-pisar-x3--2026-09-03--access_update",
+    "noaa-viirs-aod-v3--2026-06-09--catalog_added",
     "nsidc-bedmachine-greenland-v7--2026-10-15--new_version",
     "nsidc-glims-v1--2026-11-24--data_update",
     "nsidc-measures-precip-phase-rate-v1--2026-11-20--new_dataset",
     "nsidc-viirs-snow-nrt-v1--2026-10-20--new_dataset",
+    "nz-beachtopo30--2026-07-03--research_publication",
     "oecd-europe-health-2026--2026-11-25--research_announcement",
+    "openet-ensemble-v21--2026-04-07--catalog_added",
+    "openlandmap-soildb--2026-02-06--research_publication",
     "opensat4weather--2026-10-12--research_publication",
     "opera-dist-ann-hls--2026-09-09--catalog_added",
+    "opera-dswx-hls--2026-02-24--catalog_added",
+    "opera-dswx-s1--2026-02-24--catalog_added",
     "overture-maps--2026-09-23--new_version",
     "overture-maps--2026-10-21--new_version",
     "overture-maps--2026-11-18--new_version",
+    "ozrica--2026-04-20--research_publication",
     "parallelclim-westus--2026-11-26--research_publication",
+    "plateau-models--2026-05-11--data_update",
+    "potsdam-soil-moisture--2026-03-05--research_publication",
     "sendai-chome-age--2026-10-14--data_update",
+    "sendai-health-yearbook--2026-06-04--data_update",
     "sendai-pop-dynamics--2026-10-06--correction",
     "sendai-pop-dynamics--2026-11-09--data_update",
+    "sendai-stat-yearbook--2026-03-26--data_update",
+    "sentinel1d-preliminary--2026-03-30--new_dataset",
     "sentinel5p-l2--2026-11-11--new_version",
     "smap-level4--2026-10-23--correction",
     "smap-smos-soil-moisture-v2--2026-10-19--data_update",
     "spams10--2026-09-21--research_publication",
+    "spei-base-211--2026-06-24--catalog_added",
     "sstci-daily--2026-11-03--research_publication",
+    "sysu-twsa--2026-07-03--research_publication",
     "tallo-v1--2026-09-09--catalog_added",
+    "tnc-human-modification-300m--2026-06-16--catalog_added",
+    "tnc-human-modification-90m--2026-06-02--catalog_added",
+    "toms-omi-ozone-v4--2026-08-01--catalog_added",
     "tsukuba-roadkill--2026-10-05--research_announcement",
+    "twstore--2026-03-09--research_publication",
     "us-census-idb--2026-11-05--data_update",
+    "usda-solus100--2026-03-31--catalog_added",
+    "usfs-tcc-v2025-6--2026-06-16--catalog_added",
+    "viirs-albedo-1km--2026-08-25--catalog_added",
+    "viirs-burned-v2--2026-03-17--catalog_added",
+    "viirs-phenology-v2--2026-06-02--catalog_added",
     "vulcan-ahf--2026-11-24--research_publication",
     "wb-pip--2026-09-22--data_update",
     "wb-wdi--2026-10-08--data_update",
-    "worldpop-r2025a-100m--2026-10-27--catalog_added"
+    "who-world-health-2026--2026-05-13--research_announcement",
+    "worldpop-r2025a-100m--2026-10-27--catalog_added",
+    "wri-drivers-forest-loss--2026-05-12--catalog_added",
+    "yrd-wind-1km--2026-03-04--research_publication"
   ],
   "run_ids": [
+    "backfill-2026-11-27-jan-aug",
     "backfill-2026-11-27-sept-expansion",
     "backfill-2026-11-27-socioeconomic",
     "daily-2026-11-27",

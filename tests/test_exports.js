@@ -11,3 +11,16 @@ assert(out.includes('"宮城"'));assert(out.includes('"NDVI; DEM"'));assert(out.
 vm.runInContext("file('test.csv','text/csv','abc')",sandbox);
 assert(clicked&&!attached);assert(createdBlob instanceof Blob);
 createdBlob.text().then(x=>{assert.equal(x,'abc');console.log('CSV escaping, formula protection, Unicode, and download-link generation: PASS')});
+const seed=JSON.parse(fs.readFileSync(path.join(__dirname,'../docs/data/catalog.json'),'utf8'));
+const idx=JSON.parse(fs.readFileSync(path.join(__dirname,'../docs/data/index.json'),'utf8'));
+const shards=idx.months.map(m=>JSON.parse(fs.readFileSync(path.join(__dirname,'../docs/data/months/'+m+'.json'),'utf8')));
+const annotations=JSON.parse(fs.readFileSync(path.join(__dirname,'../docs/data/annotations-ja.json'),'utf8'));
+Object.assign(sandbox,{seed,idx,shards,annotations});
+vm.runInContext('data=merge(seed,idx,shards,annotations)',sandbox);
+assert(vm.runInContext('data.datasets.length>=140 && data.events.length>=162 && data.datasets.every(d=>d.ja?.title && d.ja?.caution)',sandbox));
+assert.equal(vm.runInContext("route('#dataset/naip-chm').id",sandbox),'naip-chm');
+assert.equal(vm.runInContext("route('#timeline').tab",sandbox),'timeline');
+assert(vm.runInContext("S.q='樹冠高';getRows().length>0",sandbox));
+assert(vm.runInContext("S.q='OpenLandMap';getRows().length>0",sandbox));
+assert(vm.runInContext("S.q='';S.region='jp-focus';getRows().every(d=>['Japan','Miyagi / Tohoku'].includes(d.region))",sandbox));
+console.log('Japanese annotations, merged records, routing and bilingual keyword search: PASS');
