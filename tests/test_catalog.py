@@ -19,6 +19,7 @@ class CatalogTest(unittest.TestCase):
   self.assertGreaterEqual(len(ev),15)
   self.assertTrue(all(e['date_basis']=='paper_publication' and e['evidence_kind']=='research_paper' for e in ev))
   self.assertTrue(any(e.get('context_links') for e in c['events']))
+  self.assertEqual({d['category'] for d in c['datasets']},{x['id'] for x in c['categories']})
  def test_duplicate_event(self):
   c=cat.read(cat.DATA/'catalog.json')
   sh={'schema_version':1,'month':'2026-11','datasets':[],'sources':[],'runs':[],'events':[c['events'][0]]}

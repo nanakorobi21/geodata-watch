@@ -3,7 +3,7 @@
   "months": [
     "2026-11"
   ],
-  "updated_at": "2026-11-27T11:35:20+09:00",
+  "updated_at": "2026-11-27T11:39:44+09:00",
   "datasets": [
     {
       "id": "biopama-oil-palm-v12",
@@ -302,6 +302,22 @@
       "access_url": "https://www.stat.go.jp/data/jinsui/8.html"
     },
     {
+      "id": "jp-pref-land-price",
+      "title": "都道府県地価調査（国土数値情報 L02）",
+      "publisher": "国土交通省",
+      "category": "socioeconomic",
+      "identifier": "L02",
+      "access_url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-L02-2026.html"
+    },
+    {
+      "id": "jp-public-assistance",
+      "title": "被保護者調査（生活保護・月次集計）",
+      "publisher": "厚生労働省",
+      "category": "socioeconomic",
+      "identifier": null,
+      "access_url": "https://www.e-stat.go.jp/stat-search/files?stat_infid=000040521935"
+    },
+    {
       "id": "jp-resident-migration",
       "title": "住民基本台帳人口移動報告（月次）",
       "publisher": "総務省統計局",
@@ -340,6 +356,14 @@
       "category": "climate",
       "identifier": "10.5281/zenodo.17778992",
       "access_url": "https://doi.org/10.5281/zenodo.17778992"
+    },
+    {
+      "id": "miyagi-economic-monthly",
+      "title": "みやぎ経済月報・主要経済指標",
+      "publisher": "宮城県統計課",
+      "category": "socioeconomic",
+      "identifier": null,
+      "access_url": "https://www.pref.miyagi.jp/soshiki/toukei/keiki.html"
     },
     {
       "id": "miyagi-pop-estimate",
@@ -558,6 +582,22 @@
       "access_url": "https://doi.org/10.5281/zenodo.17861115"
     },
     {
+      "id": "wb-pip",
+      "title": "World Bank Poverty and Inequality Platform (PIP)",
+      "publisher": "World Bank",
+      "category": "socioeconomic",
+      "identifier": null,
+      "access_url": "https://pip.worldbank.org/use-pip"
+    },
+    {
+      "id": "wb-wdi",
+      "title": "World Development Indicators (WDI)",
+      "publisher": "World Bank",
+      "category": "socioeconomic",
+      "identifier": null,
+      "access_url": "https://data.worldbank.org/"
+    },
+    {
       "id": "worldpop-r2025a-100m",
       "title": "WorldPop Global Project Population Data (R2025A): Estimated Residential Population",
       "publisher": "WorldPop",
@@ -610,12 +650,17 @@
     "jp-pop-estimates--2026-09-24--data_update",
     "jp-pop-estimates--2026-10-20--data_update",
     "jp-pop-estimates--2026-11-20--data_update",
+    "jp-pref-land-price--2026-09-16--data_update",
+    "jp-public-assistance--2026-09-02--data_update",
+    "jp-public-assistance--2026-11-04--data_update",
     "jp-resident-migration--2026-10-27--data_update",
     "jp-resident-migration--2026-11-26--data_update",
     "jrc-forest-types-2020-v2--2026-11-17--catalog_added",
     "jrc-forest2020-v4--2026-10-13--catalog_added",
     "lsa-saf-endvi--2026-10-15--format_update",
     "lst-gapless-daily-1km--2026-09-04--research_publication",
+    "miyagi-economic-monthly--2026-09-30--data_update",
+    "miyagi-economic-monthly--2026-11-02--data_update",
     "miyagi-pop-estimate--2026-10-30--data_update",
     "miyagi-resident-register--2026-10-30--data_update",
     "mlawind--2026-11-02--research_publication",
@@ -645,10 +690,13 @@
     "tsukuba-roadkill--2026-10-05--research_announcement",
     "us-census-idb--2026-11-05--data_update",
     "vulcan-ahf--2026-11-24--research_publication",
+    "wb-pip--2026-09-22--data_update",
+    "wb-wdi--2026-10-08--data_update",
     "worldpop-r2025a-100m--2026-10-27--catalog_added"
   ],
   "run_ids": [
     "backfill-2026-11-27-sept-expansion",
+    "backfill-2026-11-27-socioeconomic",
     "daily-2026-11-27",
     "initialize-2026-11-26"
   ]
