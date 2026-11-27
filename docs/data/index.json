@@ -1,7 +1,9 @@
 {
   "schema_version": 1,
-  "months": [],
-  "updated_at": "2026-11-26T21:54+09:00",
+  "months": [
+    "2026-11"
+  ],
+  "updated_at": "2026-11-27T09:18:51+09:00",
   "datasets": [
     {
       "id": "biopama-oil-palm-v12",
@@ -100,6 +102,14 @@
       "access_url": "https://www.e-stat.go.jp/stat-search/files?tstat=000001030749"
     },
     {
+      "id": "japan-longterm-care-status",
+      "title": "介護保険事業状況報告（暫定・月報）",
+      "publisher": "厚生労働省",
+      "category": "health",
+      "identifier": null,
+      "access_url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/hukushi_kaigo/kaigo_koureisha/topics.html"
+    },
+    {
       "id": "japan-medical-facility",
       "title": "医療施設調査（Medical institutions survey）",
       "publisher": "厚生労働省",
@@ -124,12 +134,36 @@
       "access_url": "https://www.mhlw.go.jp/toukei/saikin/"
     },
     {
+      "id": "jaxa-gsmap-v9-operational",
+      "title": "GSMaP Operational: Global Satellite Mapping of Precipitation - V9",
+      "publisher": "JAXA Earth Observation Research Center",
+      "category": "climate",
+      "identifier": "JAXA/GPM_L3/GSMaP/v9/operational",
+      "access_url": "https://developers.google.com/earth-engine/datasets/catalog/JAXA_GPM_L3_GSMaP_v9_operational"
+    },
+    {
       "id": "jp-pop-estimates",
       "title": "人口推計（各月1日現在人口）",
       "publisher": "総務省統計局",
       "category": "population",
       "identifier": null,
       "access_url": "https://www.stat.go.jp/data/jinsui/8.html"
+    },
+    {
+      "id": "jp-resident-migration",
+      "title": "住民基本台帳人口移動報告（月次）",
+      "publisher": "総務省統計局",
+      "category": "population",
+      "identifier": null,
+      "access_url": "https://www.stat.go.jp/data/idou/"
+    },
+    {
+      "id": "jrc-forest-types-2020-v2",
+      "title": "EC JRC global map of forest types 2020, V2",
+      "publisher": "European Commission Joint Research Centre",
+      "category": "vegetation",
+      "identifier": "JRC/GFC2020_subtypes/V2",
+      "access_url": "https://developers.google.com/earth-engine/datasets/catalog/JRC_GFC2020_subtypes_V2?hl=en"
     },
     {
       "id": "jrc-forest2020-v4",
@@ -164,12 +198,44 @@
       "access_url": "https://www.pref.miyagi.jp/soshiki/toukei/juki-tsuki.html"
     },
     {
+      "id": "nasa-viirs-vj209h1-v2",
+      "title": "VJ209H1: VIIRS Surface Reflectance 8-Day L3 Global 500m",
+      "publisher": "NASA LP DAAC / USGS",
+      "category": "imagery",
+      "identifier": "NASA/VIIRS/002/VJ209H1",
+      "access_url": "https://developers.google.com/earth-engine/datasets/catalog/NASA_VIIRS_002_VJ209H1"
+    },
+    {
+      "id": "nasa-viirs-vj213a1-v2",
+      "title": "VJ213A1: VIIRS Vegetation Indices 16-Day 500m",
+      "publisher": "NASA LP DAAC at the USGS EROS Center",
+      "category": "vegetation",
+      "identifier": "NASA/VIIRS/002/VJ213A1",
+      "access_url": "https://developers.google.com/earth-engine/datasets/catalog/NASA_VIIRS_002_VJ213A1"
+    },
+    {
       "id": "nsidc-bedmachine-greenland-v7",
       "title": "IceBridge BedMachine Greenland, Version 7",
       "publisher": "NASA / NSIDC DAAC (Morlighem et al.)",
       "category": "terrain",
       "identifier": "10.5067/7U2049INNRMP",
       "access_url": "https://nsidc.org/data/idbmg4/versions/7"
+    },
+    {
+      "id": "nsidc-glims-v1",
+      "title": "Global Land Ice Measurements from Space (GLIMS) Glacier Database, Version 1",
+      "publisher": "NASA / NSIDC DAAC",
+      "category": "water",
+      "identifier": "NSIDC-0272",
+      "access_url": "https://nsidc.org/data/nsidc-0272/versions/1"
+    },
+    {
+      "id": "nsidc-measures-precip-phase-rate-v1",
+      "title": "MEaSUREs Precipitation Phase and Rate from ATMS Passive Microwave Observations and Earth System Models using Transfer Learning, V1",
+      "publisher": "NASA / NSIDC DAAC",
+      "category": "climate",
+      "identifier": "10.5067/TTGNO8A5K233",
+      "access_url": "https://doi.org/10.5067/TTGNO8A5K233"
     },
     {
       "id": "nsidc-viirs-snow-nrt-v1",
@@ -232,18 +298,28 @@
     "gsi-dem--2026-10-07--correction",
     "gsi-fgd--2026-10-30--data_update",
     "japan-hospital-report--2026-11-06--data_update",
+    "japan-longterm-care-status--2026-10-09--data_update",
+    "japan-longterm-care-status--2026-11-10--data_update",
     "japan-medical-facility--2026-10-30--data_update",
     "japan-medical-facility--2026-11-10--data_update",
     "japan-vital-flash--2026-10-23--data_update",
     "japan-vital-flash--2026-11-24--data_update",
     "japan-vital-monthly--2026-11-04--data_update",
+    "jaxa-gsmap-v9-operational--2026-11-17--catalog_added",
     "jp-pop-estimates--2026-10-20--data_update",
     "jp-pop-estimates--2026-11-20--data_update",
+    "jp-resident-migration--2026-10-27--data_update",
+    "jp-resident-migration--2026-11-26--data_update",
+    "jrc-forest-types-2020-v2--2026-11-17--catalog_added",
     "jrc-forest2020-v4--2026-10-13--catalog_added",
     "lsa-saf-endvi--2026-10-15--format_update",
     "miyagi-pop-estimate--2026-10-30--data_update",
     "miyagi-resident-register--2026-10-30--data_update",
+    "nasa-viirs-vj209h1-v2--2026-11-11--catalog_added",
+    "nasa-viirs-vj213a1-v2--2026-11-11--catalog_added",
     "nsidc-bedmachine-greenland-v7--2026-10-15--new_version",
+    "nsidc-glims-v1--2026-11-24--data_update",
+    "nsidc-measures-precip-phase-rate-v1--2026-11-20--new_dataset",
     "nsidc-viirs-snow-nrt-v1--2026-10-20--new_dataset",
     "sentinel5p-l2--2026-11-11--new_version",
     "smap-level4--2026-10-23--correction",
@@ -251,6 +327,7 @@
     "worldpop-r2025a-100m--2026-10-27--catalog_added"
   ],
   "run_ids": [
+    "daily-2026-11-27",
     "initialize-2026-11-26"
   ]
 }
