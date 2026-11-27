@@ -4,7 +4,7 @@ import argparse, copy, datetime as dt, json
 from pathlib import Path
 from urllib.parse import urlparse
 DATA=Path(__file__).resolve().parent.parent/'docs'/'data'
-KINDS={'new_dataset','new_version','catalog_added','data_update','format_update','access_update','correction'}
+KINDS={'new_dataset','new_version','catalog_added','data_update','format_update','access_update','correction','research_publication','research_announcement'}
 ACCESS={'public','registration','public_metadata','restricted','unknown'}
 def read(p): return json.loads(p.read_text(encoding='utf-8'))
 def write(p,v): p.write_text(json.dumps(v,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
@@ -47,7 +47,12 @@ def validate(c):
   assert stamp(d['last_verified_at'])>=stamp(d['first_seen_at'])
  for e in es.values():
   assert e['dataset_id'] in ds and e['type'] in KINDS
-  assert e['mode'] in {'retrospective','live'} and e['date_basis'] in {'official_release','catalog_entry','access_change','official_posting'}
+  assert e['mode'] in {'retrospective','live'} and e['date_basis'] in {'official_release','catalog_entry','access_change','official_posting','paper_publication','announcement'}
+  assert e.get('evidence_kind','unspecified') in {'unspecified','research_paper','press_release','news','release_notes','catalog','official_statistics','official_research_data'}
+  if e['type']=='research_publication': assert e['date_basis']=='paper_publication' and e.get('evidence_kind')=='research_paper'
+  if e['type']=='research_announcement': assert e['date_basis']=='announcement'
+  for ctx in e.get('context_links',[]):
+   assert ctx['label'] and ctx['kind'] in {'news','research_paper','press_release','catalog','release_notes'};url(ctx['url'])
   assert epoch<=day(e['date'])<=stamp(e['observed_at']).date().isoformat()
   assert e['id']==e['dataset_id']+'--'+e['date']+'--'+e['type'];assert e['title'] and e['summary_ja'];url(e['evidence_url'])
  for r in rs.values():

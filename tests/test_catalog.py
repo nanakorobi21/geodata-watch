@@ -8,6 +8,17 @@ class CatalogTest(unittest.TestCase):
   c=cat.load();r=cat.validate(c)
   self.assertGreaterEqual(r['datasets'],27);self.assertGreaterEqual(r['events'],28)
   self.assertEqual(len(c['categories']),15)
+ def test_expansion(self):
+  c=cat.load()
+  self.assertEqual(c['epoch'],'2026-09-01')
+  rs=next(r for r in c['runs'] if r['id']=='backfill-2026-11-27-sept-expansion')
+  self.assertEqual(rs['new_datasets'],35)
+  self.assertEqual(rs['new_events'],41)
+  self.assertEqual(rs['mode'],'retrospective')
+  ev=[e for e in c['events'] if e['type']=='research_publication']
+  self.assertGreaterEqual(len(ev),15)
+  self.assertTrue(all(e['date_basis']=='paper_publication' and e['evidence_kind']=='research_paper' for e in ev))
+  self.assertTrue(any(e.get('context_links') for e in c['events']))
  def test_duplicate_event(self):
   c=cat.read(cat.DATA/'catalog.json')
   sh={'schema_version':1,'month':'2026-11','datasets':[],'sources':[],'runs':[],'events':[c['events'][0]]}
