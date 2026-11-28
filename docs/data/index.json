@@ -3,7 +3,7 @@
   "months": [
     "2026-11"
   ],
-  "updated_at": "2026-11-27T12:23:02+09:00",
+  "updated_at": "2026-11-28T09:18:08+09:00",
   "datasets": [
     {
       "id": "ait-global-no2",
@@ -12,6 +12,14 @@
       "category": "air",
       "identifier": "10.5281/zenodo.13842191",
       "access_url": "https://doi.org/10.5281/zenodo.13842191"
+    },
+    {
+      "id": "aus-tmy-mer-idw",
+      "title": "A Spatially Distributed MERRA2-based Typical-Year Dataset for Solar-Radiation Evaluation in Australia",
+      "publisher": "Jingpeng Fu ほか",
+      "category": "climate",
+      "identifier": "10.5281/zenodo.15479502",
+      "access_url": "https://doi.org/10.5281/zenodo.15479502"
     },
     {
       "id": "biopama-oil-palm-v12",
@@ -182,6 +190,14 @@
       "access_url": "https://developers.google.com/earth-engine/datasets/catalog/ESA_CCI_Above_Ground_Biomass_V6_0"
     },
     {
+      "id": "eu-med-karst-discharge",
+      "title": "High-resolution karst spring discharge datasets of the Euro-Mediterranean mountain regions",
+      "publisher": "G. Çallı ほか",
+      "category": "water",
+      "identifier": "10.5281/zenodo.19448790",
+      "access_url": "https://doi.org/10.5281/zenodo.19448790"
+    },
+    {
       "id": "eu-traffic-co2",
       "title": "High spatiotemporal resolution traffic CO₂ emission maps for 20 European cities",
       "publisher": "Qinren Shi ほか",
@@ -276,6 +292,14 @@
       "category": "water",
       "identifier": "10.12072/ncdc.hydrology.db7323.2026",
       "access_url": "https://doi.org/10.12072/ncdc.hydrology.db7323.2026"
+    },
+    {
+      "id": "global-ocean-radiocarbon",
+      "title": "A Global Ocean Radiocarbon (Δ¹⁴C) Dataset (1700–2024) from Dissolved Inorganic Carbon and Marine Carbonate Archives",
+      "publisher": "Nabir Mamnun ほか",
+      "category": "water",
+      "identifier": "10.5281/zenodo.22100029",
+      "access_url": "https://doi.org/10.5281/zenodo.22100029"
     },
     {
       "id": "global-snowmelt-onset",
@@ -510,6 +534,14 @@
       "access_url": "https://www.mhlw.go.jp/toukei/saikin/hw/c-hoken/24/dl/R06gaikyo.pdf"
     },
     {
+      "id": "jp-consumer-price-index",
+      "title": "消費者物価指数（CPI）",
+      "publisher": "総務省統計局",
+      "category": "socioeconomic",
+      "identifier": null,
+      "access_url": "https://www.stat.go.jp/data/cpi/1.htm"
+    },
+    {
       "id": "jp-land-price-kouji",
       "title": "全国地価公示データ（2026年版）",
       "publisher": "国土交通省",
@@ -532,6 +564,22 @@
       "category": "health",
       "identifier": null,
       "access_url": "https://www.mhlw.go.jp/toukei/saikin/hw/life/life25/index.html"
+    },
+    {
+      "id": "jp-middle-age-longitudinal-aggregate",
+      "title": "中高年者縦断調査（中高年者の生活に関する継続調査）公開集計",
+      "publisher": "厚生労働省",
+      "category": "health",
+      "identifier": null,
+      "access_url": "https://www.mhlw.go.jp/toukei/list/29-6c.html"
+    },
+    {
+      "id": "jp-monthly-labour",
+      "title": "毎月勤労統計調査（全国調査・地方調査）",
+      "publisher": "厚生労働省",
+      "category": "socioeconomic",
+      "identifier": null,
+      "access_url": "https://www.mhlw.go.jp/toukei/list/30-1a.html"
     },
     {
       "id": "jp-national-forest",
@@ -604,6 +652,14 @@
       "category": "urban",
       "identifier": "S12",
       "access_url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-S12-2024.html"
+    },
+    {
+      "id": "jp-vital-stat-final",
+      "title": "人口動態統計（年報・確定数）",
+      "publisher": "厚生労働省",
+      "category": "health",
+      "identifier": null,
+      "access_url": "https://www.mhlw.go.jp/toukei/saikin/hw/jinkou/kakutei25/index.html"
     },
     {
       "id": "jp-wage-pref",
@@ -766,6 +822,14 @@
       "access_url": "https://doi.org/10.5067/TTGNO8A5K233"
     },
     {
+      "id": "nsidc-mod10a1-v7",
+      "title": "MODIS/Terra Snow Cover Daily L3 Global 500m SIN Grid, Version 7",
+      "publisher": "NASA / MODIS Science Team",
+      "category": "water",
+      "identifier": "MOD10A1 v7",
+      "access_url": "https://nsidc.org/data/mod10a1/versions/7"
+    },
+    {
       "id": "nsidc-viirs-snow-nrt-v1",
       "title": "Near Real-Time VIIRS/JPSS-1 L3 Global Daily Snow Cover, Grain Size & Dust Radiative Forcing, V1",
       "publisher": "NASA / NSIDC DAAC",
@@ -910,6 +974,14 @@
       "access_url": "https://www.city.sendai.jp/chosatoke/shise/toke/tokesho/r07-01.html"
     },
     {
+      "id": "sendai-statistical-bulletin",
+      "title": "仙台市 統計時報",
+      "publisher": "仙台市",
+      "category": "socioeconomic",
+      "identifier": null,
+      "access_url": "https://www.city.sendai.jp/chosatoke/shise/toke/shiryo.html"
+    },
+    {
       "id": "sentinel1d-preliminary",
       "title": "Preliminary Copernicus Sentinel-1D dataset",
       "publisher": "ESA / Copernicus",
@@ -1022,6 +1094,14 @@
       "access_url": "https://doi.org/10.5281/zenodo.15827789"
     },
     {
+      "id": "us-agricultural-liming",
+      "title": "A spatially explicit dataset of agriculture liming across the contiguous United States",
+      "publisher": "Samuel Shou-En Tsao ほか",
+      "category": "soil",
+      "identifier": "10.5281/zenodo.15758274",
+      "access_url": "https://doi.org/10.5281/zenodo.15758274"
+    },
+    {
       "id": "us-census-idb",
       "title": "International Database (IDB): population estimates and projections",
       "publisher": "US Census Bureau",
@@ -1128,6 +1208,7 @@
   ],
   "event_ids": [
     "ait-global-no2--2026-05-05--research_publication",
+    "aus-tmy-mer-idw--2026-11-25--research_publication",
     "biopama-oil-palm-v12--2026-10-21--catalog_added",
     "blendr-ocean-oxygen--2026-06-03--research_publication",
     "central-eu-meteorological--2026-05-08--research_publication",
@@ -1153,6 +1234,7 @@
     "eobs--2026-10-29--new_version",
     "eobs--2026-11-12--data_update",
     "esa-biomass-v6--2026-05-05--catalog_added",
+    "eu-med-karst-discharge--2026-11-24--research_publication",
     "eu-traffic-co2--2026-02-05--research_publication",
     "europe-forest-structure--2026-04-16--research_publication",
     "european-forest-types-grid--2026-09-04--research_publication",
@@ -1164,6 +1246,7 @@
     "ghsl-ghs-age--2026-10-12--catalog_added",
     "glbd-fed--2026-08-03--research_publication",
     "global-gwsa-1km--2026-10-19--research_publication",
+    "global-ocean-radiocarbon--2026-11-26--research_publication",
     "global-snowmelt-onset--2026-08-14--research_publication",
     "global-storm-surge--2026-08-04--research_publication",
     "global-tbase--2026-10-09--research_publication",
@@ -1192,6 +1275,7 @@
     "japan-longterm-care-status--2026-11-10--data_update",
     "japan-medias--2026-08-28--data_update",
     "japan-medias--2026-10-30--data_update",
+    "japan-medias--2026-11-27--data_update",
     "japan-medical-facility--2026-10-30--data_update",
     "japan-medical-facility--2026-11-10--data_update",
     "japan-monthly-fossil-co2--2026-11-03--research_publication",
@@ -1204,9 +1288,13 @@
     "jp-basic-living-2025--2026-07-15--data_update",
     "jp-cancer-stat--2026-04-01--data_update",
     "jp-community-health--2026-03-17--data_update",
+    "jp-consumer-price-index--2026-11-20--data_update",
+    "jp-consumer-price-index--2026-11-27--data_update",
     "jp-land-price-kouji--2026-03-18--data_update",
     "jp-landslide-zones--2026-05-19--data_update",
     "jp-life-table2025--2026-07-24--data_update",
+    "jp-middle-age-longitudinal-aggregate--2026-11-25--data_update",
+    "jp-monthly-labour--2026-11-25--data_update",
     "jp-national-forest--2026-05-22--data_update",
     "jp-pluvial-inundation--2026-05-19--data_update",
     "jp-pop-estimates--2026-09-24--data_update",
@@ -1220,6 +1308,8 @@
     "jp-resident-migration--2026-11-26--data_update",
     "jp-road-n13--2026-04-01--data_update",
     "jp-station-passengers--2026-04-24--data_update",
+    "jp-vital-stat-final--2026-09-30--data_update",
+    "jp-vital-stat-final--2026-11-27--data_update",
     "jp-wage-pref--2026-03-24--data_update",
     "jrc-forest-types-2020-v2--2026-11-17--catalog_added",
     "jrc-forest2020-v4--2026-10-13--catalog_added",
@@ -1241,6 +1331,7 @@
     "nsidc-bedmachine-greenland-v7--2026-10-15--new_version",
     "nsidc-glims-v1--2026-11-24--data_update",
     "nsidc-measures-precip-phase-rate-v1--2026-11-20--new_dataset",
+    "nsidc-mod10a1-v7--2026-11-19--new_version",
     "nsidc-viirs-snow-nrt-v1--2026-10-20--new_dataset",
     "nz-beachtopo30--2026-07-03--research_publication",
     "oecd-europe-health-2026--2026-11-25--research_announcement",
@@ -1262,6 +1353,7 @@
     "sendai-pop-dynamics--2026-10-06--correction",
     "sendai-pop-dynamics--2026-11-09--data_update",
     "sendai-stat-yearbook--2026-03-26--data_update",
+    "sendai-statistical-bulletin--2026-10-30--data_update",
     "sentinel1d-preliminary--2026-03-30--new_dataset",
     "sentinel5p-l2--2026-11-11--new_version",
     "smap-level4--2026-10-23--correction",
@@ -1276,6 +1368,7 @@
     "toms-omi-ozone-v4--2026-08-01--catalog_added",
     "tsukuba-roadkill--2026-10-05--research_announcement",
     "twstore--2026-03-09--research_publication",
+    "us-agricultural-liming--2026-11-24--research_publication",
     "us-census-idb--2026-11-05--data_update",
     "usda-solus100--2026-03-31--catalog_added",
     "usfs-tcc-v2025-6--2026-06-16--catalog_added",
@@ -1295,6 +1388,7 @@
     "backfill-2026-11-27-sept-expansion",
     "backfill-2026-11-27-socioeconomic",
     "daily-2026-11-27",
+    "daily-2026-11-28",
     "initialize-2026-11-26"
   ]
 }
