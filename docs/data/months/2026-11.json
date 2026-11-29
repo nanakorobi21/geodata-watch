@@ -4998,6 +4998,392 @@
         ],
         "caution": "AODは大気柱全体の光学的指標で地上PM2.5濃度そのものではない。粗い格子・雲等による欠損に注意。"
       }
+    },
+    {
+      "id": "clms-lai-300m-v2",
+      "title": "Leaf Area Index 2014-present (raster 300 m), global, 10-daily – version 2",
+      "category": "vegetation",
+      "publisher": "Copernicus Land Monitoring Service (CLMS)",
+      "provider": "CLMS",
+      "region": "Global",
+      "spatial_coverage": "全球",
+      "resolution": "約300m（1°/336）",
+      "temporal_coverage": "2014年1月以降、10日ごと",
+      "format": "ラスタ格子（ファイル形式は配布先で確認）",
+      "access_status": "public_metadata",
+      "license": "CLMS Data policyを確認",
+      "tags": [
+        "葉面積指数",
+        "緑地",
+        "植生",
+        "衛星"
+      ],
+      "summary_ja": "植生の緑色部分の面積と地表面積の比を推定。",
+      "use_ja": "居住地域の植生密度と季節変化の評価。",
+      "access_url": "https://land.copernicus.eu/en/products/vegetation/leaf-area-index-v2-0-300m",
+      "source_id": "clms",
+      "identifier": "10.2909/a696fab4-c3dc-4dcc-b1d8-6fcd9a2ce1eb",
+      "first_seen_at": "2026-11-30T08:47:22+09:00",
+      "last_verified_at": "2026-11-30T08:47:22+09:00",
+      "status": "active",
+      "ja": {
+        "title": "全球葉面積指数（LAI、300m・V2）",
+        "coverage": "全球",
+        "resolution": "約300m（1°/336）",
+        "period": "2014年1月以降、10日ごと",
+        "format": "ラスタ格子（ファイル形式は配布先で確認）",
+        "tags": [
+          "葉面積指数",
+          "緑地",
+          "植生",
+          "衛星"
+        ],
+        "caution": "LAIは緑地面積そのものではなく、葉の重なりや植生の種類に影響される。"
+      }
+    },
+    {
+      "id": "clms-fapar-300m-v2",
+      "title": "Fraction of Absorbed Photosynthetically Active Radiation 2014-present (raster 300 m), global, 10-daily – version 2",
+      "category": "vegetation",
+      "publisher": "Copernicus Land Monitoring Service (CLMS)",
+      "provider": "CLMS",
+      "region": "Global",
+      "spatial_coverage": "全球",
+      "resolution": "約300m（1°/336）",
+      "temporal_coverage": "2014年1月以降、10日ごと",
+      "format": "ラスタ格子（ファイル形式は配布先で確認）",
+      "access_status": "public_metadata",
+      "license": "CLMS Data policyを確認",
+      "tags": [
+        "光合成",
+        "放射吸収",
+        "植生",
+        "衛星"
+      ],
+      "summary_ja": "生きた植生が光合成に利用し得る放射のうち、吸収される割合を推定。",
+      "use_ja": "植生活動度・季節性と周辺環境の関連評価。",
+      "access_url": "https://land.copernicus.eu/en/products/vegetation/fraction-of-absorbed-photosynthetically-active-radiation-v2-0-300m",
+      "source_id": "clms",
+      "identifier": "10.2909/c828c1b2-6ea8-40f3-897d-c92080ba1daf",
+      "first_seen_at": "2026-11-30T08:47:22+09:00",
+      "last_verified_at": "2026-11-30T08:47:22+09:00",
+      "status": "active",
+      "ja": {
+        "title": "全球光合成有効放射吸収率（FAPAR、300m・V2）",
+        "coverage": "全球",
+        "resolution": "約300m（1°/336）",
+        "period": "2014年1月以降、10日ごと",
+        "format": "ラスタ格子（ファイル形式は配布先で確認）",
+        "tags": [
+          "光合成",
+          "放射吸収",
+          "植生",
+          "衛星"
+        ],
+        "caution": "FAPARは光合成速度の直接観測値ではない。"
+      }
+    },
+    {
+      "id": "clms-fcover-300m-v2",
+      "title": "Fraction of Green Vegetation Cover 2014-present (raster 300 m), global, 10-daily – version 2",
+      "category": "vegetation",
+      "publisher": "Copernicus Land Monitoring Service (CLMS)",
+      "provider": "CLMS",
+      "region": "Global",
+      "spatial_coverage": "全球",
+      "resolution": "約300m（1°/336）",
+      "temporal_coverage": "2014年1月以降、10日ごと",
+      "format": "ラスタ格子（ファイル形式は配布先で確認）",
+      "access_status": "public_metadata",
+      "license": "CLMS Data policyを確認",
+      "tags": [
+        "緑色植生",
+        "被覆率",
+        "緑地",
+        "衛星"
+      ],
+      "summary_ja": "地表が緑色の植生で覆われる割合の10日ごとの推定。",
+      "use_ja": "居住地周辺の緑量・季節変動の比較。",
+      "access_url": "https://land.copernicus.eu/en/products/vegetation/fraction-of-green-vegetation-cover-v2-0-300m",
+      "source_id": "clms",
+      "identifier": "10.2909/e7b99351-7a89-42c7-8bba-1d9fc0463946",
+      "first_seen_at": "2026-11-30T08:47:22+09:00",
+      "last_verified_at": "2026-11-30T08:47:22+09:00",
+      "status": "active",
+      "ja": {
+        "title": "全球緑色植生被覆率（FCOVER、300m・V2）",
+        "coverage": "全球",
+        "resolution": "約300m（1°/336）",
+        "period": "2014年1月以降、10日ごと",
+        "format": "ラスタ格子（ファイル形式は配布先で確認）",
+        "tags": [
+          "緑色植生",
+          "被覆率",
+          "緑地",
+          "衛星"
+        ],
+        "caution": "樹冠高や樹木のみの被覆を示すデータではない。"
+      }
+    },
+    {
+      "id": "canada-qdm-sdm-cmip6",
+      "title": "QDM-SDM-CMIP6-CAN",
+      "category": "climate",
+      "publisher": "Zuoxiang Bu et al.",
+      "provider": "Federated Research Data Repository (FRDR)",
+      "region": "Canada",
+      "spatial_coverage": "カナダ",
+      "resolution": "1/12°（約10km）",
+      "temporal_coverage": "2021〜2100年（日別・年別極端気象指標）",
+      "format": "圧縮NetCDF4",
+      "access_status": "public_metadata",
+      "license": "配布先で確認",
+      "tags": [
+        "気候変動",
+        "将来予測",
+        "気温",
+        "降水",
+        "極端気象"
+      ],
+      "summary_ja": "23のCMIP6気候モデル、4つのSSPシナリオについて補正した日別気温・降水量と年別極端気象指標を提供。",
+      "use_ja": "将来の暑熱や強雨の変化に伴う地域健康リスクのシナリオ評価。",
+      "access_url": "https://doi.org/10.20383/103.01684",
+      "source_id": "scientific-data",
+      "identifier": "10.20383/103.01684",
+      "first_seen_at": "2026-11-30T08:47:22+09:00",
+      "last_verified_at": "2026-11-30T08:47:22+09:00",
+      "status": "active",
+      "ja": {
+        "title": "カナダ高解像度日別将来気候予測（CMIP6・約10km）",
+        "coverage": "カナダ",
+        "resolution": "1/12°（約10km）",
+        "period": "2021〜2100年（日別・年別極端気象指標）",
+        "format": "圧縮NetCDF4",
+        "tags": [
+          "気候変動",
+          "将来予測",
+          "気温",
+          "降水",
+          "極端気象"
+        ],
+        "caution": "観測値ではなく将来シナリオ予測。原著Data RecordsのデータDOIを確認したが、配布先直接閲覧と利用条件は未確認。"
+      }
+    },
+    {
+      "id": "jp-dental-medias",
+      "title": "最近の歯科医療費（電算処理分）の動向",
+      "category": "health",
+      "publisher": "厚生労働省",
+      "provider": "厚生労働省",
+      "region": "Japan",
+      "spatial_coverage": "全国・都道府県別等",
+      "resolution": "都道府県・集計区分",
+      "temporal_coverage": "月次（今回：2026年度7月号）",
+      "format": "PDF集計表",
+      "access_status": "public",
+      "license": "政府統計の利用条件を確認",
+      "tags": [
+        "歯科医療",
+        "医療費",
+        "都道府県",
+        "レセプト集計"
+      ],
+      "summary_ja": "歯科医療費・受診延日数等の月次集計。都道府県別費用表も提供。",
+      "use_ja": "歯科医療利用や地域の費用構造の比較。",
+      "access_url": "https://www.mhlw.go.jp/topics/medias/shika_iryou/2026/07/",
+      "source_id": "mhlw",
+      "identifier": null,
+      "first_seen_at": "2026-11-30T08:47:22+09:00",
+      "last_verified_at": "2026-11-30T08:47:22+09:00",
+      "status": "active",
+      "ja": {
+        "title": "歯科医療費月次集計（歯科MEDIAS）",
+        "coverage": "全国・都道府県別等",
+        "resolution": "都道府県・集計区分",
+        "period": "月次（今回：2026年度7月号）",
+        "format": "PDF集計表",
+        "tags": [
+          "歯科医療",
+          "医療費",
+          "都道府県",
+          "レセプト集計"
+        ],
+        "caution": "電算処理分のレセプト集計であり、住民の口腔疾患有病率や全費用と同一ではない。"
+      }
+    },
+    {
+      "id": "jp-medical-medias",
+      "title": "最近の医科医療費（電算処理分）の動向",
+      "category": "health",
+      "publisher": "厚生労働省",
+      "provider": "厚生労働省",
+      "region": "Japan",
+      "spatial_coverage": "全国・都道府県別等",
+      "resolution": "都道府県・集計区分",
+      "temporal_coverage": "月次（今回：2026年度7月号）",
+      "format": "PDF集計表",
+      "access_status": "public",
+      "license": "政府統計の利用条件を確認",
+      "tags": [
+        "医科医療",
+        "医療費",
+        "都道府県",
+        "レセプト集計"
+      ],
+      "summary_ja": "医科の入院・入院外医療費等の月次集計、都道府県別費用表を掲載。",
+      "use_ja": "地域の医療利用・費用構造の比較。",
+      "access_url": "https://www.mhlw.go.jp/topics/medias/ika_iryou/2026/07/",
+      "source_id": "mhlw",
+      "identifier": null,
+      "first_seen_at": "2026-11-30T08:47:22+09:00",
+      "last_verified_at": "2026-11-30T08:47:22+09:00",
+      "status": "active",
+      "ja": {
+        "title": "医科医療費月次集計（医科MEDIAS）",
+        "coverage": "全国・都道府県別等",
+        "resolution": "都道府県・集計区分",
+        "period": "月次（今回：2026年度7月号）",
+        "format": "PDF集計表",
+        "tags": [
+          "医科医療",
+          "医療費",
+          "都道府県",
+          "レセプト集計"
+        ],
+        "caution": "電算処理分の集計であり、患者居住地や全医療費との違いに注意。"
+      }
+    },
+    {
+      "id": "jp-retail-prices",
+      "title": "小売物価統計調査（動向編）",
+      "category": "socioeconomic",
+      "publisher": "総務省統計局",
+      "provider": "総務省統計局・e-Stat",
+      "region": "Japan",
+      "spatial_coverage": "都道府県庁所在市・人口15万以上の市等（表による）",
+      "resolution": "都市・品目別",
+      "temporal_coverage": "月次（2000年1月以降の月次結果入口、今回2026年10月・11月）",
+      "format": "e-Stat統計表・Excel等",
+      "access_status": "public",
+      "license": "政府統計の利用条件を確認",
+      "tags": [
+        "小売物価",
+        "生活費",
+        "食品価格",
+        "都市別",
+        "社会経済"
+      ],
+      "summary_ja": "生活用品やサービスの実際の小売価格を品目別に集計。都市別表及び東京都区部・全国統一価格品目の表を提供。",
+      "use_ja": "食料や生活費等の地域経済環境の評価。",
+      "access_url": "https://www.stat.go.jp/data/kouri/doukou/3.html",
+      "source_id": "statjp",
+      "identifier": null,
+      "first_seen_at": "2026-11-30T08:47:22+09:00",
+      "last_verified_at": "2026-11-30T08:47:22+09:00",
+      "status": "active",
+      "ja": {
+        "title": "小売物価統計（都市別・品目別の実際の価格）",
+        "coverage": "都道府県庁所在市・人口15万以上の市等（表による）",
+        "resolution": "都市・品目別",
+        "period": "月次（2000年1月以降の月次結果入口、今回2026年10月・11月）",
+        "format": "e-Stat統計表・Excel等",
+        "tags": [
+          "小売物価",
+          "生活費",
+          "食品価格",
+          "都市別",
+          "社会経済"
+        ],
+        "caution": "CPIとは異なる価格水準の表。品目・銘柄・対象都市の変更に注意し、都市内価格差を直接示さない。"
+      }
+    },
+    {
+      "id": "jp-national-family-income-expenditure-2024",
+      "title": "令和6年全国家計構造調査",
+      "category": "socioeconomic",
+      "publisher": "総務省統計局",
+      "provider": "総務省統計局・e-Stat",
+      "region": "Japan",
+      "spatial_coverage": "全国・地域別集計（各統計表で確認）",
+      "resolution": "地域・世帯集計区分（各表で確認）",
+      "temporal_coverage": "2024年調査（5年ごと）",
+      "format": "PDF概要・e-Stat統計表",
+      "access_status": "public",
+      "license": "政府統計の利用条件を確認",
+      "tags": [
+        "所得",
+        "世帯",
+        "資産",
+        "消費",
+        "社会経済"
+      ],
+      "summary_ja": "家計の消費・所得・資産・負債を全国・地域別に把握する基幹統計調査。",
+      "use_ja": "地域の経済状況や社会経済的格差の集計解析。",
+      "access_url": "https://www.stat.go.jp/data/zenkokukakei/2024/kekka.html",
+      "source_id": "statjp",
+      "identifier": null,
+      "first_seen_at": "2026-11-30T08:47:22+09:00",
+      "last_verified_at": "2026-11-30T08:47:22+09:00",
+      "status": "active",
+      "ja": {
+        "title": "全国家計構造調査2024（所得・資産・消費）",
+        "coverage": "全国・地域別集計（各統計表で確認）",
+        "resolution": "地域・世帯集計区分（各表で確認）",
+        "period": "2024年調査（5年ごと）",
+        "format": "PDF概要・e-Stat統計表",
+        "tags": [
+          "所得",
+          "世帯",
+          "資産",
+          "消費",
+          "社会経済"
+        ],
+        "caution": "標本調査の公表集計表のみ。地域別利用可能粒度・標本誤差・表ごとの公表範囲を確認。"
+      }
+    },
+    {
+      "id": "jp-flood-inundation-river",
+      "title": "国土数値情報 洪水浸水想定区域データ（河川単位）",
+      "category": "hazards",
+      "publisher": "国土交通省",
+      "provider": "国土数値情報",
+      "region": "Japan",
+      "spatial_coverage": "全国の掲載対象河川・地方整備局・都道府県",
+      "resolution": "想定浸水深等のポリゴン（河川単位）",
+      "temporal_coverage": "2025年度版、2026年10月追加更新",
+      "format": "JPGIS2.1準拠GISデータ（配布ファイル形式は配布先で確認）",
+      "access_status": "public",
+      "license": "国土数値情報の利用規約・個別条件を確認",
+      "tags": [
+        "洪水",
+        "浸水想定",
+        "河川",
+        "防災",
+        "環境リスク"
+      ],
+      "summary_ja": "計画規模・想定最大規模の洪水浸水深、浸水継続時間、家屋倒壊等氾濫想定区域の5区分を整備。",
+      "use_ja": "地域集計単位の洪水ハザード曝露・災害関連健康影響の評価。",
+      "access_url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-A31a-2025.html",
+      "source_id": "mlit",
+      "identifier": "A31a",
+      "first_seen_at": "2026-11-30T08:47:22+09:00",
+      "last_verified_at": "2026-11-30T08:47:22+09:00",
+      "status": "active",
+      "ja": {
+        "title": "洪水浸水想定区域（河川単位・2025年度版）",
+        "coverage": "全国の掲載対象河川・地方整備局・都道府県",
+        "resolution": "想定浸水深等のポリゴン（河川単位）",
+        "period": "2025年度版、2026年10月追加更新",
+        "format": "JPGIS2.1準拠GISデータ（配布ファイル形式は配布先で確認）",
+        "tags": [
+          "洪水",
+          "浸水想定",
+          "河川",
+          "防災",
+          "環境リスク"
+        ],
+        "caution": "想定条件に基づく区域で実際の浸水観測ではない。未掲載地域が安全という意味ではない。"
+      }
     }
   ],
   "events": [
@@ -7162,6 +7548,231 @@
           "kind": "catalog"
         }
       ]
+    },
+    {
+      "id": "clms-lai-300m-v2--2026-02-05--new_version",
+      "dataset_id": "clms-lai-300m-v2",
+      "date": "2026-02-05",
+      "date_basis": "official_posting",
+      "type": "new_version",
+      "evidence_kind": "release_notes",
+      "title": "全球葉面積指数（LAI、300m・V2）：長期一貫データ公開",
+      "summary_ja": "公式告知で長期系列の公開を確認。製品ページの検索取得情報でV2仕様確認、直接再取得は一部タイムアウト。",
+      "evidence_url": "https://land.copernicus.eu/en/news/release-of-consistent-10-years-global-clms-300-m-vegetation-variables",
+      "observed_at": "2026-11-30T08:47:22+09:00",
+      "mode": "live",
+      "context_links": [
+        {
+          "label": "製品カタログ",
+          "url": "https://land.copernicus.eu/en/products/vegetation/leaf-area-index-v2-0-300m",
+          "kind": "catalog"
+        }
+      ]
+    },
+    {
+      "id": "clms-fapar-300m-v2--2026-02-05--new_version",
+      "dataset_id": "clms-fapar-300m-v2",
+      "date": "2026-02-05",
+      "date_basis": "official_posting",
+      "type": "new_version",
+      "evidence_kind": "release_notes",
+      "title": "全球光合成有効放射吸収率（FAPAR、300m・V2）：長期一貫データ公開",
+      "summary_ja": "公式告知で長期系列の公開を確認。製品ページの検索取得情報でV2仕様確認、直接再取得は一部タイムアウト。",
+      "evidence_url": "https://land.copernicus.eu/en/news/release-of-consistent-10-years-global-clms-300-m-vegetation-variables",
+      "observed_at": "2026-11-30T08:47:22+09:00",
+      "mode": "live",
+      "context_links": [
+        {
+          "label": "製品カタログ",
+          "url": "https://land.copernicus.eu/en/products/vegetation/fraction-of-absorbed-photosynthetically-active-radiation-v2-0-300m",
+          "kind": "catalog"
+        }
+      ]
+    },
+    {
+      "id": "clms-fcover-300m-v2--2026-02-05--new_version",
+      "dataset_id": "clms-fcover-300m-v2",
+      "date": "2026-02-05",
+      "date_basis": "official_posting",
+      "type": "new_version",
+      "evidence_kind": "release_notes",
+      "title": "全球緑色植生被覆率（FCOVER、300m・V2）：長期一貫データ公開",
+      "summary_ja": "公式告知で長期系列の公開を確認。製品ページの検索取得情報でV2仕様確認、直接再取得は一部タイムアウト。",
+      "evidence_url": "https://land.copernicus.eu/en/news/release-of-consistent-10-years-global-clms-300-m-vegetation-variables",
+      "observed_at": "2026-11-30T08:47:22+09:00",
+      "mode": "live",
+      "context_links": [
+        {
+          "label": "製品カタログ",
+          "url": "https://land.copernicus.eu/en/products/vegetation/fraction-of-green-vegetation-cover-v2-0-300m",
+          "kind": "catalog"
+        }
+      ]
+    },
+    {
+      "id": "canada-qdm-sdm-cmip6--2026-11-04--research_publication",
+      "dataset_id": "canada-qdm-sdm-cmip6",
+      "date": "2026-11-04",
+      "date_basis": "paper_publication",
+      "type": "research_publication",
+      "evidence_kind": "research_paper",
+      "title": "カナダ気候予測データのデータ論文掲載",
+      "summary_ja": "Scientific Data受理版Data RecordsでFRDRのデータDOIを確認。論文掲載日と初回データ公開日は区別。",
+      "evidence_url": "https://www.nature.com/articles/s41597-026-08467-7",
+      "observed_at": "2026-11-30T08:47:22+09:00",
+      "mode": "live",
+      "context_links": [
+        {
+          "label": "受理原稿・Data Records",
+          "url": "https://www.nature.com/articles/s41597-026-08467-7_reference.pdf",
+          "kind": "research_paper"
+        }
+      ]
+    },
+    {
+      "id": "jp-dental-medias--2026-11-27--data_update",
+      "dataset_id": "jp-dental-medias",
+      "date": "2026-11-27",
+      "date_basis": "official_posting",
+      "type": "data_update",
+      "evidence_kind": "official_statistics",
+      "title": "歯科医療費 2026年度7月号",
+      "summary_ja": "厚生労働省の公表一覧で掲載日を確認。配布ページと都道府県別集計表の掲載を確認。",
+      "evidence_url": "https://www.mhlw.go.jp/toukei/saikin/",
+      "observed_at": "2026-11-30T08:47:22+09:00",
+      "mode": "live",
+      "context_links": [
+        {
+          "label": "7月号の公開集計表",
+          "url": "https://www.mhlw.go.jp/topics/medias/shika_iryou/2026/07/",
+          "kind": "catalog"
+        }
+      ]
+    },
+    {
+      "id": "jp-medical-medias--2026-11-27--data_update",
+      "dataset_id": "jp-medical-medias",
+      "date": "2026-11-27",
+      "date_basis": "official_posting",
+      "type": "data_update",
+      "evidence_kind": "official_statistics",
+      "title": "医科医療費 2026年度7月号",
+      "summary_ja": "厚生労働省の公表一覧で掲載日を確認。配布ページと都道府県別集計表の掲載を確認。",
+      "evidence_url": "https://www.mhlw.go.jp/toukei/saikin/",
+      "observed_at": "2026-11-30T08:47:22+09:00",
+      "mode": "live",
+      "context_links": [
+        {
+          "label": "7月号の公開集計表",
+          "url": "https://www.mhlw.go.jp/topics/medias/ika_iryou/2026/07/",
+          "kind": "catalog"
+        }
+      ]
+    },
+    {
+      "id": "jp-retail-prices--2026-11-20--data_update",
+      "dataset_id": "jp-retail-prices",
+      "date": "2026-11-20",
+      "date_basis": "official_posting",
+      "type": "data_update",
+      "evidence_kind": "official_statistics",
+      "title": "主要品目の都市別小売価格 2026年10月分",
+      "summary_ja": "統計局新着一覧で都市別小売価格10月分の公表日確認。",
+      "evidence_url": "https://www.stat.go.jp/whatsnew/",
+      "observed_at": "2026-11-30T08:47:22+09:00",
+      "mode": "live",
+      "context_links": [
+        {
+          "label": "調査結果・統計表",
+          "url": "https://www.stat.go.jp/data/kouri/doukou/3.html",
+          "kind": "catalog"
+        }
+      ]
+    },
+    {
+      "id": "jp-retail-prices--2026-11-27--data_update",
+      "dataset_id": "jp-retail-prices",
+      "date": "2026-11-27",
+      "date_basis": "official_posting",
+      "type": "data_update",
+      "evidence_kind": "official_statistics",
+      "title": "東京都区部・全国統一価格品目 2026年11月分",
+      "summary_ja": "東京都区部及び全国統一価格品目の小売価格公表。都市別10月分とは別更新。",
+      "evidence_url": "https://www.stat.go.jp/whatsnew/",
+      "observed_at": "2026-11-30T08:47:22+09:00",
+      "mode": "live",
+      "context_links": [
+        {
+          "label": "調査結果・統計表",
+          "url": "https://www.stat.go.jp/data/kouri/doukou/3.html",
+          "kind": "catalog"
+        }
+      ]
+    },
+    {
+      "id": "jp-national-family-income-expenditure-2024--2026-10-30--data_update",
+      "dataset_id": "jp-national-family-income-expenditure-2024",
+      "date": "2026-10-30",
+      "date_basis": "official_posting",
+      "type": "data_update",
+      "evidence_kind": "official_statistics",
+      "title": "全国家計構造調査 年間収入・資産分布等の集計追加",
+      "summary_ja": "ジニ係数・貧困率等を除く年間収入・資産分布等に関する結果の公表。",
+      "evidence_url": "https://www.stat.go.jp/data/zenkokukakei/2024/kako.html",
+      "observed_at": "2026-11-30T08:47:22+09:00",
+      "mode": "live",
+      "context_links": [
+        {
+          "label": "集計結果・e-Stat統計表入口",
+          "url": "https://www.stat.go.jp/data/zenkokukakei/2024/kekka.html",
+          "kind": "catalog"
+        }
+      ]
+    },
+    {
+      "id": "jp-flood-inundation-river--2026-10-16--data_update",
+      "dataset_id": "jp-flood-inundation-river",
+      "date": "2026-10-16",
+      "date_basis": "official_release",
+      "type": "data_update",
+      "evidence_kind": "catalog",
+      "title": "洪水浸水想定区域（2025年度版）追加河川データ公開",
+      "summary_ja": "国土数値情報公式新着一覧で追加データ提供開始日確認。対象河川は配布ページの一覧で確認可能。",
+      "evidence_url": "https://nlftp.mlit.go.jp/ksj_news.html",
+      "observed_at": "2026-11-30T08:47:22+09:00",
+      "mode": "live",
+      "context_links": [
+        {
+          "label": "河川単位データの配布入口",
+          "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-A31a-2025.html",
+          "kind": "catalog"
+        },
+        {
+          "label": "Geospectの更新情報",
+          "url": "https://geospect.jp/updates/",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "id": "worldpop-r2025a-100m--2026-11-27--access_update",
+      "dataset_id": "worldpop-r2025a-100m",
+      "date": "2026-11-27",
+      "date_basis": "official_posting",
+      "type": "access_update",
+      "evidence_kind": "press_release",
+      "title": "WorldPop R2025A：API v3・MCPによる提供方法の拡張",
+      "summary_ja": "公式記事本文（11月27日付）とAPI仕様でR2025A v1の人口データへのアクセス方法を確認。元データ公開日やGEE追加日とは区別し、新規データセットとして重複登録しない。",
+      "evidence_url": "https://www.worldpop.org/blog/ready-to-map-meet-the-new-worldpop-api/",
+      "observed_at": "2026-11-30T08:47:22+09:00",
+      "mode": "live",
+      "context_links": [
+        {
+          "label": "WorldPop API v3 データ概要",
+          "url": "https://api.worldpop.org/v3/about",
+          "kind": "catalog"
+        }
+      ]
     }
   ],
   "sources": [
@@ -7490,6 +8101,36 @@
       "new_datasets": 12,
       "new_events": 12,
       "note_ja": "11/22～29の最近7日間を中心に、11/20、11/4、10/30、9/23の未登録記録も遡及追加。地球観測・環境、社会・人口、集計健康・医療の3軸を確認。国土地理院、宮城県・仙台市、総務省・厚労省、GEE、NSIDC、Copernicus、ESSD、Scientific Data、Zenodo、森林総研、専門ニュースを調査。宮城県の次回人口月報は11/30公表予定、仙台市の新着統計は既登録のため重複除外。SLAの受理原稿Data Record、SMHI原著、OMNIEの査読前プレプリントに記載のデータDOIを確認したが配布先直接閲覧は未確認。メキシコ気候データは入口未確認につき保留。IHOビューアの報道は公式更新日を確定できず保留。現行のGEE追加日と元製品公開日を区別。原データ取得・全情報源の網羅調査なし。"
+    },
+    {
+      "id": "daily-2026-11-30",
+      "day": "2026-11-30",
+      "observed_at": "2026-11-30T08:47:22+09:00",
+      "mode": "live",
+      "status": "completed_partial",
+      "window_start": "2026-11-23",
+      "window_end": "2026-11-30",
+      "sources_checked": [
+        "clms",
+        "essd",
+        "ffpri-press",
+        "gee",
+        "geoinformatics",
+        "geospect",
+        "jaxa",
+        "mhlw",
+        "miyagi",
+        "mlit",
+        "nasa",
+        "oecd",
+        "scientific-data",
+        "sendai",
+        "statjp",
+        "worldpop"
+      ],
+      "new_datasets": 9,
+      "new_events": 11,
+      "note_ja": "11/23〜30を重点に、2月・10月・11月の未発見情報も遡及。地球観測・環境、人口・社会経済、集計健康・医療の3軸、既存15カテゴリーの件数を確認。宮城の11/30公表予定人口月報・住民基本台帳月報は調査時点では前月表示のため未登録、仙台・人口動態・CPI・人口移動・GEE等既登録更新は重複除外。WorldPop公式記事本文とAPI仕様を確認（検索抜粋の日付とは異なり本文の11/27掲載日を採用）。NASA LP DAACの11/27新製品告知は公式フォーラムで確認も個別配布入口・版を確定できず保留。JAXA Today’s Earth配布先一時利用不可、G空間情報センター一部403、Scientific Dataカナダの原著Data RecordsでデータDOI確認・配布先直接閲覧不可、CLMS公式カタログの検索取得情報確認済みだが直接再取得タイムアウト。ESSD候補は配布先未確定につき保留。ニュースは一次資料へ遡及。原データ取得なし、全情報源網羅調査なし。"
     }
   ]
 }

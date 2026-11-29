@@ -3,7 +3,7 @@
   "months": [
     "2026-11"
   ],
-  "updated_at": "2026-11-29T08:59:10+09:00",
+  "updated_at": "2026-11-30T08:47:22+09:00",
   "datasets": [
     {
       "id": "ait-global-no2",
@@ -38,6 +38,14 @@
       "access_url": "https://doi.org/10.5281/zenodo.19705526"
     },
     {
+      "id": "canada-qdm-sdm-cmip6",
+      "title": "QDM-SDM-CMIP6-CAN",
+      "publisher": "Zuoxiang Bu et al.",
+      "category": "climate",
+      "identifier": "10.20383/103.01684",
+      "access_url": "https://doi.org/10.20383/103.01684"
+    },
+    {
       "id": "central-eu-meteorological",
       "title": "Spatially resolved meteorological and ancillary data Central Europe",
       "publisher": "Marc Aurel Vischer ほか",
@@ -60,6 +68,30 @@
       "category": "soil",
       "identifier": "10.11888/Terre.tpdc.302333",
       "access_url": "https://doi.org/10.11888/Terre.tpdc.302333"
+    },
+    {
+      "id": "clms-fapar-300m-v2",
+      "title": "Fraction of Absorbed Photosynthetically Active Radiation 2014-present (raster 300 m), global, 10-daily – version 2",
+      "publisher": "Copernicus Land Monitoring Service (CLMS)",
+      "category": "vegetation",
+      "identifier": "10.2909/c828c1b2-6ea8-40f3-897d-c92080ba1daf",
+      "access_url": "https://land.copernicus.eu/en/products/vegetation/fraction-of-absorbed-photosynthetically-active-radiation-v2-0-300m"
+    },
+    {
+      "id": "clms-fcover-300m-v2",
+      "title": "Fraction of Green Vegetation Cover 2014-present (raster 300 m), global, 10-daily – version 2",
+      "publisher": "Copernicus Land Monitoring Service (CLMS)",
+      "category": "vegetation",
+      "identifier": "10.2909/e7b99351-7a89-42c7-8bba-1d9fc0463946",
+      "access_url": "https://land.copernicus.eu/en/products/vegetation/fraction-of-green-vegetation-cover-v2-0-300m"
+    },
+    {
+      "id": "clms-lai-300m-v2",
+      "title": "Leaf Area Index 2014-present (raster 300 m), global, 10-daily – version 2",
+      "publisher": "Copernicus Land Monitoring Service (CLMS)",
+      "category": "vegetation",
+      "identifier": "10.2909/a696fab4-c3dc-4dcc-b1d8-6fcd9a2ce1eb",
+      "access_url": "https://land.copernicus.eu/en/products/vegetation/leaf-area-index-v2-0-300m"
     },
     {
       "id": "cnps-met",
@@ -566,6 +598,22 @@
       "access_url": "https://www.stat.go.jp/data/cpi/1.htm"
     },
     {
+      "id": "jp-dental-medias",
+      "title": "最近の歯科医療費（電算処理分）の動向",
+      "publisher": "厚生労働省",
+      "category": "health",
+      "identifier": null,
+      "access_url": "https://www.mhlw.go.jp/topics/medias/shika_iryou/2026/07/"
+    },
+    {
+      "id": "jp-flood-inundation-river",
+      "title": "国土数値情報 洪水浸水想定区域データ（河川単位）",
+      "publisher": "国土交通省",
+      "category": "hazards",
+      "identifier": "A31a",
+      "access_url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-A31a-2025.html"
+    },
+    {
       "id": "jp-land-price-kouji",
       "title": "全国地価公示データ（2026年版）",
       "publisher": "国土交通省",
@@ -590,6 +638,14 @@
       "access_url": "https://www.mhlw.go.jp/toukei/saikin/hw/life/life25/index.html"
     },
     {
+      "id": "jp-medical-medias",
+      "title": "最近の医科医療費（電算処理分）の動向",
+      "publisher": "厚生労働省",
+      "category": "health",
+      "identifier": null,
+      "access_url": "https://www.mhlw.go.jp/topics/medias/ika_iryou/2026/07/"
+    },
+    {
       "id": "jp-middle-age-longitudinal-aggregate",
       "title": "中高年者縦断調査（中高年者の生活に関する継続調査）公開集計",
       "publisher": "厚生労働省",
@@ -604,6 +660,14 @@
       "category": "socioeconomic",
       "identifier": null,
       "access_url": "https://www.mhlw.go.jp/toukei/list/30-1a.html"
+    },
+    {
+      "id": "jp-national-family-income-expenditure-2024",
+      "title": "令和6年全国家計構造調査",
+      "publisher": "総務省統計局",
+      "category": "socioeconomic",
+      "identifier": null,
+      "access_url": "https://www.stat.go.jp/data/zenkokukakei/2024/kekka.html"
     },
     {
       "id": "jp-national-forest",
@@ -684,6 +748,14 @@
       "category": "population",
       "identifier": null,
       "access_url": "https://www.stat.go.jp/data/idou/"
+    },
+    {
+      "id": "jp-retail-prices",
+      "title": "小売物価統計調査（動向編）",
+      "publisher": "総務省統計局",
+      "category": "socioeconomic",
+      "identifier": null,
+      "access_url": "https://www.stat.go.jp/data/kouri/doukou/3.html"
     },
     {
       "id": "jp-road-n13",
@@ -1307,9 +1379,13 @@
     "aus-tmy-mer-idw--2026-11-25--research_publication",
     "biopama-oil-palm-v12--2026-10-21--catalog_added",
     "blendr-ocean-oxygen--2026-06-03--research_publication",
+    "canada-qdm-sdm-cmip6--2026-11-04--research_publication",
     "central-eu-meteorological--2026-05-08--research_publication",
     "china-soc-density--2026-02-02--research_publication",
     "china-soil-temperature--2026-01-06--research_publication",
+    "clms-fapar-300m-v2--2026-02-05--new_version",
+    "clms-fcover-300m-v2--2026-02-05--new_version",
+    "clms-lai-300m-v2--2026-02-05--new_version",
     "cnps-met--2026-06-02--research_publication",
     "coastal-rrs-china-us--2026-10-13--research_publication",
     "copernicus-dem--2026-07-14--catalog_added",
@@ -1389,11 +1465,15 @@
     "jp-community-health--2026-03-17--data_update",
     "jp-consumer-price-index--2026-11-20--data_update",
     "jp-consumer-price-index--2026-11-27--data_update",
+    "jp-dental-medias--2026-11-27--data_update",
+    "jp-flood-inundation-river--2026-10-16--data_update",
     "jp-land-price-kouji--2026-03-18--data_update",
     "jp-landslide-zones--2026-05-19--data_update",
     "jp-life-table2025--2026-07-24--data_update",
+    "jp-medical-medias--2026-11-27--data_update",
     "jp-middle-age-longitudinal-aggregate--2026-11-25--data_update",
     "jp-monthly-labour--2026-11-25--data_update",
+    "jp-national-family-income-expenditure-2024--2026-10-30--data_update",
     "jp-national-forest--2026-05-22--data_update",
     "jp-national-medical-expenditure--2026-10-30--data_update",
     "jp-pension-contribution-rate--2026-11-27--data_update",
@@ -1408,6 +1488,8 @@
     "jp-rail-n02--2026-04-24--data_update",
     "jp-resident-migration--2026-10-27--data_update",
     "jp-resident-migration--2026-11-26--data_update",
+    "jp-retail-prices--2026-11-20--data_update",
+    "jp-retail-prices--2026-11-27--data_update",
     "jp-road-n13--2026-04-01--data_update",
     "jp-station-passengers--2026-04-24--data_update",
     "jp-vital-stat-final--2026-09-30--data_update",
@@ -1488,6 +1570,7 @@
     "wb-wdi--2026-10-08--data_update",
     "who-world-health-2026--2026-05-13--research_announcement",
     "worldpop-r2025a-100m--2026-10-27--catalog_added",
+    "worldpop-r2025a-100m--2026-11-27--access_update",
     "wri-drivers-forest-loss--2026-05-12--catalog_added",
     "yrd-wind-1km--2026-03-04--research_publication"
   ],
@@ -1498,6 +1581,7 @@
     "daily-2026-11-27",
     "daily-2026-11-28",
     "daily-2026-11-29",
+    "daily-2026-11-30",
     "initialize-2026-11-26"
   ]
 }
