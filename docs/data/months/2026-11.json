@@ -4472,6 +4472,532 @@
         ],
         "caution": "元統計の再集計を含む複合資料。重複・時点・市内地域別の粒度を原表で確認。"
       }
+    },
+    {
+      "id": "global-sla-30m",
+      "title": "Mapping Global 30 m Specific Leaf Area: Integrating Large Language Models, Landsat, and Environmental Data",
+      "category": "vegetation",
+      "publisher": "Qing Tian ほか",
+      "provider": "Zenodo",
+      "region": "Global",
+      "spatial_coverage": "全球の植生域",
+      "resolution": "30 m",
+      "temporal_coverage": "観測・説明変数の対象年は原著・配布先で確認",
+      "format": "GeoTIFF（EPSG:4326）",
+      "access_status": "public_metadata",
+      "license": "配布先で確認",
+      "tags": [
+        "比葉面積",
+        "植物機能形質",
+        "植生",
+        "緑地",
+        "衛星"
+      ],
+      "summary_ja": "植物の比葉面積（葉面積を乾燥重量で除した形質）を観測、Landsatと気候・地形・土壌情報から推定した地図。不確実性も評価。",
+      "use_ja": "緑地の機能的特性・土地被覆の地域差を評価する環境指標候補。",
+      "access_url": "https://doi.org/10.5281/zenodo.24384955",
+      "source_id": "scientific-data",
+      "identifier": "10.5281/zenodo.24384955",
+      "first_seen_at": "2026-11-29T08:59:10+09:00",
+      "last_verified_at": "2026-11-29T08:59:10+09:00",
+      "status": "active",
+      "ja": {
+        "title": "全球30 m比葉面積（SLA）推定データ",
+        "coverage": "全球の植生域",
+        "resolution": "30 m",
+        "period": "観測・説明変数の対象年は原著・配布先で確認",
+        "format": "GeoTIFF（EPSG:4326）",
+        "tags": [
+          "比葉面積",
+          "植物機能形質",
+          "植生",
+          "緑地",
+          "衛星"
+        ],
+        "caution": "モデル推定であり、葉面積指数や直接計測ではない。観測の空間偏りと推定不確実性に留意。原著PDFに記載のデータDOI確認済み、配布ページ直接閲覧・利用条件未確認。"
+      }
+    },
+    {
+      "id": "smhi-gridclim",
+      "title": "SMHIGridClim, 2.5 km resolution gridded climatology of Fennoscandia",
+      "category": "climate",
+      "publisher": "Sandra Andersson ほか / SMHI",
+      "provider": "Harvard Dataverse（原著記載DOI）",
+      "region": "Europe",
+      "spatial_coverage": "フェノスカンジア・バルト諸国",
+      "resolution": "2.5 km",
+      "temporal_coverage": "1961～2018年、気温・湿度1～6時間、降水・積雪・最高最低気温は日別",
+      "format": "配布先で確認",
+      "access_status": "public_metadata",
+      "license": "配布先で確認",
+      "tags": [
+        "気温",
+        "湿度",
+        "積雪",
+        "降水",
+        "気候格子"
+      ],
+      "summary_ja": "地上観測と数値気象データを組み合わせた北欧・バルト地域の気温、湿度、降水、積雪格子データ。",
+      "use_ja": "長期的な地域気候曝露の評価や他の気候製品との比較。",
+      "access_url": "https://doi.org/10.7910/DVN/ZFZL6K",
+      "source_id": "essd",
+      "identifier": "10.7910/DVN/ZFZL6K",
+      "first_seen_at": "2026-11-29T08:59:10+09:00",
+      "last_verified_at": "2026-11-29T08:59:10+09:00",
+      "status": "active",
+      "ja": {
+        "title": "北欧・バルト地域の2.5 km気候格子（SMHIGridClim）",
+        "coverage": "フェノスカンジア・バルト諸国",
+        "resolution": "2.5 km",
+        "period": "1961～2018年、気温・湿度1～6時間、降水・積雪・最高最低気温は日別",
+        "format": "配布先で確認",
+        "tags": [
+          "気温",
+          "湿度",
+          "積雪",
+          "降水",
+          "気候格子"
+        ],
+        "caution": "格子間隔と実効解像度は異なる。原著では時系列の非均質性から詳細なトレンド分析には不適と指摘。配布DOIは原著で確認、直接閲覧・利用条件未確認。"
+      }
+    },
+    {
+      "id": "omnie-nutrients",
+      "title": "OMNIE-Nutrients: A Global Gridded Ocean Nutrient Dataset (1965–2022) Derived from a Neural Network Emulator and In-Situ Observations",
+      "category": "water",
+      "publisher": "Said Ouala and Zouhair Lachkar",
+      "provider": "Zenodo",
+      "region": "Global",
+      "spatial_coverage": "全球海洋",
+      "resolution": "水平1°・鉛直65層",
+      "temporal_coverage": "年別1965～2022年、月別2005～2022年",
+      "format": "配布先で確認",
+      "access_status": "public_metadata",
+      "license": "配布先で確認",
+      "tags": [
+        "海洋",
+        "栄養塩",
+        "硝酸塩",
+        "リン酸塩",
+        "珪酸塩"
+      ],
+      "summary_ja": "海洋の栄養塩観測と水温・塩分からのモデル推定を統合した、硝酸塩・リン酸塩・珪酸塩の格子データ。",
+      "use_ja": "沿岸・海洋環境の長期的な背景の比較に活用可能。",
+      "access_url": "https://doi.org/10.5281/zenodo.22205370",
+      "source_id": "essd",
+      "identifier": "10.5281/zenodo.22205370",
+      "first_seen_at": "2026-11-29T08:59:10+09:00",
+      "last_verified_at": "2026-11-29T08:59:10+09:00",
+      "status": "active",
+      "ja": {
+        "title": "全球海洋栄養塩格子（OMNIE-Nutrients）",
+        "coverage": "全球海洋",
+        "resolution": "水平1°・鉛直65層",
+        "period": "年別1965～2022年、月別2005～2022年",
+        "format": "配布先で確認",
+        "tags": [
+          "海洋",
+          "栄養塩",
+          "硝酸塩",
+          "リン酸塩",
+          "珪酸塩"
+        ],
+        "caution": "査読中のプレプリントに基づく。疎な観測地域のモデル推定と検証条件に注意。配布DOIは原著で確認、直接閲覧・利用条件未確認。"
+      }
+    },
+    {
+      "id": "gsi-vector-tiles",
+      "title": "地理院地図Vector 全国データ",
+      "category": "administrative",
+      "publisher": "国土地理院",
+      "provider": "国土地理院",
+      "region": "Japan",
+      "spatial_coverage": "全国",
+      "resolution": "ベクトルタイル（提供実験のズーム4～16）",
+      "temporal_coverage": "四半期更新、最新2026年10月1日時点",
+      "format": "Vector tile specification（PBF）",
+      "access_status": "public",
+      "license": "利用規約・測量成果の利用条件を確認",
+      "tags": [
+        "基盤地図",
+        "ベクトルタイル",
+        "行政界",
+        "地理情報"
+      ],
+      "summary_ja": "地理院地図Vectorで提供される全国地図ベクトルタイル。技術仕様と配信形式を公開。",
+      "use_ja": "地域背景・地図表示・地物分布の確認や地域単位の研究補助に。",
+      "access_url": "https://maps.gsi.go.jp/development/vt.html",
+      "source_id": "gsi",
+      "identifier": null,
+      "first_seen_at": "2026-11-29T08:59:10+09:00",
+      "last_verified_at": "2026-11-29T08:59:10+09:00",
+      "status": "active",
+      "ja": {
+        "title": "地理院地図Vector 全国ベクトルタイル",
+        "coverage": "全国",
+        "resolution": "ベクトルタイル（提供実験のズーム4～16）",
+        "period": "四半期更新、最新2026年10月1日時点",
+        "format": "Vector tile specification（PBF）",
+        "tags": [
+          "基盤地図",
+          "ベクトルタイル",
+          "行政界",
+          "地理情報"
+        ],
+        "caution": "表示用地図のデータで、個々の地物の整備時点は異なり得る。測量成果利用条件とズームによる一般化に注意。"
+      }
+    },
+    {
+      "id": "gsi-municipal-hazard-link-index",
+      "title": "わがまちハザードマップ リンク先情報",
+      "category": "hazards",
+      "publisher": "国土交通省・国土地理院",
+      "provider": "ハザードマップポータルサイト",
+      "region": "Japan",
+      "spatial_coverage": "全国の自治体（災害種別ごと）",
+      "resolution": "市区町村・災害種別のURL情報",
+      "temporal_coverage": "不定期更新（各種類の日付を配布先に掲載）",
+      "format": "CSV（リンク情報）",
+      "access_status": "public_metadata",
+      "license": "リンク先資料は各作成機関の利用条件に従う",
+      "tags": [
+        "洪水",
+        "内水",
+        "土砂災害",
+        "防災情報",
+        "自治体"
+      ],
+      "summary_ja": "自治体ハザードマップへのリンクを災害種別ごとにCSVで提供する索引。",
+      "use_ja": "災害リスクに関する地域資料を効率的に発見し、研究に使用する元資料の出典管理に。",
+      "access_url": "https://disaportal.gsi.go.jp/hazardmap/copyright/opendata.html",
+      "source_id": "gsi",
+      "identifier": null,
+      "first_seen_at": "2026-11-29T08:59:10+09:00",
+      "last_verified_at": "2026-11-29T08:59:10+09:00",
+      "status": "active",
+      "ja": {
+        "title": "全国自治体ハザードマップのリンク一覧（CSV）",
+        "coverage": "全国の自治体（災害種別ごと）",
+        "resolution": "市区町村・災害種別のURL情報",
+        "period": "不定期更新（各種類の日付を配布先に掲載）",
+        "format": "CSV（リンク情報）",
+        "tags": [
+          "洪水",
+          "内水",
+          "土砂災害",
+          "防災情報",
+          "自治体"
+        ],
+        "caution": "災害区域ポリゴンや浸水深そのものではなくリンク一覧。記載日はポータルのリンク更新日で自治体の地図更新日ではない。"
+      }
+    },
+    {
+      "id": "jp-pension-contribution-rate",
+      "title": "国民年金保険料の月次納付率",
+      "category": "socioeconomic",
+      "publisher": "厚生労働省",
+      "provider": "厚生労働省",
+      "region": "Japan",
+      "spatial_coverage": "全国・47都道府県",
+      "resolution": "都道府県別集計",
+      "temporal_coverage": "月次、1・2・3年経過納付率（対象保険料月別）",
+      "format": "PDF統計表",
+      "access_status": "public",
+      "license": "政府統計の利用条件を確認",
+      "tags": [
+        "年金",
+        "社会保障",
+        "納付率",
+        "社会経済",
+        "都道府県"
+      ],
+      "summary_ja": "国民年金保険料の納付月数、納付対象月数と納付率の公表集計。都道府県別の経過納付率を含む。",
+      "use_ja": "社会保障制度への参加・地域の社会経済的背景を比較する補助指標。",
+      "access_url": "https://www.mhlw.go.jp/stf/houdou/newpage_00246.html",
+      "source_id": "mhlw",
+      "identifier": null,
+      "first_seen_at": "2026-11-29T08:59:10+09:00",
+      "last_verified_at": "2026-11-29T08:59:10+09:00",
+      "status": "active",
+      "ja": {
+        "title": "国民年金保険料の都道府県別月次納付率",
+        "coverage": "全国・47都道府県",
+        "resolution": "都道府県別集計",
+        "period": "月次、1・2・3年経過納付率（対象保険料月別）",
+        "format": "PDF統計表",
+        "tags": [
+          "年金",
+          "社会保障",
+          "納付率",
+          "社会経済",
+          "都道府県"
+        ],
+        "caution": "対象者・納付対象月数の定義、免除等の取扱い、経過期間を揃える。貧困率や個人の経済状況とは同一でない。"
+      }
+    },
+    {
+      "id": "jp-national-medical-expenditure",
+      "title": "国民医療費",
+      "category": "health",
+      "publisher": "厚生労働省",
+      "provider": "厚生労働省公開統計・e-Stat",
+      "region": "Japan",
+      "spatial_coverage": "全国・都道府県",
+      "resolution": "都道府県・全国の年齢階級等（表別）",
+      "temporal_coverage": "年次（2024年度結果を2026年10月30日に公表）",
+      "format": "Excel・PDF・e-Stat",
+      "access_status": "public",
+      "license": "政府統計の利用条件を確認",
+      "tags": [
+        "国民医療費",
+        "医療利用",
+        "医療経済",
+        "都道府県",
+        "年齢"
+      ],
+      "summary_ja": "保険診療の対象となり得る傷病の治療費を制度決算等から推計し、都道府県別医療費・人口一人当たり医療費等を提供。",
+      "use_ja": "地域の医療利用・医療経済の長期比較、人口構成の違いを考慮した分析。",
+      "access_url": "https://www.mhlw.go.jp/toukei/list/37-21c.html",
+      "source_id": "mhlw",
+      "identifier": null,
+      "first_seen_at": "2026-11-29T08:59:10+09:00",
+      "last_verified_at": "2026-11-29T08:59:10+09:00",
+      "status": "active",
+      "ja": {
+        "title": "国民医療費（年次確定推計・都道府県別）",
+        "coverage": "全国・都道府県",
+        "resolution": "都道府県・全国の年齢階級等（表別）",
+        "period": "年次（2024年度結果を2026年10月30日に公表）",
+        "format": "Excel・PDF・e-Stat",
+        "tags": [
+          "国民医療費",
+          "医療利用",
+          "医療経済",
+          "都道府県",
+          "年齢"
+        ],
+        "caution": "速報のMEDIASと対象範囲・推計方式が異なる。年齢構成や医療費の地域帰属を確認。"
+      }
+    },
+    {
+      "id": "jp-pharmacy-medias",
+      "title": "最近の調剤医療費（電算処理分）の動向",
+      "category": "health",
+      "publisher": "厚生労働省",
+      "provider": "厚生労働省公開統計",
+      "region": "Japan",
+      "spatial_coverage": "全国・都道府県（表別）",
+      "resolution": "都道府県等の集計単位",
+      "temporal_coverage": "月次（2026年度7月号を確認）",
+      "format": "Excel・PDF",
+      "access_status": "public",
+      "license": "政府統計の利用条件を確認",
+      "tags": [
+        "調剤医療費",
+        "薬局",
+        "処方箋",
+        "医療利用",
+        "都道府県"
+      ],
+      "summary_ja": "電算処理分の調剤医療費、内訳、処方箋当たり費用等の月次公表表。都道府県別比較が可能な項目を含む。",
+      "use_ja": "地域の薬局調剤・医療費の集計レベルでの背景比較。",
+      "access_url": "https://www.mhlw.go.jp/topics/medias/c-med/2026/07/",
+      "source_id": "mhlw",
+      "identifier": null,
+      "first_seen_at": "2026-11-29T08:59:10+09:00",
+      "last_verified_at": "2026-11-29T08:59:10+09:00",
+      "status": "active",
+      "ja": {
+        "title": "調剤医療費の月次集計（調剤MEDIAS）",
+        "coverage": "全国・都道府県（表別）",
+        "resolution": "都道府県等の集計単位",
+        "period": "月次（2026年度7月号を確認）",
+        "format": "Excel・PDF",
+        "tags": [
+          "調剤医療費",
+          "薬局",
+          "処方箋",
+          "医療利用",
+          "都道府県"
+        ],
+        "caution": "電算処理分に限定されるため、対象範囲・分母・診療報酬改定等に注意。個人の処方履歴ではない。"
+      }
+    },
+    {
+      "id": "nasa-viirs-vj146a2-v2",
+      "title": "VJ146A2: VIIRS Lunar Gap-Filled BRDF Nighttime Lights Daily L3 Global 500m",
+      "category": "urban",
+      "publisher": "NASA LAADS DAAC",
+      "provider": "Google Earth Engine",
+      "region": "Global",
+      "spatial_coverage": "全球",
+      "resolution": "500 m",
+      "temporal_coverage": "日別・2018年1月19日以降（配布範囲は更新）",
+      "format": "格子データ（GEE）",
+      "access_status": "registration",
+      "license": "NASAデータ・GEEの利用条件と引用要請を確認",
+      "tags": [
+        "夜間光",
+        "都市化",
+        "人工照明",
+        "衛星",
+        "生活圏"
+      ],
+      "summary_ja": "月光・大気の影響を補正し欠損補完を行ったNOAA-20 VIIRSの夜間光日別格子製品。",
+      "use_ja": "都市化・人工光環境の地域比較と住環境の背景指標。",
+      "access_url": "https://developers.google.com/earth-engine/datasets/catalog/NASA_VIIRS_002_VJ146A2",
+      "source_id": "gee",
+      "identifier": "NASA/VIIRS/002/VJ146A2",
+      "first_seen_at": "2026-11-29T08:59:10+09:00",
+      "last_verified_at": "2026-11-29T08:59:10+09:00",
+      "status": "active",
+      "ja": {
+        "title": "VIIRS日別夜間光（NOAA-20、500 m、V2）",
+        "coverage": "全球",
+        "resolution": "500 m",
+        "period": "日別・2018年1月19日以降（配布範囲は更新）",
+        "format": "格子データ（GEE）",
+        "tags": [
+          "夜間光",
+          "都市化",
+          "人工照明",
+          "衛星",
+          "生活圏"
+        ],
+        "caution": "放射輝度は地表の照度・個人の曝露と異なる。品質フラグや補完処理、積雪等の影響を確認。"
+      }
+    },
+    {
+      "id": "nasa-viirs-vj221a1d-v2",
+      "title": "VJ221A1D.002: Day Land Surface Temperature and Emissivity Daily 1km",
+      "category": "climate",
+      "publisher": "NASA LP DAAC at the USGS EROS Center",
+      "provider": "Google Earth Engine",
+      "region": "Global",
+      "spatial_coverage": "全球陸域",
+      "resolution": "1 km",
+      "temporal_coverage": "日別・2023年2月10日以降（配布範囲は更新）",
+      "format": "格子データ（GEE）",
+      "access_status": "registration",
+      "license": "NASAデータ・GEEの利用条件を確認",
+      "tags": [
+        "地表面温度",
+        "暑熱",
+        "放射率",
+        "昼間",
+        "衛星"
+      ],
+      "summary_ja": "NOAA-21 VIIRSから、昼間の雲のない有効観測を日別に格子化した地表面温度・放射率製品。",
+      "use_ja": "都市・緑地などの昼間熱環境、暑熱曝露の空間的背景評価。",
+      "access_url": "https://developers.google.com/earth-engine/datasets/catalog/NASA_VIIRS_002_VJ221A1D",
+      "source_id": "gee",
+      "identifier": "NASA/VIIRS/002/VJ221A1D",
+      "first_seen_at": "2026-11-29T08:59:10+09:00",
+      "last_verified_at": "2026-11-29T08:59:10+09:00",
+      "status": "active",
+      "ja": {
+        "title": "VIIRS 昼間地表面温度・放射率（NOAA-21、1 km）",
+        "coverage": "全球陸域",
+        "resolution": "1 km",
+        "period": "日別・2023年2月10日以降（配布範囲は更新）",
+        "format": "格子データ（GEE）",
+        "tags": [
+          "地表面温度",
+          "暑熱",
+          "放射率",
+          "昼間",
+          "衛星"
+        ],
+        "caution": "地表面温度は気温と異なる。雲による観測欠損・観測時刻・品質フラグを確認。"
+      }
+    },
+    {
+      "id": "nasa-viirs-vj221a1n-v2",
+      "title": "VJ221A1N.002: Night Land Surface Temperature and Emissivity Daily 1km",
+      "category": "climate",
+      "publisher": "NASA LP DAAC at the USGS EROS Center",
+      "provider": "Google Earth Engine",
+      "region": "Global",
+      "spatial_coverage": "全球陸域",
+      "resolution": "1 km",
+      "temporal_coverage": "日別・2023年2月10日以降（配布範囲は更新）",
+      "format": "格子データ（GEE）",
+      "access_status": "registration",
+      "license": "NASAデータ・GEEの利用条件を確認",
+      "tags": [
+        "地表面温度",
+        "暑熱",
+        "放射率",
+        "夜間",
+        "衛星"
+      ],
+      "summary_ja": "NOAA-21 VIIRSから、夜間の雲のない有効観測を日別に格子化した地表面温度・放射率製品。",
+      "use_ja": "都市・緑地などの夜間熱環境、暑熱曝露の空間的背景評価。",
+      "access_url": "https://developers.google.com/earth-engine/datasets/catalog/NASA_VIIRS_002_VJ221A1N",
+      "source_id": "gee",
+      "identifier": "NASA/VIIRS/002/VJ221A1N",
+      "first_seen_at": "2026-11-29T08:59:10+09:00",
+      "last_verified_at": "2026-11-29T08:59:10+09:00",
+      "status": "active",
+      "ja": {
+        "title": "VIIRS 夜間地表面温度・放射率（NOAA-21、1 km）",
+        "coverage": "全球陸域",
+        "resolution": "1 km",
+        "period": "日別・2023年2月10日以降（配布範囲は更新）",
+        "format": "格子データ（GEE）",
+        "tags": [
+          "地表面温度",
+          "暑熱",
+          "放射率",
+          "夜間",
+          "衛星"
+        ],
+        "caution": "地表面温度は気温と異なる。雲による観測欠損・観測時刻・品質フラグを確認。"
+      }
+    },
+    {
+      "id": "nasa-viirs-deep-blue-noaa20-v2",
+      "title": "AERDB_D3_VIIRS_NOAA20.002: VIIRS/NOAA-20 Deep Blue Aerosol Optical Depth Daily L3 Global 1.0 Deg Grid",
+      "category": "air",
+      "publisher": "NASA Atmosphere SIPS / LAADS DAAC",
+      "provider": "Google Earth Engine",
+      "region": "Global",
+      "spatial_coverage": "全球陸海",
+      "resolution": "1°経緯度格子",
+      "temporal_coverage": "日別・2018年2月17日以降（配布範囲は更新）",
+      "format": "格子データ（GEE）",
+      "access_status": "registration",
+      "license": "NASAデータ・GEEの利用条件を確認",
+      "tags": [
+        "エアロゾル",
+        "光学的厚さ",
+        "大気質",
+        "衛星",
+        "AOD"
+      ],
+      "summary_ja": "陸域Deep Blue・海域SOARアルゴリズムによる550 nmエアロゾル光学的厚さの統計値等を日別全球格子で提供。",
+      "use_ja": "広域エアロゾルの季節・日変動の評価、地上大気観測との比較。",
+      "access_url": "https://developers.google.com/earth-engine/datasets/catalog/NASA_VIIRS_002_AERDB_D3_VIIRS_NOAA20",
+      "source_id": "gee",
+      "identifier": "NASA/VIIRS/002/AERDB_D3_VIIRS_NOAA20",
+      "first_seen_at": "2026-11-29T08:59:10+09:00",
+      "last_verified_at": "2026-11-29T08:59:10+09:00",
+      "status": "active",
+      "ja": {
+        "title": "VIIRS Deep Blue日別エアロゾル光学的厚さ（NOAA-20、1°）",
+        "coverage": "全球陸海",
+        "resolution": "1°経緯度格子",
+        "period": "日別・2018年2月17日以降（配布範囲は更新）",
+        "format": "格子データ（GEE）",
+        "tags": [
+          "エアロゾル",
+          "光学的厚さ",
+          "大気質",
+          "衛星",
+          "AOD"
+        ],
+        "caution": "AODは大気柱全体の光学的指標で地上PM2.5濃度そのものではない。粗い格子・雲等による欠損に注意。"
+      }
     }
   ],
   "events": [
@@ -6431,6 +6957,211 @@
       "evidence_url": "https://www.mhlw.go.jp/topics/medias/month/26/07.html",
       "observed_at": "2026-11-28T09:18:08+09:00",
       "mode": "live"
+    },
+    {
+      "id": "global-sla-30m--2026-11-27--research_publication",
+      "dataset_id": "global-sla-30m",
+      "date": "2026-11-27",
+      "date_basis": "paper_publication",
+      "type": "research_publication",
+      "evidence_kind": "research_paper",
+      "title": "全球30 m比葉面積（SLA）推定データ：データ論文掲載",
+      "summary_ja": "査読受理後の早期公開版。Data Recordに明記された配布先DOIを確認。初回データ公開日とは区別。",
+      "evidence_url": "https://www.nature.com/articles/s41597-026-08954-x",
+      "observed_at": "2026-11-29T08:59:10+09:00",
+      "mode": "live",
+      "context_links": [
+        {
+          "label": "受理原稿のData Record",
+          "url": "https://www.nature.com/articles/s41597-026-08954-x_reference.pdf",
+          "kind": "research_paper"
+        }
+      ]
+    },
+    {
+      "id": "smhi-gridclim--2026-11-20--research_publication",
+      "dataset_id": "smhi-gridclim",
+      "date": "2026-11-20",
+      "date_basis": "paper_publication",
+      "type": "research_publication",
+      "evidence_kind": "research_paper",
+      "title": "北欧・バルト地域の2.5 km気候格子（SMHIGridClim）：データ論文掲載",
+      "summary_ja": "原著のData availabilityでデータDOIを確認。論文掲載日であり初回公開日ではない。",
+      "evidence_url": "https://essd.copernicus.org/articles/18/8569/2026/",
+      "observed_at": "2026-11-29T08:59:10+09:00",
+      "mode": "live"
+    },
+    {
+      "id": "omnie-nutrients--2026-11-26--research_publication",
+      "dataset_id": "omnie-nutrients",
+      "date": "2026-11-26",
+      "date_basis": "paper_publication",
+      "type": "research_publication",
+      "evidence_kind": "research_paper",
+      "title": "全球海洋栄養塩格子（OMNIE-Nutrients）：データ論文掲載",
+      "summary_ja": "査読前プレプリントの公開日（査読済み論文の掲載日ではない）。本文記載のデータDOI確認済み。",
+      "evidence_url": "https://essd.copernicus.org/preprints/essd-2026-714/",
+      "observed_at": "2026-11-29T08:59:10+09:00",
+      "mode": "live"
+    },
+    {
+      "id": "gsi-vector-tiles--2026-11-26--data_update",
+      "dataset_id": "gsi-vector-tiles",
+      "date": "2026-11-26",
+      "date_basis": "official_posting",
+      "type": "data_update",
+      "evidence_kind": "release_notes",
+      "title": "地理院地図Vector 全国データ更新",
+      "summary_ja": "2026年10月1日時点の全国データへ更新。",
+      "evidence_url": "https://maps.gsi.go.jp/development/vt.html",
+      "observed_at": "2026-11-29T08:59:10+09:00",
+      "mode": "live",
+      "context_links": [
+        {
+          "label": "国土地理院ベクトルタイル提供実験の技術仕様",
+          "url": "https://github.com/gsi-cyberjapan/gsimaps-vector-experiment",
+          "kind": "catalog"
+        }
+      ]
+    },
+    {
+      "id": "gsi-municipal-hazard-link-index--2026-11-27--data_update",
+      "dataset_id": "gsi-municipal-hazard-link-index",
+      "date": "2026-11-27",
+      "date_basis": "official_posting",
+      "type": "data_update",
+      "evidence_kind": "catalog",
+      "title": "自治体ハザードマップのリンク一覧更新",
+      "summary_ja": "洪水、内水、ため池、土砂災害のリンク先情報の更新日を確認。自治体による地図作成・改定日とは区別。",
+      "evidence_url": "https://disaportal.gsi.go.jp/hazardmap/copyright/opendata.html",
+      "observed_at": "2026-11-29T08:59:10+09:00",
+      "mode": "live"
+    },
+    {
+      "id": "jp-pension-contribution-rate--2026-11-27--data_update",
+      "dataset_id": "jp-pension-contribution-rate",
+      "date": "2026-11-27",
+      "date_basis": "official_release",
+      "type": "data_update",
+      "evidence_kind": "official_statistics",
+      "title": "国民年金保険料 月次納付率（2026年9月末）",
+      "summary_ja": "都道府県別の集計表を含む9月末時点の結果を公表。",
+      "evidence_url": "https://www.mhlw.go.jp/stf/houdou/newpage_00246.html",
+      "observed_at": "2026-11-29T08:59:10+09:00",
+      "mode": "live"
+    },
+    {
+      "id": "jp-national-medical-expenditure--2026-10-30--data_update",
+      "dataset_id": "jp-national-medical-expenditure",
+      "date": "2026-10-30",
+      "date_basis": "official_release",
+      "type": "data_update",
+      "evidence_kind": "official_statistics",
+      "title": "2024年度 国民医療費の公表",
+      "summary_ja": "都道府県別・年齢階級等のExcel統計表を伴う年次確定推計。過去の未登録情報として追加。",
+      "evidence_url": "https://www.mhlw.go.jp/toukei/saikin/hw/k-iryohi/24/index.html",
+      "observed_at": "2026-11-29T08:59:10+09:00",
+      "mode": "live"
+    },
+    {
+      "id": "jp-pharmacy-medias--2026-11-27--data_update",
+      "dataset_id": "jp-pharmacy-medias",
+      "date": "2026-11-27",
+      "date_basis": "official_posting",
+      "type": "data_update",
+      "evidence_kind": "official_statistics",
+      "title": "調剤医療費 2026年度7月号",
+      "summary_ja": "調剤医療費の月次Excel集計と概況を公表。全体のMEDIASとは別の詳細集計シリーズ。",
+      "evidence_url": "https://www.mhlw.go.jp/toukei/saikin/",
+      "observed_at": "2026-11-29T08:59:10+09:00",
+      "mode": "live",
+      "context_links": [
+        {
+          "label": "7月号の配布ページ",
+          "url": "https://www.mhlw.go.jp/topics/medias/c-med/2026/07/",
+          "kind": "catalog"
+        }
+      ]
+    },
+    {
+      "id": "nasa-viirs-vj146a2-v2--2026-11-04--catalog_added",
+      "dataset_id": "nasa-viirs-vj146a2-v2",
+      "date": "2026-11-04",
+      "date_basis": "catalog_entry",
+      "type": "catalog_added",
+      "evidence_kind": "release_notes",
+      "title": "VIIRS日別夜間光（NOAA-20、500 m、V2）：GEEカタログ追加",
+      "summary_ja": "Google Earth Engineのカタログに追加。元データの初回公開日とは区別。",
+      "evidence_url": "https://developers.google.com/earth-engine/docs/data-catalog/release-notes",
+      "observed_at": "2026-11-29T08:59:10+09:00",
+      "mode": "live",
+      "context_links": [
+        {
+          "label": "製品仕様・アクセス入口",
+          "url": "https://developers.google.com/earth-engine/datasets/catalog/NASA_VIIRS_002_VJ146A2",
+          "kind": "catalog"
+        }
+      ]
+    },
+    {
+      "id": "nasa-viirs-vj221a1d-v2--2026-11-04--catalog_added",
+      "dataset_id": "nasa-viirs-vj221a1d-v2",
+      "date": "2026-11-04",
+      "date_basis": "catalog_entry",
+      "type": "catalog_added",
+      "evidence_kind": "release_notes",
+      "title": "VIIRS 昼間地表面温度・放射率（NOAA-21、1 km）：GEEカタログ追加",
+      "summary_ja": "Google Earth Engineのカタログに追加。元データの初回公開日とは区別。",
+      "evidence_url": "https://developers.google.com/earth-engine/docs/data-catalog/release-notes",
+      "observed_at": "2026-11-29T08:59:10+09:00",
+      "mode": "live",
+      "context_links": [
+        {
+          "label": "製品仕様・アクセス入口",
+          "url": "https://developers.google.com/earth-engine/datasets/catalog/NASA_VIIRS_002_VJ221A1D",
+          "kind": "catalog"
+        }
+      ]
+    },
+    {
+      "id": "nasa-viirs-vj221a1n-v2--2026-11-04--catalog_added",
+      "dataset_id": "nasa-viirs-vj221a1n-v2",
+      "date": "2026-11-04",
+      "date_basis": "catalog_entry",
+      "type": "catalog_added",
+      "evidence_kind": "release_notes",
+      "title": "VIIRS 夜間地表面温度・放射率（NOAA-21、1 km）：GEEカタログ追加",
+      "summary_ja": "Google Earth Engineのカタログに追加。元データの初回公開日とは区別。",
+      "evidence_url": "https://developers.google.com/earth-engine/docs/data-catalog/release-notes",
+      "observed_at": "2026-11-29T08:59:10+09:00",
+      "mode": "live",
+      "context_links": [
+        {
+          "label": "製品仕様・アクセス入口",
+          "url": "https://developers.google.com/earth-engine/datasets/catalog/NASA_VIIRS_002_VJ221A1N",
+          "kind": "catalog"
+        }
+      ]
+    },
+    {
+      "id": "nasa-viirs-deep-blue-noaa20-v2--2026-09-23--catalog_added",
+      "dataset_id": "nasa-viirs-deep-blue-noaa20-v2",
+      "date": "2026-09-23",
+      "date_basis": "catalog_entry",
+      "type": "catalog_added",
+      "evidence_kind": "release_notes",
+      "title": "VIIRS Deep Blue日別エアロゾル光学的厚さ（NOAA-20、1°）：GEEカタログ追加",
+      "summary_ja": "Google Earth Engineのカタログに追加。元データの初回公開日とは区別。",
+      "evidence_url": "https://developers.google.com/earth-engine/docs/data-catalog/release-notes",
+      "observed_at": "2026-11-29T08:59:10+09:00",
+      "mode": "live",
+      "context_links": [
+        {
+          "label": "製品仕様・アクセス入口",
+          "url": "https://developers.google.com/earth-engine/datasets/catalog/NASA_VIIRS_002_AERDB_D3_VIIRS_NOAA20",
+          "kind": "catalog"
+        }
+      ]
     }
   ],
   "sources": [
@@ -6731,6 +7462,34 @@
       "new_datasets": 10,
       "new_events": 13,
       "note_ja": "11/21～28を中心に、11/19・20と10/30、9/30の未登録情報も遡及追加。地球観測・環境、社会・人口、公開集計健康の3軸を調査。宮城・仙台、GSI、GEE、NSIDC、Copernicus、JAXA、統計局・厚労省、ESSD、Scientific Data、Zenodo、専門ニュースを確認。ESSD原著4件のうち海洋放射性炭素・豪州標準気象年はZenodoメタデータも直接確認、石灰施用・カルスト湧水は論文掲載DOIのみ。Scientific Dataの2候補はデータ配布入口を確認できず保留。Overtureの11/26報道は11/18既登録版のため重複除外。宮城県人口は11/30公表予定で新規記録なし。JAXAの一部地球観測提供システム停止の公表を確認したが、個別製品への影響は確認できずイベント登録せず。網羅的巡回・元データ取得はしていない。"
+    },
+    {
+      "id": "daily-2026-11-29",
+      "day": "2026-11-29",
+      "observed_at": "2026-11-29T08:59:10+09:00",
+      "mode": "live",
+      "status": "completed_partial",
+      "window_start": "2026-11-22",
+      "window_end": "2026-11-29",
+      "sources_checked": [
+        "cdse",
+        "essd",
+        "ffpri-press",
+        "gee",
+        "geoinformatics",
+        "geospect",
+        "gsi",
+        "mhlw",
+        "miyagi",
+        "nsidc",
+        "scientific-data",
+        "sendai",
+        "statjp",
+        "zenodo"
+      ],
+      "new_datasets": 12,
+      "new_events": 12,
+      "note_ja": "11/22～29の最近7日間を中心に、11/20、11/4、10/30、9/23の未登録記録も遡及追加。地球観測・環境、社会・人口、集計健康・医療の3軸を確認。国土地理院、宮城県・仙台市、総務省・厚労省、GEE、NSIDC、Copernicus、ESSD、Scientific Data、Zenodo、森林総研、専門ニュースを調査。宮城県の次回人口月報は11/30公表予定、仙台市の新着統計は既登録のため重複除外。SLAの受理原稿Data Record、SMHI原著、OMNIEの査読前プレプリントに記載のデータDOIを確認したが配布先直接閲覧は未確認。メキシコ気候データは入口未確認につき保留。IHOビューアの報道は公式更新日を確定できず保留。現行のGEE追加日と元製品公開日を区別。原データ取得・全情報源の網羅調査なし。"
     }
   ]
 }

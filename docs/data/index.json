@@ -3,7 +3,7 @@
   "months": [
     "2026-11"
   ],
-  "updated_at": "2026-11-28T09:18:08+09:00",
+  "updated_at": "2026-11-29T08:59:10+09:00",
   "datasets": [
     {
       "id": "ait-global-no2",
@@ -302,6 +302,14 @@
       "access_url": "https://doi.org/10.5281/zenodo.22100029"
     },
     {
+      "id": "global-sla-30m",
+      "title": "Mapping Global 30 m Specific Leaf Area: Integrating Large Language Models, Landsat, and Environmental Data",
+      "publisher": "Qing Tian ほか",
+      "category": "vegetation",
+      "identifier": "10.5281/zenodo.24384955",
+      "access_url": "https://doi.org/10.5281/zenodo.24384955"
+    },
+    {
       "id": "global-snowmelt-onset",
       "title": "Global snowmelt runoff onset from Sentinel-1 SAR",
       "publisher": "Eric Gagliano ほか",
@@ -382,6 +390,14 @@
       "access_url": "https://research-opendata.gsi.go.jp/tech_data/2026-002-G/2026-002-G-lp.html"
     },
     {
+      "id": "gsi-municipal-hazard-link-index",
+      "title": "わがまちハザードマップ リンク先情報",
+      "publisher": "国土交通省・国土地理院",
+      "category": "hazards",
+      "identifier": null,
+      "access_url": "https://disaportal.gsi.go.jp/hazardmap/copyright/opendata.html"
+    },
+    {
       "id": "gsi-slope-quartermesh",
       "title": "4分の1地域メッシュ全国傾斜マップ",
       "publisher": "国土地理院",
@@ -396,6 +412,14 @@
       "category": "hazards",
       "identifier": null,
       "access_url": "https://research-opendata.gsi.go.jp/tech_data/2026-006-C/2026-006-C-lp.html"
+    },
+    {
+      "id": "gsi-vector-tiles",
+      "title": "地理院地図Vector 全国データ",
+      "publisher": "国土地理院",
+      "category": "administrative",
+      "identifier": null,
+      "access_url": "https://maps.gsi.go.jp/development/vt.html"
     },
     {
       "id": "hansen-gfc-2025",
@@ -590,6 +614,30 @@
       "access_url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-A45-2024.html"
     },
     {
+      "id": "jp-national-medical-expenditure",
+      "title": "国民医療費",
+      "publisher": "厚生労働省",
+      "category": "health",
+      "identifier": null,
+      "access_url": "https://www.mhlw.go.jp/toukei/list/37-21c.html"
+    },
+    {
+      "id": "jp-pension-contribution-rate",
+      "title": "国民年金保険料の月次納付率",
+      "publisher": "厚生労働省",
+      "category": "socioeconomic",
+      "identifier": null,
+      "access_url": "https://www.mhlw.go.jp/stf/houdou/newpage_00246.html"
+    },
+    {
+      "id": "jp-pharmacy-medias",
+      "title": "最近の調剤医療費（電算処理分）の動向",
+      "publisher": "厚生労働省",
+      "category": "health",
+      "identifier": null,
+      "access_url": "https://www.mhlw.go.jp/topics/medias/c-med/2026/07/"
+    },
+    {
       "id": "jp-pluvial-inundation",
       "title": "雨水出水（内水）浸水想定区域（A51）",
       "publisher": "国土交通省",
@@ -766,6 +814,22 @@
       "access_url": "http://rangeland.ntsg.umt.edu/data/naip-chm/"
     },
     {
+      "id": "nasa-viirs-deep-blue-noaa20-v2",
+      "title": "AERDB_D3_VIIRS_NOAA20.002: VIIRS/NOAA-20 Deep Blue Aerosol Optical Depth Daily L3 Global 1.0 Deg Grid",
+      "publisher": "NASA Atmosphere SIPS / LAADS DAAC",
+      "category": "air",
+      "identifier": "NASA/VIIRS/002/AERDB_D3_VIIRS_NOAA20",
+      "access_url": "https://developers.google.com/earth-engine/datasets/catalog/NASA_VIIRS_002_AERDB_D3_VIIRS_NOAA20"
+    },
+    {
+      "id": "nasa-viirs-vj146a2-v2",
+      "title": "VJ146A2: VIIRS Lunar Gap-Filled BRDF Nighttime Lights Daily L3 Global 500m",
+      "publisher": "NASA LAADS DAAC",
+      "category": "urban",
+      "identifier": "NASA/VIIRS/002/VJ146A2",
+      "access_url": "https://developers.google.com/earth-engine/datasets/catalog/NASA_VIIRS_002_VJ146A2"
+    },
+    {
       "id": "nasa-viirs-vj209h1-v2",
       "title": "VJ209H1: VIIRS Surface Reflectance 8-Day L3 Global 500m",
       "publisher": "NASA LP DAAC / USGS",
@@ -780,6 +844,22 @@
       "category": "vegetation",
       "identifier": "NASA/VIIRS/002/VJ213A1",
       "access_url": "https://developers.google.com/earth-engine/datasets/catalog/NASA_VIIRS_002_VJ213A1"
+    },
+    {
+      "id": "nasa-viirs-vj221a1d-v2",
+      "title": "VJ221A1D.002: Day Land Surface Temperature and Emissivity Daily 1km",
+      "publisher": "NASA LP DAAC at the USGS EROS Center",
+      "category": "climate",
+      "identifier": "NASA/VIIRS/002/VJ221A1D",
+      "access_url": "https://developers.google.com/earth-engine/datasets/catalog/NASA_VIIRS_002_VJ221A1D"
+    },
+    {
+      "id": "nasa-viirs-vj221a1n-v2",
+      "title": "VJ221A1N.002: Night Land Surface Temperature and Emissivity Daily 1km",
+      "publisher": "NASA LP DAAC at the USGS EROS Center",
+      "category": "climate",
+      "identifier": "NASA/VIIRS/002/VJ221A1N",
+      "access_url": "https://developers.google.com/earth-engine/datasets/catalog/NASA_VIIRS_002_VJ221A1N"
     },
     {
       "id": "nict-pisar-x3",
@@ -852,6 +932,14 @@
       "category": "health",
       "identifier": null,
       "access_url": "https://www.oecd.org/en/data/dashboards/health-at-a-glance-europe-2026-data-explorer.html"
+    },
+    {
+      "id": "omnie-nutrients",
+      "title": "OMNIE-Nutrients: A Global Gridded Ocean Nutrient Dataset (1965–2022) Derived from a Neural Network Emulator and In-Situ Observations",
+      "publisher": "Said Ouala and Zouhair Lachkar",
+      "category": "water",
+      "identifier": "10.5281/zenodo.22205370",
+      "access_url": "https://doi.org/10.5281/zenodo.22205370"
     },
     {
       "id": "openet-ensemble-v21",
@@ -1012,6 +1100,14 @@
       "category": "soil",
       "identifier": null,
       "access_url": "https://nsidc.org/data/data-programs/nsidc-daac/data-updates"
+    },
+    {
+      "id": "smhi-gridclim",
+      "title": "SMHIGridClim, 2.5 km resolution gridded climatology of Fennoscandia",
+      "publisher": "Sandra Andersson ほか / SMHI",
+      "category": "climate",
+      "identifier": "10.7910/DVN/ZFZL6K",
+      "access_url": "https://doi.org/10.7910/DVN/ZFZL6K"
     },
     {
       "id": "spams10",
@@ -1247,6 +1343,7 @@
     "glbd-fed--2026-08-03--research_publication",
     "global-gwsa-1km--2026-10-19--research_publication",
     "global-ocean-radiocarbon--2026-11-26--research_publication",
+    "global-sla-30m--2026-11-27--research_publication",
     "global-snowmelt-onset--2026-08-14--research_publication",
     "global-storm-surge--2026-08-04--research_publication",
     "global-tbase--2026-10-09--research_publication",
@@ -1261,8 +1358,10 @@
     "gsi-historic-terrain--2026-05-28--data_update",
     "gsi-historic-terrain--2026-07-16--data_update",
     "gsi-historic-terrain--2026-09-08--format_update",
+    "gsi-municipal-hazard-link-index--2026-11-27--data_update",
     "gsi-slope-quartermesh--2026-09-11--new_dataset",
     "gsi-tohoku-gnss-aseismic--2026-09-02--new_dataset",
+    "gsi-vector-tiles--2026-11-26--data_update",
     "hansen-gfc-2025--2026-05-12--catalog_added",
     "hdm-plot--2026-07-02--research_publication",
     "indicators-climate-2025--2026-06-11--research_publication",
@@ -1296,6 +1395,9 @@
     "jp-middle-age-longitudinal-aggregate--2026-11-25--data_update",
     "jp-monthly-labour--2026-11-25--data_update",
     "jp-national-forest--2026-05-22--data_update",
+    "jp-national-medical-expenditure--2026-10-30--data_update",
+    "jp-pension-contribution-rate--2026-11-27--data_update",
+    "jp-pharmacy-medias--2026-11-27--data_update",
     "jp-pluvial-inundation--2026-05-19--data_update",
     "jp-pop-estimates--2026-09-24--data_update",
     "jp-pop-estimates--2026-10-20--data_update",
@@ -1324,8 +1426,12 @@
     "miyagi-resident-register--2026-10-30--data_update",
     "mlawind--2026-11-02--research_publication",
     "naip-chm--2026-06-05--research_publication",
+    "nasa-viirs-deep-blue-noaa20-v2--2026-09-23--catalog_added",
+    "nasa-viirs-vj146a2-v2--2026-11-04--catalog_added",
     "nasa-viirs-vj209h1-v2--2026-11-11--catalog_added",
     "nasa-viirs-vj213a1-v2--2026-11-11--catalog_added",
+    "nasa-viirs-vj221a1d-v2--2026-11-04--catalog_added",
+    "nasa-viirs-vj221a1n-v2--2026-11-04--catalog_added",
     "nict-pisar-x3--2026-09-03--access_update",
     "noaa-viirs-aod-v3--2026-06-09--catalog_added",
     "nsidc-bedmachine-greenland-v7--2026-10-15--new_version",
@@ -1335,6 +1441,7 @@
     "nsidc-viirs-snow-nrt-v1--2026-10-20--new_dataset",
     "nz-beachtopo30--2026-07-03--research_publication",
     "oecd-europe-health-2026--2026-11-25--research_announcement",
+    "omnie-nutrients--2026-11-26--research_publication",
     "openet-ensemble-v21--2026-04-07--catalog_added",
     "openlandmap-soildb--2026-02-06--research_publication",
     "opensat4weather--2026-10-12--research_publication",
@@ -1358,6 +1465,7 @@
     "sentinel5p-l2--2026-11-11--new_version",
     "smap-level4--2026-10-23--correction",
     "smap-smos-soil-moisture-v2--2026-10-19--data_update",
+    "smhi-gridclim--2026-11-20--research_publication",
     "spams10--2026-09-21--research_publication",
     "spei-base-211--2026-06-24--catalog_added",
     "sstci-daily--2026-11-03--research_publication",
@@ -1389,6 +1497,7 @@
     "backfill-2026-11-27-socioeconomic",
     "daily-2026-11-27",
     "daily-2026-11-28",
+    "daily-2026-11-29",
     "initialize-2026-11-26"
   ]
 }
