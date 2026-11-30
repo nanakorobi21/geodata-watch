@@ -1,9 +1,10 @@
 {
   "schema_version": 1,
   "months": [
-    "2026-11"
+    "2026-11",
+    "2026-12"
   ],
-  "updated_at": "2026-11-30T08:47:22+09:00",
+  "updated_at": "2026-12-01T08:45:00+09:00",
   "datasets": [
     {
       "id": "ait-global-no2",
@@ -318,6 +319,14 @@
       "access_url": "https://doi.org/10.5281/zenodo.17895292"
     },
     {
+      "id": "global-carbon-budget-2026",
+      "title": "Global Carbon Budget v2026",
+      "publisher": "Global Carbon Project",
+      "category": "climate",
+      "identifier": null,
+      "access_url": "https://globalcarbonbudget.org/the-data-hub-2026/the-latest-gcb-data-2026/"
+    },
+    {
       "id": "global-gwsa-1km",
       "title": "High-resolution global groundwater storage anomalies (1 km)",
       "publisher": "Chen Zhang et al.",
@@ -574,6 +583,14 @@
       "access_url": "https://www.e-stat.go.jp/stat-search/files?layout=dataset&month=0&page=1&toukei=00450061&tstat=000001244376&year=20250"
     },
     {
+      "id": "jp-building-starts",
+      "title": "建築着工統計調査",
+      "publisher": "国土交通省",
+      "category": "urban",
+      "identifier": null,
+      "access_url": "https://www.mlit.go.jp/sogoseisaku/jouhouka/sosei_jouhouka_tk4_000002.html"
+    },
+    {
       "id": "jp-cancer-stat",
       "title": "がん統計・全国がん登録等の公開集計表",
       "publisher": "国立がん研究センター",
@@ -686,6 +703,22 @@
       "access_url": "https://www.mhlw.go.jp/toukei/list/37-21c.html"
     },
     {
+      "id": "jp-ndb-opendata-11",
+      "title": "第１１回NDBオープンデータ",
+      "publisher": "厚生労働省",
+      "category": "health",
+      "identifier": null,
+      "access_url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000177221_00017.html"
+    },
+    {
+      "id": "jp-ndb-opendata-12-monthly",
+      "title": "第１２回NDBオープンデータ（月次公開分）",
+      "publisher": "厚生労働省",
+      "category": "health",
+      "identifier": null,
+      "access_url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000177221_00020.html"
+    },
+    {
       "id": "jp-pension-contribution-rate",
       "title": "国民年金保険料の月次納付率",
       "publisher": "厚生労働省",
@@ -740,6 +773,14 @@
       "category": "urban",
       "identifier": "N02",
       "access_url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N02-2025.html"
+    },
+    {
+      "id": "jp-real-estate-price-index",
+      "title": "不動産価格指数",
+      "publisher": "国土交通省",
+      "category": "socioeconomic",
+      "identifier": null,
+      "access_url": "https://www.mlit.go.jp/totikensangyo/totikensangyo_tk5_000085.html"
     },
     {
       "id": "jp-resident-migration",
@@ -932,6 +973,14 @@
       "category": "climate",
       "identifier": "NASA/VIIRS/002/VJ221A1N",
       "access_url": "https://developers.google.com/earth-engine/datasets/catalog/NASA_VIIRS_002_VJ221A1N"
+    },
+    {
+      "id": "nh-ft-kgml",
+      "title": "A soil Freeze-Thaw dataset generated using Knowledge-Guided Machine Learning (FT-KGML)",
+      "publisher": "Han Yu, Mousong Wu et al.",
+      "category": "soil",
+      "identifier": "10.5281/zenodo.22019944",
+      "access_url": "https://doi.org/10.5281/zenodo.22019944"
     },
     {
       "id": "nict-pisar-x3",
@@ -1238,6 +1287,14 @@
       "access_url": "https://developers.google.com/earth-engine/datasets/catalog/TNC_HM_v3_90m_s"
     },
     {
+      "id": "tohoku-agricultural-census-dashboard",
+      "title": "農林業センサスダッシュボード（県別、市区町村別、旧市区町村別、集落別）",
+      "publisher": "農林水産省 東北農政局",
+      "category": "socioeconomic",
+      "identifier": null,
+      "access_url": "https://www.maff.go.jp/tohoku/stinfo/dashboard/nousensyousai.html"
+    },
+    {
       "id": "toms-omi-ozone-v4",
       "title": "TOMS and OMI Merged Ozone Data v4",
       "publisher": "NASA GES DISC",
@@ -1417,6 +1474,7 @@
     "german-small-lakes--2026-01-06--research_publication",
     "ghsl-ghs-age--2026-10-12--catalog_added",
     "glbd-fed--2026-08-03--research_publication",
+    "global-carbon-budget-2026--2026-11-10--new_version",
     "global-gwsa-1km--2026-10-19--research_publication",
     "global-ocean-radiocarbon--2026-11-26--research_publication",
     "global-sla-30m--2026-11-27--research_publication",
@@ -1461,6 +1519,7 @@
     "jaxa-gsmap-v9-operational--2026-11-17--catalog_added",
     "jp-admin-n03--2026-04-24--data_update",
     "jp-basic-living-2025--2026-07-15--data_update",
+    "jp-building-starts--2026-11-30--data_update",
     "jp-cancer-stat--2026-04-01--data_update",
     "jp-community-health--2026-03-17--data_update",
     "jp-consumer-price-index--2026-11-20--data_update",
@@ -1476,6 +1535,9 @@
     "jp-national-family-income-expenditure-2024--2026-10-30--data_update",
     "jp-national-forest--2026-05-22--data_update",
     "jp-national-medical-expenditure--2026-10-30--data_update",
+    "jp-ndb-opendata-11--2026-06-16--new_version",
+    "jp-ndb-opendata-12-monthly--2026-10-06--new_version",
+    "jp-ndb-opendata-12-monthly--2026-10-16--correction",
     "jp-pension-contribution-rate--2026-11-27--data_update",
     "jp-pharmacy-medias--2026-11-27--data_update",
     "jp-pluvial-inundation--2026-05-19--data_update",
@@ -1486,6 +1548,7 @@
     "jp-public-assistance--2026-09-02--data_update",
     "jp-public-assistance--2026-11-04--data_update",
     "jp-rail-n02--2026-04-24--data_update",
+    "jp-real-estate-price-index--2026-11-30--data_update",
     "jp-resident-migration--2026-10-27--data_update",
     "jp-resident-migration--2026-11-26--data_update",
     "jp-retail-prices--2026-11-20--data_update",
@@ -1504,8 +1567,11 @@
     "map-access-health--2026-02-03--catalog_added",
     "miyagi-economic-monthly--2026-09-30--data_update",
     "miyagi-economic-monthly--2026-11-02--data_update",
+    "miyagi-economic-monthly--2026-11-30--data_update",
     "miyagi-pop-estimate--2026-10-30--data_update",
+    "miyagi-pop-estimate--2026-11-30--data_update",
     "miyagi-resident-register--2026-10-30--data_update",
+    "miyagi-resident-register--2026-11-30--data_update",
     "mlawind--2026-11-02--research_publication",
     "naip-chm--2026-06-05--research_publication",
     "nasa-viirs-deep-blue-noaa20-v2--2026-09-23--catalog_added",
@@ -1514,6 +1580,7 @@
     "nasa-viirs-vj213a1-v2--2026-11-11--catalog_added",
     "nasa-viirs-vj221a1d-v2--2026-11-04--catalog_added",
     "nasa-viirs-vj221a1n-v2--2026-11-04--catalog_added",
+    "nh-ft-kgml--2026-11-30--research_publication",
     "nict-pisar-x3--2026-09-03--access_update",
     "noaa-viirs-aod-v3--2026-06-09--catalog_added",
     "nsidc-bedmachine-greenland-v7--2026-10-15--new_version",
@@ -1545,6 +1612,7 @@
     "sendai-statistical-bulletin--2026-10-30--data_update",
     "sentinel1d-preliminary--2026-03-30--new_dataset",
     "sentinel5p-l2--2026-11-11--new_version",
+    "sentinel5p-l2--2026-11-30--correction",
     "smap-level4--2026-10-23--correction",
     "smap-smos-soil-moisture-v2--2026-10-19--data_update",
     "smhi-gridclim--2026-11-20--research_publication",
@@ -1555,6 +1623,7 @@
     "tallo-v1--2026-09-09--catalog_added",
     "tnc-human-modification-300m--2026-06-16--catalog_added",
     "tnc-human-modification-90m--2026-06-02--catalog_added",
+    "tohoku-agricultural-census-dashboard--2026-11-30--access_update",
     "toms-omi-ozone-v4--2026-08-01--catalog_added",
     "tsukuba-roadkill--2026-10-05--research_announcement",
     "twstore--2026-03-09--research_publication",
@@ -1582,6 +1651,7 @@
     "daily-2026-11-28",
     "daily-2026-11-29",
     "daily-2026-11-30",
+    "daily-2026-12-01",
     "initialize-2026-11-26"
   ]
 }

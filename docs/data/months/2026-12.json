@@ -1,0 +1,579 @@
+{
+  "schema_version": 1,
+  "month": "2026-12",
+  "datasets": [
+    {
+      "id": "jp-ndb-opendata-11",
+      "title": "第１１回NDBオープンデータ",
+      "category": "health",
+      "publisher": "厚生労働省",
+      "provider": "厚生労働省",
+      "region": "Japan",
+      "spatial_coverage": "全国・都道府県・二次医療圏等（項目による）",
+      "resolution": "都道府県・二次医療圏等の公表集計単位",
+      "temporal_coverage": "レセプト2024年度、特定健診2023年度",
+      "format": "公表集計表・解説PDF（個別ファイル形式は配布先で確認）",
+      "access_status": "public",
+      "license": "政府統計の利用条件・各資料の利用上の注意を確認",
+      "tags": [
+        "医療利用",
+        "特定健診",
+        "生活習慣病",
+        "二次医療圏",
+        "公表集計"
+      ],
+      "summary_ja": "診療行為、歯科、調剤、健診検査・問診等を集計した公開統計。健診には血圧、BMI等の集計表がある。",
+      "use_ja": "地域別の一般医療利用・生活習慣関連健康指標の比較。",
+      "access_url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000177221_00017.html",
+      "source_id": "mhlw",
+      "identifier": null,
+      "first_seen_at": "2026-12-01T08:45:00+09:00",
+      "last_verified_at": "2026-12-01T08:45:00+09:00",
+      "status": "active",
+      "ja": {
+        "title": "第11回NDBオープンデータ（診療行為・特定健診の公表集計）",
+        "coverage": "全国・都道府県・二次医療圏等（項目による）",
+        "resolution": "都道府県・二次医療圏等の公表集計単位",
+        "period": "レセプト2024年度、特定健診2023年度",
+        "format": "公表集計表・解説PDF（個別ファイル形式は配布先で確認）",
+        "tags": [
+          "医療利用",
+          "特定健診",
+          "生活習慣病",
+          "二次医療圏",
+          "公表集計"
+        ],
+        "caution": "個票ではない。項目により医療機関所在地と保険者等の地域基準が異なる。秘匿セルは推計せず、集計定義と対象集団を確認。"
+      }
+    },
+    {
+      "id": "jp-ndb-opendata-12-monthly",
+      "title": "第１２回NDBオープンデータ（月次公開分）",
+      "category": "health",
+      "publisher": "厚生労働省",
+      "provider": "厚生労働省",
+      "region": "Japan",
+      "spatial_coverage": "全国・都道府県・二次医療圏等（項目による）",
+      "resolution": "都道府県・二次医療圏等の集計単位",
+      "temporal_coverage": "2025年4〜6月診療分（確認時点）",
+      "format": "公表集計表（個別形式は配布先で確認）",
+      "access_status": "public",
+      "license": "政府統計の利用条件・各資料の利用上の注意を確認",
+      "tags": [
+        "医療利用",
+        "月次統計",
+        "二次医療圏",
+        "レセプト集計"
+      ],
+      "summary_ja": "月別に集計した診療行為、患者数、処方薬等の公表統計。対象項目により地域・性年齢別集計を提供。",
+      "use_ja": "一般医療利用の時間的・地域的差異の研究。",
+      "access_url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000177221_00020.html",
+      "source_id": "mhlw",
+      "identifier": null,
+      "first_seen_at": "2026-12-01T08:45:00+09:00",
+      "last_verified_at": "2026-12-01T08:45:00+09:00",
+      "status": "active",
+      "ja": {
+        "title": "第12回NDBオープンデータ（月次公開集計）",
+        "coverage": "全国・都道府県・二次医療圏等（項目による）",
+        "resolution": "都道府県・二次医療圏等の集計単位",
+        "period": "2025年4〜6月診療分（確認時点）",
+        "format": "公表集計表（個別形式は配布先で確認）",
+        "tags": [
+          "医療利用",
+          "月次統計",
+          "二次医療圏",
+          "レセプト集計"
+        ],
+        "caution": "集計表のみ。項目ごとに公費レセプトの包含や地域基準が異なる。10月16日以後の訂正済み版を利用する。"
+      }
+    },
+    {
+      "id": "jp-building-starts",
+      "title": "建築着工統計調査",
+      "category": "urban",
+      "publisher": "国土交通省",
+      "provider": "国土交通省・e-Stat",
+      "region": "Japan",
+      "spatial_coverage": "全国・都道府県別",
+      "resolution": "都道府県等の集計単位",
+      "temporal_coverage": "月次・年次・年度（今回2026年10月分）",
+      "format": "Excel、e-Stat統計表",
+      "access_status": "public",
+      "license": "政府統計の利用条件・各資料の利用上の注意を確認",
+      "tags": [
+        "住宅",
+        "建築",
+        "都市環境",
+        "床面積",
+        "住宅投資"
+      ],
+      "summary_ja": "住宅着工戸数、住宅・建築物床面積、構造や用途等の集計を提供。",
+      "use_ja": "住宅供給、建築活動、地域の都市化変化の補助指標。",
+      "access_url": "https://www.mlit.go.jp/sogoseisaku/jouhouka/sosei_jouhouka_tk4_000002.html",
+      "source_id": "mlit",
+      "identifier": null,
+      "first_seen_at": "2026-12-01T08:45:00+09:00",
+      "last_verified_at": "2026-12-01T08:45:00+09:00",
+      "status": "active",
+      "ja": {
+        "title": "建築着工統計（都道府県別住宅・建築物）",
+        "coverage": "全国・都道府県別",
+        "resolution": "都道府県等の集計単位",
+        "period": "月次・年次・年度（今回2026年10月分）",
+        "format": "Excel、e-Stat統計表",
+        "tags": [
+          "住宅",
+          "建築",
+          "都市環境",
+          "床面積",
+          "住宅投資"
+        ],
+        "caution": "建築着工は完成・居住開始ではなく、既存建物の総数でもない。"
+      }
+    },
+    {
+      "id": "jp-real-estate-price-index",
+      "title": "不動産価格指数",
+      "category": "socioeconomic",
+      "publisher": "国土交通省",
+      "provider": "国土交通省",
+      "region": "Japan",
+      "spatial_coverage": "全国・ブロック別・都市圏別等",
+      "resolution": "地域区分別（表ごとに確認）",
+      "temporal_coverage": "住宅月次・商業用四半期（今回2026年4月・第1四半期まで）",
+      "format": "Excel、PDF",
+      "access_status": "public",
+      "license": "政府統計の利用条件・各資料の利用上の注意を確認",
+      "tags": [
+        "住宅価格",
+        "不動産",
+        "社会経済",
+        "地域格差"
+      ],
+      "summary_ja": "取引価格情報から地域別の不動産価格変動を指数化した統計。",
+      "use_ja": "住宅市場変化と地域の社会経済環境の評価。",
+      "access_url": "https://www.mlit.go.jp/totikensangyo/totikensangyo_tk5_000085.html",
+      "source_id": "mlit",
+      "identifier": null,
+      "first_seen_at": "2026-12-01T08:45:00+09:00",
+      "last_verified_at": "2026-12-01T08:45:00+09:00",
+      "status": "active",
+      "ja": {
+        "title": "不動産価格指数（住宅・商業用不動産）",
+        "coverage": "全国・ブロック別・都市圏別等",
+        "resolution": "地域区分別（表ごとに確認）",
+        "period": "住宅月次・商業用四半期（今回2026年4月・第1四半期まで）",
+        "format": "Excel、PDF",
+        "tags": [
+          "住宅価格",
+          "不動産",
+          "社会経済",
+          "地域格差"
+        ],
+        "caution": "地価公示の価格水準と異なり指数である。対象地域・基準時点、季節調整の有無を合わせる。"
+      }
+    },
+    {
+      "id": "tohoku-agricultural-census-dashboard",
+      "title": "農林業センサスダッシュボード（県別、市区町村別、旧市区町村別、集落別）",
+      "category": "socioeconomic",
+      "publisher": "農林水産省 東北農政局",
+      "provider": "東北MAFF統計ダッシュボード",
+      "region": "Tohoku, Japan",
+      "spatial_coverage": "東北6県",
+      "resolution": "県・市区町村・旧市区町村・農業集落",
+      "temporal_coverage": "2010〜2025年の農林業センサス結果",
+      "format": "Power BIダッシュボード（原統計の配布形式は配布先で確認）",
+      "access_status": "public_metadata",
+      "license": "農林水産省の利用条件・原統計表の条件を確認",
+      "tags": [
+        "農林業",
+        "東北",
+        "土地利用",
+        "農業経営",
+        "農村"
+      ],
+      "summary_ja": "農林業センサスから経営体数、面積、販売金額、労働力、林業等を地図・グラフで可視化。",
+      "use_ja": "農業・農村環境の地域的特徴と社会経済背景の把握。",
+      "access_url": "https://www.maff.go.jp/tohoku/stinfo/dashboard/nousensyousai.html",
+      "source_id": "maff-tohoku",
+      "identifier": null,
+      "first_seen_at": "2026-12-01T08:45:00+09:00",
+      "last_verified_at": "2026-12-01T08:45:00+09:00",
+      "status": "active",
+      "ja": {
+        "title": "東北農林業センサス（県・市町村・旧市町村・農業集落別）",
+        "coverage": "東北6県",
+        "resolution": "県・市区町村・旧市区町村・農業集落",
+        "period": "2010〜2025年の農林業センサス結果",
+        "format": "Power BIダッシュボード（原統計の配布形式は配布先で確認）",
+        "tags": [
+          "農林業",
+          "東北",
+          "土地利用",
+          "農業経営",
+          "農村"
+        ],
+        "caution": "ダッシュボードは閲覧入口。原統計表の定義・地域境界・秘匿の有無を確認し、個別経営体を推定しない。"
+      }
+    },
+    {
+      "id": "nh-ft-kgml",
+      "title": "A soil Freeze-Thaw dataset generated using Knowledge-Guided Machine Learning (FT-KGML)",
+      "category": "soil",
+      "publisher": "Han Yu, Mousong Wu et al.",
+      "provider": "Zenodo",
+      "region": "Northern Hemisphere",
+      "spatial_coverage": "北半球の凍土地帯",
+      "resolution": "0.1°格子、深度10・30・50cm",
+      "temporal_coverage": "1950〜2025年、日別",
+      "format": "配布先で確認",
+      "access_status": "public_metadata",
+      "license": "配布先で確認",
+      "tags": [
+        "土壌",
+        "凍結融解",
+        "寒冷地",
+        "気候変動"
+      ],
+      "summary_ja": "観測と物理モデルの情報から、土壌の凍結・融解状態を長期にわたり再構成した格子データ。",
+      "use_ja": "寒冷地域の季節的土壌環境や気候変動に伴う環境変化の評価。",
+      "access_url": "https://doi.org/10.5281/zenodo.22019944",
+      "source_id": "essd",
+      "identifier": "10.5281/zenodo.22019944",
+      "first_seen_at": "2026-12-01T08:45:00+09:00",
+      "last_verified_at": "2026-12-01T08:45:00+09:00",
+      "status": "active",
+      "ja": {
+        "title": "北半球の土壌凍結融解・日別3深度データ（FT-KGML）",
+        "coverage": "北半球の凍土地帯",
+        "resolution": "0.1°格子、深度10・30・50cm",
+        "period": "1950〜2025年、日別",
+        "format": "配布先で確認",
+        "tags": [
+          "土壌",
+          "凍結融解",
+          "寒冷地",
+          "気候変動"
+        ],
+        "caution": "モデル再構成値で、地表の実測値とは異なる。著者のプレプリントでデータDOIを確認したが、正式論文本文・配布先直接閲覧は不可。"
+      }
+    },
+    {
+      "id": "global-carbon-budget-2026",
+      "title": "Global Carbon Budget v2026",
+      "category": "climate",
+      "publisher": "Global Carbon Project",
+      "provider": "Global Carbon Budget Data Hub",
+      "region": "Global",
+      "spatial_coverage": "全球・国別、陸域・海洋",
+      "resolution": "国別・全球格子（製品ごとに配布先で確認）",
+      "temporal_coverage": "2026年版。格子データは2016〜2025年平均等（製品による）",
+      "format": "Excel・NetCDF",
+      "access_status": "public",
+      "license": "Fair Use Statements（引用・謝辞を要求、各提供データの条件も確認）",
+      "tags": [
+        "炭素収支",
+        "二酸化炭素",
+        "土地利用",
+        "気候変動",
+        "炭素フラックス"
+      ],
+      "summary_ja": "化石炭素排出、土地利用変化、陸域・海洋炭素フラックスに関する国別・格子等のデータ群。",
+      "use_ja": "地域や国の気候変動関連環境の長期研究、土地利用と炭素循環の背景評価。",
+      "access_url": "https://globalcarbonbudget.org/the-data-hub-2026/the-latest-gcb-data-2026/",
+      "source_id": "nies",
+      "identifier": null,
+      "first_seen_at": "2026-12-01T08:45:00+09:00",
+      "last_verified_at": "2026-12-01T08:45:00+09:00",
+      "status": "active",
+      "ja": {
+        "title": "世界の炭素収支2026（国別・全球格子）",
+        "coverage": "全球・国別、陸域・海洋",
+        "resolution": "国別・全球格子（製品ごとに配布先で確認）",
+        "period": "2026年版。格子データは2016〜2025年平均等（製品による）",
+        "format": "Excel・NetCDF",
+        "tags": [
+          "炭素収支",
+          "二酸化炭素",
+          "土地利用",
+          "気候変動",
+          "炭素フラックス"
+        ],
+        "caution": "異なる推計・モデル結果が混在し、CO₂排出量は住民の直接的な大気曝露濃度を表さない。"
+      }
+    }
+  ],
+  "events": [
+    {
+      "id": "jp-ndb-opendata-11--2026-06-16--new_version",
+      "dataset_id": "jp-ndb-opendata-11",
+      "date": "2026-06-16",
+      "date_basis": "official_release",
+      "type": "new_version",
+      "evidence_kind": "official_statistics",
+      "title": "第11回NDBオープンデータ公開",
+      "summary_ja": "厚労省公式更新履歴で公開日を確認。2024年度レセプト・2023年度健診の公開集計を提供。",
+      "evidence_url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000177182.html",
+      "observed_at": "2026-12-01T08:45:00+09:00",
+      "mode": "live",
+      "context_links": [
+        {
+          "label": "第11回公開集計表",
+          "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000177221_00017.html",
+          "kind": "catalog"
+        }
+      ]
+    },
+    {
+      "id": "jp-ndb-opendata-12-monthly--2026-10-06--new_version",
+      "dataset_id": "jp-ndb-opendata-12-monthly",
+      "date": "2026-10-06",
+      "date_basis": "official_release",
+      "type": "new_version",
+      "evidence_kind": "official_statistics",
+      "title": "第12回NDB月次公開分の公開",
+      "summary_ja": "2025年4〜6月のレセプト公表集計が公開。",
+      "evidence_url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000177182.html",
+      "observed_at": "2026-12-01T08:45:00+09:00",
+      "mode": "live",
+      "context_links": [
+        {
+          "label": "第12回公開集計表",
+          "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000177221_00020.html",
+          "kind": "catalog"
+        }
+      ]
+    },
+    {
+      "id": "jp-ndb-opendata-12-monthly--2026-10-16--correction",
+      "dataset_id": "jp-ndb-opendata-12-monthly",
+      "date": "2026-10-16",
+      "date_basis": "official_posting",
+      "type": "correction",
+      "evidence_kind": "official_statistics",
+      "title": "第12回NDB月次公開分の再掲載・訂正",
+      "summary_ja": "10月9日の一時非公開後に確認が終了し再掲載。分類名変更と一部処方薬集計の差し替えが公式履歴に記載。",
+      "evidence_url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000177182.html",
+      "observed_at": "2026-12-01T08:45:00+09:00",
+      "mode": "live"
+    },
+    {
+      "id": "jp-building-starts--2026-11-30--data_update",
+      "dataset_id": "jp-building-starts",
+      "date": "2026-11-30",
+      "date_basis": "official_release",
+      "type": "data_update",
+      "evidence_kind": "official_statistics",
+      "title": "建築着工統計2026年10月分公表",
+      "summary_ja": "都道府県別着工戸数・床面積等のExcel時系列表を確認。",
+      "evidence_url": "https://www.mlit.go.jp/report/press/joho04_hh_001404.html",
+      "observed_at": "2026-12-01T08:45:00+09:00",
+      "mode": "live",
+      "context_links": [
+        {
+          "label": "時系列表",
+          "url": "https://www.mlit.go.jp/sogoseisaku/jouhouka/sosei_jouhouka_tk4_000002.html",
+          "kind": "catalog"
+        }
+      ]
+    },
+    {
+      "id": "jp-real-estate-price-index--2026-11-30--data_update",
+      "dataset_id": "jp-real-estate-price-index",
+      "date": "2026-11-30",
+      "date_basis": "official_release",
+      "type": "data_update",
+      "evidence_kind": "official_statistics",
+      "title": "不動産価格指数2026年1〜4月分等を公表",
+      "summary_ja": "公表遅延があった住宅指数1〜4月、商業用2025年第4四半期・2026年第1四半期を公表。",
+      "evidence_url": "https://www.mlit.go.jp/report/press/tochi_fudousan_kensetsugyo05_hh_000001_00283.html",
+      "observed_at": "2026-12-01T08:45:00+09:00",
+      "mode": "live",
+      "context_links": [
+        {
+          "label": "指数の配布ページ",
+          "url": "https://www.mlit.go.jp/totikensangyo/totikensangyo_tk5_000085.html",
+          "kind": "catalog"
+        }
+      ]
+    },
+    {
+      "id": "tohoku-agricultural-census-dashboard--2026-11-30--access_update",
+      "dataset_id": "tohoku-agricultural-census-dashboard",
+      "date": "2026-11-30",
+      "date_basis": "official_posting",
+      "type": "access_update",
+      "evidence_kind": "official_statistics",
+      "title": "東北農林業センサスの地域別ダッシュボード掲載",
+      "summary_ja": "公式新着情報の検索取得内容で11月30日掲載を確認。個別ダッシュボードの対象地域・期間を確認。原統計の初回公表とは区別。",
+      "evidence_url": "https://www.maff.go.jp/tohoku/stinfo/",
+      "observed_at": "2026-12-01T08:45:00+09:00",
+      "mode": "live",
+      "context_links": [
+        {
+          "label": "ダッシュボード入口",
+          "url": "https://www.maff.go.jp/tohoku/stinfo/dashboard/nousensyousai.html",
+          "kind": "catalog"
+        }
+      ]
+    },
+    {
+      "id": "nh-ft-kgml--2026-11-30--research_publication",
+      "dataset_id": "nh-ft-kgml",
+      "date": "2026-11-30",
+      "date_basis": "paper_publication",
+      "type": "research_publication",
+      "evidence_kind": "research_paper",
+      "title": "北半球長期土壌凍結融解データの論文掲載",
+      "summary_ja": "ESSD正式掲載日と著者プレプリント記載のデータDOIを確認。正式掲載本文再取得・Zenodo直接閲覧は未確認。",
+      "evidence_url": "https://essd.copernicus.org/articles/18/9011/2026/",
+      "observed_at": "2026-12-01T08:45:00+09:00",
+      "mode": "live",
+      "context_links": [
+        {
+          "label": "著者プレプリント（データDOI記載）",
+          "url": "https://essd.copernicus.org/preprints/essd-2026-683/",
+          "kind": "research_paper"
+        }
+      ]
+    },
+    {
+      "id": "global-carbon-budget-2026--2026-11-10--new_version",
+      "dataset_id": "global-carbon-budget-2026",
+      "date": "2026-11-10",
+      "date_basis": "official_release",
+      "type": "new_version",
+      "evidence_kind": "press_release",
+      "title": "Global Carbon Budget 2026公開",
+      "summary_ja": "国立環境研究所GCPつくば国際オフィス公表とData Hubのv2026配布資料リストを確認。",
+      "evidence_url": "https://cger.nies.go.jp/gcp/news/20261110.html",
+      "observed_at": "2026-12-01T08:45:00+09:00",
+      "mode": "live",
+      "context_links": [
+        {
+          "label": "2026年版のデータ配布入口",
+          "url": "https://globalcarbonbudget.org/the-data-hub-2026/the-latest-gcb-data-2026/",
+          "kind": "catalog"
+        }
+      ]
+    },
+    {
+      "id": "miyagi-pop-estimate--2026-11-30--data_update",
+      "dataset_id": "miyagi-pop-estimate",
+      "date": "2026-11-30",
+      "date_basis": "official_release",
+      "type": "data_update",
+      "evidence_kind": "official_statistics",
+      "title": "宮城県推計人口 2026年11月1日現在",
+      "summary_ja": "宮城県の公表資料で11月1日基準の推計人口・自然増減等の更新を確認。",
+      "evidence_url": "https://www.pref.miyagi.jp/release/ho20261130-1.html",
+      "observed_at": "2026-12-01T08:45:00+09:00",
+      "mode": "live",
+      "context_links": [
+        {
+          "label": "推計人口月報",
+          "url": "https://www.pref.miyagi.jp/soshiki/toukei/suikei-top.html",
+          "kind": "catalog"
+        }
+      ]
+    },
+    {
+      "id": "miyagi-resident-register--2026-11-30--data_update",
+      "dataset_id": "miyagi-resident-register",
+      "date": "2026-11-30",
+      "date_basis": "official_posting",
+      "type": "data_update",
+      "evidence_kind": "official_statistics",
+      "title": "宮城県住民基本台帳人口・世帯数 2026年10月末",
+      "summary_ja": "公表資料一覧で11月30日掲載、月報で10月末現在の市町村別統計表を確認。",
+      "evidence_url": "https://www.pref.miyagi.jp/life/8/42/132/index.html",
+      "observed_at": "2026-12-01T08:45:00+09:00",
+      "mode": "live",
+      "context_links": [
+        {
+          "label": "月報・市町村別集計表",
+          "url": "https://www.pref.miyagi.jp/soshiki/toukei/juki-tsuki.html",
+          "kind": "catalog"
+        }
+      ]
+    },
+    {
+      "id": "miyagi-economic-monthly--2026-11-30--data_update",
+      "dataset_id": "miyagi-economic-monthly",
+      "date": "2026-11-30",
+      "date_basis": "official_release",
+      "type": "data_update",
+      "evidence_kind": "official_statistics",
+      "title": "みやぎ経済月報2026年11月号",
+      "summary_ja": "11月30日公表。経済概況と主要経済指標Excelの更新を確認。",
+      "evidence_url": "https://www.pref.miyagi.jp/soshiki/toukei/keiki.html",
+      "observed_at": "2026-12-01T08:45:00+09:00",
+      "mode": "live"
+    },
+    {
+      "id": "sentinel5p-l2--2026-11-30--correction",
+      "dataset_id": "sentinel5p-l2",
+      "date": "2026-11-30",
+      "date_basis": "official_posting",
+      "type": "correction",
+      "evidence_kind": "release_notes",
+      "title": "Sentinel-5P O3・CLOUD製品の品質フラグ問題と暫定対応",
+      "summary_ja": "UPAS 3.0.1の品質フラグに問題があり、ESAが暫定的な品質選別の推奨を更新。3.0.2による修正は予定段階で未実施。",
+      "evidence_url": "https://dataspace.copernicus.eu/news/2026-11-30-sentinel-5p-o3-and-cloud-upas-301-qa-value-issue-and-temporary-filtering",
+      "observed_at": "2026-12-01T08:45:00+09:00",
+      "mode": "live"
+    }
+  ],
+  "sources": [
+    {
+      "id": "maff-tohoku",
+      "name": "Tohoku Regional Agricultural Administration Office",
+      "name_ja": "農林水産省 東北農政局 統計情報",
+      "url": "https://www.maff.go.jp/tohoku/stinfo/",
+      "kind": "公的統計・更新情報",
+      "scope": "Tohoku, Japan",
+      "topics": [
+        "socioeconomic",
+        "vegetation"
+      ],
+      "status": "checked",
+      "last_checked_at": "2026-12-01T08:45:00+09:00"
+    }
+  ],
+  "runs": [
+    {
+      "id": "daily-2026-12-01",
+      "day": "2026-12-01",
+      "observed_at": "2026-12-01T08:45:00+09:00",
+      "mode": "live",
+      "status": "completed_partial",
+      "window_start": "2026-11-24",
+      "window_end": "2026-12-01",
+      "sources_checked": [
+        "cdse",
+        "essd",
+        "geoinformatics",
+        "geospect",
+        "gsi",
+        "jma",
+        "maff-tohoku",
+        "mhlw",
+        "miyagi",
+        "mlit",
+        "nasa",
+        "nies",
+        "nsidc",
+        "scientific-data",
+        "sendai",
+        "statjp",
+        "who",
+        "zenodo"
+      ],
+      "new_datasets": 7,
+      "new_events": 12,
+      "note_ja": "11/24〜12/1を重点に6月・10月・11月の未登録資料も遡及探索。地球観測・環境、社会・人口、集計健康・医療の3軸と15カテゴリー全体の既存件数を確認。昨日保留の宮城県推計人口・住民基本台帳人口・経済月報の公表確認。日本・東北の建築・住宅価格・農林業センサス、NDB公表集計、GCB2026、土壌凍結融解を追加。東北農政局の最新日付は公式新着検索取得内容、個別ダッシュボード仕様を確認。ESSD正式論文掲載日と著者プレプリントのデータDOIは確認、正式本文・Zenodo DOIの直接取得は不可。NASA新製品の個別配布入口は今回も未確認、CDSE連携新製品は個別コレクションの詳細確認不足につき保留。Scientific Data・専門ニュースの候補は配布先未確定または新規データ公開ではなく保留。既存登録の重複除外、原データ取得なし、全情報源の網羅調査なし。"
+    }
+  ]
+}
