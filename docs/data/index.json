@@ -4,7 +4,7 @@
     "2026-11",
     "2026-12"
   ],
-  "updated_at": "2026-12-10T08:42:28+09:00",
+  "updated_at": "2026-12-11T09:24:58+09:00",
   "datasets": [
     {
       "id": "ait-global-no2",
@@ -95,12 +95,36 @@
       "access_url": "https://land.copernicus.eu/en/products/vegetation/fraction-of-green-vegetation-cover-v2-0-300m"
     },
     {
+      "id": "clms-fsc-europe-20m-v2",
+      "title": "FSC Europe 20m Daily V2",
+      "publisher": "Copernicus Land Monitoring Service (CLMS)",
+      "category": "water",
+      "identifier": "2bb9974a-0eb8-484d-adf1-20cc307021b6",
+      "access_url": "https://documentation.dataspace.copernicus.eu/APIs/SentinelHub/Data/clms/bio-geophysical-parameters/snow/snow-cover-extent/clms_wsi_fractional-snow-cover_europe_utm_20m_daily_v2.html"
+    },
+    {
       "id": "clms-lai-300m-v2",
       "title": "Leaf Area Index 2014-present (raster 300 m), global, 10-daily – version 2",
       "publisher": "Copernicus Land Monitoring Service (CLMS)",
       "category": "vegetation",
       "identifier": "10.2909/a696fab4-c3dc-4dcc-b1d8-6fcd9a2ce1eb",
       "access_url": "https://land.copernicus.eu/en/products/vegetation/leaf-area-index-v2-0-300m"
+    },
+    {
+      "id": "clms-ssm-global-1km-v2",
+      "title": "SSM 1km daily V2",
+      "publisher": "Copernicus Land Monitoring Service (CLMS)",
+      "category": "soil",
+      "identifier": "870b5ab7-e33d-4cf8-a30a-bab11d3c8101",
+      "access_url": "https://documentation.dataspace.copernicus.eu/APIs/SentinelHub/Data/clms/bio-geophysical-parameters/soil-moisture/surface-soil-moisture/ssm_global_1km_daily_v2.html"
+    },
+    {
+      "id": "clms-swi-global-1km-v3",
+      "title": "SWI 1km daily V3",
+      "publisher": "Copernicus Land Monitoring Service (CLMS)",
+      "category": "soil",
+      "identifier": "988e0dd4-1079-44af-9d56-f128ff9c2f23",
+      "access_url": "https://documentation.dataspace.copernicus.eu/APIs/SentinelHub/Data/clms/bio-geophysical-parameters/soil-moisture/soil-water-index/swi_global_1km_daily_v3.html"
     },
     {
       "id": "cnps-met",
@@ -335,6 +359,14 @@
       "access_url": "https://globalcarbonbudget.org/the-data-hub-2026/the-latest-gcb-data-2026/"
     },
     {
+      "id": "global-climatic-niche-grid-v11",
+      "title": "A global dataset of climatic niche grid space for biodiversity (v1.1)",
+      "publisher": "Ehsan Rahimi and Chuleui Jung",
+      "category": "ecology",
+      "identifier": "10.5281/zenodo.23901323",
+      "access_url": "https://doi.org/10.5281/zenodo.23901323"
+    },
+    {
       "id": "global-gwsa-1km",
       "title": "High-resolution global groundwater storage anomalies (1 km)",
       "publisher": "Chen Zhang et al.",
@@ -349,6 +381,14 @@
       "category": "water",
       "identifier": "10.5281/zenodo.22100029",
       "access_url": "https://doi.org/10.5281/zenodo.22100029"
+    },
+    {
+      "id": "global-precipitation-isoscapes",
+      "title": "Global climatology, monthly, daily precipitation isotope dataset, 1947-2024",
+      "publisher": "Ikuya Adachi and Tsutomu Yamanaka",
+      "category": "water",
+      "identifier": "10.5281/zenodo.21933980",
+      "access_url": "https://doi.org/10.5281/zenodo.21933980"
     },
     {
       "id": "global-sla-30m",
@@ -693,6 +733,14 @@
       "category": "health",
       "identifier": null,
       "access_url": "https://www.mhlw.go.jp/toukei/saikin/hw/life/life25/index.html"
+    },
+    {
+      "id": "jp-major-metropolitan-transport-census",
+      "title": "大都市交通センサス",
+      "publisher": "国土交通省",
+      "category": "urban",
+      "identifier": null,
+      "access_url": "https://www.mlit.go.jp/sogoseisaku/transport/sosei_transport_tk_000007.html"
     },
     {
       "id": "jp-medical-medias",
@@ -1103,6 +1151,14 @@
       "access_url": "https://www.oecd.org/en/data/dashboards/health-at-a-glance-europe-2026-data-explorer.html"
     },
     {
+      "id": "oecd-revenue-statistics-comparative",
+      "title": "Revenue Statistics in OECD member countries - Comparative tax revenues",
+      "publisher": "OECD",
+      "category": "socioeconomic",
+      "identifier": "OECD.CTP.TPS:DSD_REV_COMP_OECD@DF_RSOECD",
+      "access_url": "https://data-explorer.oecd.org/vis?bp=true&df%5Bag%5D=OECD.CTP.TPS&df%5Bds%5D=dsDisseminateFinalDMZ&df%5Bid%5D=DSD_REV_COMP_OECD%40DF_RSOECD&dq=..S13._T..PT_B1GQ.A&fc=Topic&fs%5B0%5D=Topic%2C1%7CTaxation%23TAX%23%7CGlobal+tax+revenues%23TAX_GTR%23&lo=10&lom=LASTNPERIODS&pg=0&snb=150&to%5BTIME_PERIOD%5D=false"
+    },
+    {
       "id": "omnie-nutrients",
       "title": "OMNIE-Nutrients: A Global Gridded Ocean Nutrient Dataset (1965–2022) Derived from a Neural Network Emulator and In-Situ Observations",
       "publisher": "Said Ouala and Zouhair Lachkar",
@@ -1327,6 +1383,14 @@
       "access_url": "https://developers.google.com/earth-engine/datasets/catalog/TALLO_TALLO_V1"
     },
     {
+      "id": "tibetan-plateau-aerosol-lidar-2021-2024",
+      "title": "Multi-year ground-based multi-wavelength Raman lidar aerosol dataset over the interior Tibetan Plateau (Yangbajing, 4284 m a.s.l.; 2021–2024)",
+      "publisher": "Yinan Wang et al.",
+      "category": "air",
+      "identifier": "10.5281/zenodo.24004467",
+      "access_url": "https://doi.org/10.5281/zenodo.24004467"
+    },
+    {
       "id": "tnc-human-modification-300m",
       "title": "TNC Global Human Modification v3 Change-Consistent",
       "publisher": "The Nature Conservancy",
@@ -1499,7 +1563,10 @@
     "china-soil-temperature--2026-01-06--research_publication",
     "clms-fapar-300m-v2--2026-02-05--new_version",
     "clms-fcover-300m-v2--2026-02-05--new_version",
+    "clms-fsc-europe-20m-v2--2026-12-09--access_update",
     "clms-lai-300m-v2--2026-02-05--new_version",
+    "clms-ssm-global-1km-v2--2026-12-07--new_version",
+    "clms-swi-global-1km-v3--2026-12-07--new_version",
     "cnps-met--2026-06-02--research_publication",
     "coastal-rrs-china-us--2026-10-13--research_publication",
     "copernicus-dem--2026-07-14--catalog_added",
@@ -1532,8 +1599,10 @@
     "ghsl-ghs-age--2026-10-12--catalog_added",
     "glbd-fed--2026-08-03--research_publication",
     "global-carbon-budget-2026--2026-11-10--new_version",
+    "global-climatic-niche-grid-v11--2026-12-08--research_publication",
     "global-gwsa-1km--2026-10-19--research_publication",
     "global-ocean-radiocarbon--2026-11-26--research_publication",
+    "global-precipitation-isoscapes--2026-12-01--research_publication",
     "global-sla-30m--2026-11-27--research_publication",
     "global-snowmelt-onset--2026-08-14--research_publication",
     "global-storm-surge--2026-08-04--research_publication",
@@ -1567,6 +1636,7 @@
     "japan-longterm-care-status--2026-08-27--data_update",
     "japan-longterm-care-status--2026-10-09--data_update",
     "japan-longterm-care-status--2026-11-10--data_update",
+    "japan-longterm-care-status--2026-12-10--data_update",
     "japan-medias--2026-08-28--data_update",
     "japan-medias--2026-10-30--data_update",
     "japan-medias--2026-11-27--data_update",
@@ -1593,6 +1663,7 @@
     "jp-land-price-kouji--2026-03-18--data_update",
     "jp-landslide-zones--2026-05-19--data_update",
     "jp-life-table2025--2026-07-24--data_update",
+    "jp-major-metropolitan-transport-census--2026-12-08--data_update",
     "jp-medical-medias--2026-11-27--data_update",
     "jp-middle-age-longitudinal-aggregate--2026-11-25--data_update",
     "jp-monthly-labour--2026-11-25--data_update",
@@ -1657,6 +1728,7 @@
     "nsidc-viirs-snow-nrt-v1--2026-10-20--new_dataset",
     "nz-beachtopo30--2026-07-03--research_publication",
     "oecd-europe-health-2026--2026-11-25--research_announcement",
+    "oecd-revenue-statistics-comparative--2026-12-10--data_update",
     "omnie-nutrients--2026-11-26--research_publication",
     "openet-ensemble-v21--2026-04-07--catalog_added",
     "openlandmap-soildb--2026-02-06--research_publication",
@@ -1682,6 +1754,7 @@
     "sentinel1d-preliminary--2026-03-30--new_dataset",
     "sentinel5p-l2--2026-11-11--new_version",
     "sentinel5p-l2--2026-11-30--correction",
+    "sentinel5p-l2--2026-12-09--correction",
     "smap-level4--2026-10-23--correction",
     "smap-smos-soil-moisture-v2--2026-10-19--data_update",
     "smhi-gridclim--2026-11-20--research_publication",
@@ -1690,6 +1763,7 @@
     "sstci-daily--2026-11-03--research_publication",
     "sysu-twsa--2026-07-03--research_publication",
     "tallo-v1--2026-09-09--catalog_added",
+    "tibetan-plateau-aerosol-lidar-2021-2024--2026-12-02--research_publication",
     "tnc-human-modification-300m--2026-06-16--catalog_added",
     "tnc-human-modification-90m--2026-06-02--catalog_added",
     "tohoku-agricultural-census-dashboard--2026-11-30--access_update",
@@ -1722,6 +1796,7 @@
     "daily-2026-11-30",
     "daily-2026-12-01",
     "daily-2026-12-10",
+    "daily-2026-12-11",
     "initialize-2026-11-26"
   ]
 }

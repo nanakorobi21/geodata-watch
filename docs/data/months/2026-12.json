@@ -599,6 +599,342 @@
         ],
         "caution": "標本調査。二人以上世帯と単身世帯、名目・実質額を区別し、月次結果の地域単位を確認する。"
       }
+    },
+    {
+      "id": "clms-ssm-global-1km-v2",
+      "title": "SSM 1km daily V2",
+      "category": "soil",
+      "publisher": "Copernicus Land Monitoring Service (CLMS)",
+      "provider": "Copernicus Land Monitoring Service (CLMS)",
+      "region": "Global",
+      "spatial_coverage": "全球陸域",
+      "resolution": "約1 km格子（日次）",
+      "temporal_coverage": "2015年〜現在（CDSE API仕様）",
+      "format": "ラスタ（BYOC COG、Sentinel Hub API）",
+      "access_status": "registration",
+      "license": "Copernicus CLMS data policy（無償・公開、出典表示等の条件あり）",
+      "tags": [
+        "土壌水分",
+        "衛星リモセン",
+        "日次",
+        "干ばつ"
+      ],
+      "summary_ja": "Sentinel-1のレーダー観測による表層土壌水分の全球版。画素別不確実性も提供。",
+      "use_ja": "地域別の湿潤・乾燥状態、気象・植生との相互関係の長期評価。",
+      "access_url": "https://documentation.dataspace.copernicus.eu/APIs/SentinelHub/Data/clms/bio-geophysical-parameters/soil-moisture/surface-soil-moisture/ssm_global_1km_daily_v2.html",
+      "source_id": "clms",
+      "identifier": "870b5ab7-e33d-4cf8-a30a-bab11d3c8101",
+      "first_seen_at": "2026-12-11T09:24:58+09:00",
+      "last_verified_at": "2026-12-11T09:24:58+09:00",
+      "status": "active",
+      "ja": {
+        "title": "Copernicus 全球表層土壌水分（1km・日次）v2",
+        "coverage": "全球陸域",
+        "resolution": "約1 km格子（日次）",
+        "period": "2015年〜現在（CDSE API仕様）",
+        "format": "ラスタ（BYOC COG、Sentinel Hub API）",
+        "tags": [
+          "土壌水分",
+          "衛星リモセン",
+          "日次",
+          "干ばつ"
+        ],
+        "caution": "表層の相対的な水分指標で、深層の体積含水率とは異なる。不確実性レイヤーを確認。API利用条件は配布先で確認。"
+      }
+    },
+    {
+      "id": "clms-swi-global-1km-v3",
+      "title": "SWI 1km daily V3",
+      "category": "soil",
+      "publisher": "Copernicus Land Monitoring Service (CLMS)",
+      "provider": "Copernicus Land Monitoring Service (CLMS)",
+      "region": "Global",
+      "spatial_coverage": "全球陸域",
+      "resolution": "約1 km格子（日次）",
+      "temporal_coverage": "2015年〜現在",
+      "format": "ラスタ（BYOC COG、Sentinel Hub API）",
+      "access_status": "registration",
+      "license": "Copernicus CLMS data policy（無償・公開、出典表示等の条件あり）",
+      "tags": [
+        "土壌水分",
+        "水文",
+        "干ばつ",
+        "水分指数"
+      ],
+      "summary_ja": "衛星レーダー由来の情報を統合し、8種類の時間積分スケールで水分状態を推定する。",
+      "use_ja": "持続的な乾燥条件や植生ストレスの地域差を評価。",
+      "access_url": "https://documentation.dataspace.copernicus.eu/APIs/SentinelHub/Data/clms/bio-geophysical-parameters/soil-moisture/soil-water-index/swi_global_1km_daily_v3.html",
+      "source_id": "clms",
+      "identifier": "988e0dd4-1079-44af-9d56-f128ff9c2f23",
+      "first_seen_at": "2026-12-11T09:24:58+09:00",
+      "last_verified_at": "2026-12-11T09:24:58+09:00",
+      "status": "active",
+      "ja": {
+        "title": "Copernicus 全球土壌水分指数（1km・日次）v3",
+        "coverage": "全球陸域",
+        "resolution": "約1 km格子（日次）",
+        "period": "2015年〜現在",
+        "format": "ラスタ（BYOC COG、Sentinel Hub API）",
+        "tags": [
+          "土壌水分",
+          "水文",
+          "干ばつ",
+          "水分指数"
+        ],
+        "caution": "時間積分パラメータ別の推定指標で、固定深度の直接測定ではない。品質フラグを確認。"
+      }
+    },
+    {
+      "id": "clms-fsc-europe-20m-v2",
+      "title": "FSC Europe 20m Daily V2",
+      "category": "water",
+      "publisher": "Copernicus Land Monitoring Service (CLMS)",
+      "provider": "Copernicus Land Monitoring Service (CLMS)",
+      "region": "Europe",
+      "spatial_coverage": "欧州",
+      "resolution": "20 m格子（日次）",
+      "temporal_coverage": "2016年〜現在",
+      "format": "ラスタ（BYOC COG、Sentinel Hub API）",
+      "access_status": "registration",
+      "license": "Copernicus CLMS data policy（無償・公開、出典表示等の条件あり）",
+      "tags": [
+        "積雪",
+        "雪氷",
+        "光学衛星",
+        "欧州"
+      ],
+      "summary_ja": "Sentinel-2による画素内の積雪割合を地表と樹冠上について提供。",
+      "use_ja": "積雪季節、地表被覆と冬季の環境条件を比較する研究に。",
+      "access_url": "https://documentation.dataspace.copernicus.eu/APIs/SentinelHub/Data/clms/bio-geophysical-parameters/snow/snow-cover-extent/clms_wsi_fractional-snow-cover_europe_utm_20m_daily_v2.html",
+      "source_id": "clms",
+      "identifier": "2bb9974a-0eb8-484d-adf1-20cc307021b6",
+      "first_seen_at": "2026-12-11T09:24:58+09:00",
+      "last_verified_at": "2026-12-11T09:24:58+09:00",
+      "status": "active",
+      "ja": {
+        "title": "Copernicus 欧州積雪被覆率（20m・日次）v2",
+        "coverage": "欧州",
+        "resolution": "20 m格子（日次）",
+        "period": "2016年〜現在",
+        "format": "ラスタ（BYOC COG、Sentinel Hub API）",
+        "tags": [
+          "積雪",
+          "雪氷",
+          "光学衛星",
+          "欧州"
+        ],
+        "caution": "光学観測のため雲による欠測がある。雲や内水面の符号、品質レイヤーを区別する。"
+      }
+    },
+    {
+      "id": "global-precipitation-isoscapes",
+      "title": "Global climatology, monthly, daily precipitation isotope dataset, 1947-2024",
+      "category": "water",
+      "publisher": "Ikuya Adachi and Tsutomu Yamanaka",
+      "provider": "Ikuya Adachi and Tsutomu Yamanaka",
+      "region": "Global",
+      "spatial_coverage": "全球（南緯80度〜北緯80度）",
+      "resolution": "1.25度格子",
+      "temporal_coverage": "1947年9月〜2024年3月（日次・月次）、気候値1948〜2023年",
+      "format": "GeoTIFF・NetCDF、別DOIでCSV時系列",
+      "access_status": "public",
+      "license": "CC BY 4.0（論文記載）",
+      "tags": [
+        "降水",
+        "安定同位体",
+        "水循環",
+        "長期時系列"
+      ],
+      "summary_ja": "気象再解析を用いた降水同位体組成の長期格子データ。日次・月次・気候値を提供。",
+      "use_ja": "広域の水循環・気候背景を地域環境研究で参照。",
+      "access_url": "https://doi.org/10.5281/zenodo.21933980",
+      "source_id": "essd",
+      "identifier": "10.5281/zenodo.21933980",
+      "first_seen_at": "2026-12-11T09:24:58+09:00",
+      "last_verified_at": "2026-12-11T09:24:58+09:00",
+      "status": "active",
+      "ja": {
+        "title": "全球降水安定同位体分布データ（1947〜2024年）",
+        "coverage": "全球（南緯80度〜北緯80度）",
+        "resolution": "1.25度格子",
+        "period": "1947年9月〜2024年3月（日次・月次）、気候値1948〜2023年",
+        "format": "GeoTIFF・NetCDF、別DOIでCSV時系列",
+        "tags": [
+          "降水",
+          "安定同位体",
+          "水循環",
+          "長期時系列"
+        ],
+        "caution": "モデル推定とバイアス補正による格子値。局地観測と区別する。原著でデータDOIを確認したが配布ページ直接取得不可。"
+      }
+    },
+    {
+      "id": "tibetan-plateau-aerosol-lidar-2021-2024",
+      "title": "Multi-year ground-based multi-wavelength Raman lidar aerosol dataset over the interior Tibetan Plateau (Yangbajing, 4284 m a.s.l.; 2021–2024)",
+      "category": "air",
+      "publisher": "Yinan Wang et al.",
+      "provider": "Yinan Wang et al.",
+      "region": "Tibetan Plateau",
+      "spatial_coverage": "チベット高原内陸のYangbajing観測点",
+      "resolution": "単一観測地点、鉛直75 m格子、最短30分",
+      "temporal_coverage": "2021年9月〜2024年12月",
+      "format": "CF-1.8 NetCDF-4、テキスト",
+      "access_status": "public",
+      "license": "CC BY 4.0（論文記載）",
+      "tags": [
+        "エアロゾル",
+        "ライダー",
+        "大気質",
+        "高地"
+      ],
+      "summary_ja": "地上ライダーで観測したエアロゾルの後方散乱・消散等の鉛直プロファイル。",
+      "use_ja": "高地大気環境の季節変動や衛星大気質製品との比較に。",
+      "access_url": "https://doi.org/10.5281/zenodo.24004467",
+      "source_id": "essd",
+      "identifier": "10.5281/zenodo.24004467",
+      "first_seen_at": "2026-12-11T09:24:58+09:00",
+      "last_verified_at": "2026-12-11T09:24:58+09:00",
+      "status": "active",
+      "ja": {
+        "title": "チベット高原の地上ラマンライダーによるエアロゾル鉛直分布",
+        "coverage": "チベット高原内陸のYangbajing観測点",
+        "resolution": "単一観測地点、鉛直75 m格子、最短30分",
+        "period": "2021年9月〜2024年12月",
+        "format": "CF-1.8 NetCDF-4、テキスト",
+        "tags": [
+          "エアロゾル",
+          "ライダー",
+          "大気質",
+          "高地"
+        ],
+        "caution": "単地点の大気光学特性で地表PM2.5濃度の直接測定ではない。データDOIは論文で確認したが最新版配布ページ直接取得不可。"
+      }
+    },
+    {
+      "id": "global-climatic-niche-grid-v11",
+      "title": "A global dataset of climatic niche grid space for biodiversity (v1.1)",
+      "category": "ecology",
+      "publisher": "Ehsan Rahimi and Chuleui Jung",
+      "provider": "Ehsan Rahimi and Chuleui Jung",
+      "region": "Global",
+      "spatial_coverage": "全球陸域の動植物の気候ニッチ",
+      "resolution": "入力分布の20 km等面積格子、出力は気候主成分空間の格子等",
+      "temporal_coverage": "気候基準期間1981〜2010年",
+      "format": "Parquet・CSV・JSON・GeoTIFF",
+      "access_status": "public",
+      "license": "CC BY-NC 4.0（非商用、原著記載）",
+      "tags": [
+        "生物多様性",
+        "気候ニッチ",
+        "生態系",
+        "気候"
+      ],
+      "summary_ja": "動植物の分布範囲と気候統計を共通の気候空間に集約した比較生態学用データ。",
+      "use_ja": "地域の気候・生物多様性背景に関する比較生態学的研究。",
+      "access_url": "https://doi.org/10.5281/zenodo.23901323",
+      "source_id": "scientific-data",
+      "identifier": "10.5281/zenodo.23901323",
+      "first_seen_at": "2026-12-11T09:24:58+09:00",
+      "last_verified_at": "2026-12-11T09:24:58+09:00",
+      "status": "active",
+      "ja": {
+        "title": "全球生物多様性の気候ニッチ格子データ v1.1",
+        "coverage": "全球陸域の動植物の気候ニッチ",
+        "resolution": "入力分布の20 km等面積格子、出力は気候主成分空間の格子等",
+        "period": "気候基準期間1981〜2010年",
+        "format": "Parquet・CSV・JSON・GeoTIFF",
+        "tags": [
+          "生物多様性",
+          "気候ニッチ",
+          "生態系",
+          "気候"
+        ],
+        "caution": "気候ニッチ空間の推定値であり、地理的な生息確認そのものではない。非商用条件あり。原著検索取得でDOIを確認、直接配布ページは取得不可。"
+      }
+    },
+    {
+      "id": "jp-major-metropolitan-transport-census",
+      "title": "大都市交通センサス",
+      "category": "urban",
+      "publisher": "国土交通省",
+      "provider": "国土交通省",
+      "region": "Japan",
+      "spatial_coverage": "首都圏・中京圏・近畿圏",
+      "resolution": "都市圏別等の公開集計単位（第14回速報版）",
+      "temporal_coverage": "1960年以降原則5年ごと、最新2025年調査",
+      "format": "速報版PDF・過去の調査結果ページ",
+      "access_status": "public",
+      "license": "配布先で確認",
+      "tags": [
+        "公共交通",
+        "都市圏",
+        "移動",
+        "交通統計"
+      ],
+      "summary_ja": "三大都市圏の鉄道・バス利用実態を把握する公的調査の集計結果。",
+      "use_ja": "交通利用の地域的背景や公共交通政策と健康に関する比較研究。",
+      "access_url": "https://www.mlit.go.jp/sogoseisaku/transport/sosei_transport_tk_000007.html",
+      "source_id": "mlit",
+      "identifier": null,
+      "first_seen_at": "2026-12-11T09:24:58+09:00",
+      "last_verified_at": "2026-12-11T09:24:58+09:00",
+      "status": "active",
+      "ja": {
+        "title": "大都市交通センサス（三大都市圏の公共交通利用集計）",
+        "coverage": "首都圏・中京圏・近畿圏",
+        "resolution": "都市圏別等の公開集計単位（第14回速報版）",
+        "period": "1960年以降原則5年ごと、最新2025年調査",
+        "format": "速報版PDF・過去の調査結果ページ",
+        "tags": [
+          "公共交通",
+          "都市圏",
+          "移動",
+          "交通統計"
+        ],
+        "caution": "第14回は速報集計のみ。個票は対象外。圏域・調査方法・公表粒度を確認し、他地域に外挿しない。"
+      }
+    },
+    {
+      "id": "oecd-revenue-statistics-comparative",
+      "title": "Revenue Statistics in OECD member countries - Comparative tax revenues",
+      "category": "socioeconomic",
+      "publisher": "OECD",
+      "provider": "OECD",
+      "region": "OECD countries",
+      "spatial_coverage": "OECD加盟国",
+      "resolution": "国別・政府部門別等の公表集計（表による）",
+      "temporal_coverage": "1965年以降、2026年版は2024年確定・2025年暫定（日本最新2024年）",
+      "format": "OECD Data Explorer統計表（出力形式は配布先で確認）",
+      "access_status": "public",
+      "license": "OECD利用条件を確認",
+      "tags": [
+        "税収",
+        "社会保障",
+        "財政",
+        "国際比較"
+      ],
+      "summary_ja": "税収構成やGDP比などを共通の統計分類で比較できる公的統計。",
+      "use_ja": "国際的な社会経済・社会保障環境の背景指標として健康格差の比較に。",
+      "access_url": "https://data-explorer.oecd.org/vis?bp=true&df%5Bag%5D=OECD.CTP.TPS&df%5Bds%5D=dsDisseminateFinalDMZ&df%5Bid%5D=DSD_REV_COMP_OECD%40DF_RSOECD&dq=..S13._T..PT_B1GQ.A&fc=Topic&fs%5B0%5D=Topic%2C1%7CTaxation%23TAX%23%7CGlobal+tax+revenues%23TAX_GTR%23&lo=10&lom=LASTNPERIODS&pg=0&snb=150&to%5BTIME_PERIOD%5D=false",
+      "source_id": "oecd",
+      "identifier": "OECD.CTP.TPS:DSD_REV_COMP_OECD@DF_RSOECD",
+      "first_seen_at": "2026-12-11T09:24:58+09:00",
+      "last_verified_at": "2026-12-11T09:24:58+09:00",
+      "status": "active",
+      "ja": {
+        "title": "OECD加盟国の比較税収統計（Revenue Statistics）",
+        "coverage": "OECD加盟国",
+        "resolution": "国別・政府部門別等の公表集計（表による）",
+        "period": "1965年以降、2026年版は2024年確定・2025年暫定（日本最新2024年）",
+        "format": "OECD Data Explorer統計表（出力形式は配布先で確認）",
+        "tags": [
+          "税収",
+          "社会保障",
+          "財政",
+          "国際比較"
+        ],
+        "caution": "国別の最新年・暫定値が異なる。2026年版では日本の最新値は2024年。Data Explorerの表表示はJavaScriptが必要で直接読み戻せなかった。"
+      }
     }
   ],
   "events": [
@@ -989,6 +1325,148 @@
       "evidence_url": "https://www.mhlw.go.jp/toukei/saikin/hw/hihogosya/m2026/09.html",
       "observed_at": "2026-12-10T08:42:28+09:00",
       "mode": "live"
+    },
+    {
+      "id": "clms-ssm-global-1km-v2--2026-12-07--new_version",
+      "dataset_id": "clms-ssm-global-1km-v2",
+      "date": "2026-12-07",
+      "date_basis": "official_posting",
+      "type": "new_version",
+      "evidence_kind": "press_release",
+      "title": "全球表層土壌水分v2の提供発表",
+      "summary_ja": "12月7日の公式告知で全球拡張を確認。個別API仕様とコレクションIDを確認済み。告知日を記録し、厳密な初回配布時刻は未確認。",
+      "evidence_url": "https://dataspace.copernicus.eu/news/2026-12-7-surface-roots-copernicus-expands-soil-moisture-monitoring-worldwide",
+      "observed_at": "2026-12-11T09:24:58+09:00",
+      "mode": "live"
+    },
+    {
+      "id": "clms-swi-global-1km-v3--2026-12-07--new_version",
+      "dataset_id": "clms-swi-global-1km-v3",
+      "date": "2026-12-07",
+      "date_basis": "official_posting",
+      "type": "new_version",
+      "evidence_kind": "press_release",
+      "title": "全球土壌水分指数v3の提供発表",
+      "summary_ja": "12月7日の公式告知を確認。新しい全球版のAPI仕様、期間、コレクションIDを確認。厳密な初回配布時刻は未確認。",
+      "evidence_url": "https://dataspace.copernicus.eu/news/2026-12-7-surface-roots-copernicus-expands-soil-moisture-monitoring-worldwide",
+      "observed_at": "2026-12-11T09:24:58+09:00",
+      "mode": "live"
+    },
+    {
+      "id": "clms-fsc-europe-20m-v2--2026-12-09--access_update",
+      "dataset_id": "clms-fsc-europe-20m-v2",
+      "date": "2026-12-09",
+      "date_basis": "official_posting",
+      "type": "access_update",
+      "evidence_kind": "release_notes",
+      "title": "HR-WSI再処理アーカイブ2016〜2025のCDSE提供",
+      "summary_ja": "水・雪・氷製品群の10年間の統一再処理アーカイブ提供を公式告知。FSC個別仕様で2016年以降と20m格子を確認。製品自体の初回公開とは区別。",
+      "evidence_url": "https://dataspace.copernicus.eu/news/2026-12-9-product-update-water-snow-and-ice-portfolio",
+      "observed_at": "2026-12-11T09:24:58+09:00",
+      "mode": "live"
+    },
+    {
+      "id": "global-precipitation-isoscapes--2026-12-01--research_publication",
+      "dataset_id": "global-precipitation-isoscapes",
+      "date": "2026-12-01",
+      "date_basis": "paper_publication",
+      "type": "research_publication",
+      "evidence_kind": "research_paper",
+      "title": "全球降水同位体分布のデータ論文掲載",
+      "summary_ja": "12月1日の論文掲載。本文のData availabilityでデータDOIと形式を確認、配布ページ直接取得不可。",
+      "evidence_url": "https://essd.copernicus.org/articles/18/9123/2026/",
+      "observed_at": "2026-12-11T09:24:58+09:00",
+      "mode": "live",
+      "context_links": [
+        {
+          "label": "月次CSVデータDOI",
+          "url": "https://doi.org/10.5281/zenodo.21377270",
+          "kind": "catalog"
+        },
+        {
+          "label": "日次CSVデータDOI",
+          "url": "https://doi.org/10.5281/zenodo.21376927",
+          "kind": "catalog"
+        }
+      ]
+    },
+    {
+      "id": "tibetan-plateau-aerosol-lidar-2021-2024--2026-12-02--research_publication",
+      "dataset_id": "tibetan-plateau-aerosol-lidar-2021-2024",
+      "date": "2026-12-02",
+      "date_basis": "paper_publication",
+      "type": "research_publication",
+      "evidence_kind": "research_paper",
+      "title": "チベット高原エアロゾルデータ論文掲載",
+      "summary_ja": "12月2日の掲載日と本文記載のデータDOIを確認。最新版DOI直接取得不可。",
+      "evidence_url": "https://essd.copernicus.org/articles/18/9269/2026/",
+      "observed_at": "2026-12-11T09:24:58+09:00",
+      "mode": "live"
+    },
+    {
+      "id": "global-climatic-niche-grid-v11--2026-12-08--research_publication",
+      "dataset_id": "global-climatic-niche-grid-v11",
+      "date": "2026-12-08",
+      "date_basis": "paper_publication",
+      "type": "research_publication",
+      "evidence_kind": "research_paper",
+      "title": "全球気候ニッチデータv1.1の論文早期公開",
+      "summary_ja": "12月8日掲載。原著検索取得内容のData availabilityからデータDOIと非商用ライセンスを確認。本文・配布ページ直接取得不可。",
+      "evidence_url": "https://www.nature.com/articles/s41597-026-08979-2",
+      "observed_at": "2026-12-11T09:24:58+09:00",
+      "mode": "live"
+    },
+    {
+      "id": "jp-major-metropolitan-transport-census--2026-12-08--data_update",
+      "dataset_id": "jp-major-metropolitan-transport-census",
+      "date": "2026-12-08",
+      "date_basis": "official_release",
+      "type": "data_update",
+      "evidence_kind": "official_statistics",
+      "title": "第14回大都市交通センサス速報版公表",
+      "summary_ja": "2025年調査の速報版を12月8日に公表。全集計は2027年3月公表予定であり未提供。",
+      "evidence_url": "https://www.mlit.go.jp/report/press/sogo12_hh_000560.html",
+      "observed_at": "2026-12-11T09:24:58+09:00",
+      "mode": "live"
+    },
+    {
+      "id": "oecd-revenue-statistics-comparative--2026-12-10--data_update",
+      "dataset_id": "oecd-revenue-statistics-comparative",
+      "date": "2026-12-10",
+      "date_basis": "official_release",
+      "type": "data_update",
+      "evidence_kind": "official_statistics",
+      "title": "OECD Revenue Statistics 2026公表",
+      "summary_ja": "12月10日公表の2026年版で2024年確定と2025年暫定の集計を確認。公式指標ページとData Explorerデータ入口は確認、実データ表の読み戻しは未実施。",
+      "evidence_url": "https://www.oecd.org/en/publications/revenue-statistics-2026_a8a96038-en.html",
+      "observed_at": "2026-12-11T09:24:58+09:00",
+      "mode": "live"
+    },
+    {
+      "id": "japan-longterm-care-status--2026-12-10--data_update",
+      "dataset_id": "japan-longterm-care-status",
+      "date": "2026-12-10",
+      "date_basis": "official_posting",
+      "type": "data_update",
+      "evidence_kind": "official_statistics",
+      "title": "介護保険事業状況報告（暫定）2026年9月分",
+      "summary_ja": "都道府県・保険者別等の被保険者数、認定者数、サービス利用等の公表集計更新。",
+      "evidence_url": "https://www.mhlw.go.jp/topics/kaigo/osirase/jigyo/m26/2609.html",
+      "observed_at": "2026-12-11T09:24:58+09:00",
+      "mode": "live"
+    },
+    {
+      "id": "sentinel5p-l2--2026-12-09--correction",
+      "dataset_id": "sentinel5p-l2",
+      "date": "2026-12-09",
+      "date_basis": "official_release",
+      "type": "correction",
+      "evidence_kind": "release_notes",
+      "title": "Sentinel-5P UPAS v3.0.2運用切替",
+      "summary_ja": "12月10日の公式告知によると12月9日に処理系を切替。旧版の雲・オゾン関連品質フラグ等の問題を修正。対象製品・欠測期間は公式説明を確認。",
+      "evidence_url": "https://dataspace.copernicus.eu/news/2026-12-10-copernicus-sentinel-5-precursor-s5p-upas-processor-v302-operational-switch",
+      "observed_at": "2026-12-11T09:24:58+09:00",
+      "mode": "live"
     }
   ],
   "sources": [
@@ -1070,6 +1548,37 @@
       "new_datasets": 7,
       "new_events": 13,
       "note_ja": "前回成功12/1以降を検索（12/3〜12/10の7日間を包含）。地球観測・環境、社会人口、集計健康医療の3軸、15カテゴリーの既存件数確認。仙台人口、労働・家計、人口動態・病院・介護等、GEE新着、ESSD・Scientific Data、政府発表、研究・企業発表と専門ニュースを探索。11月の日本化石CO2論文は既登録。韓国2論文は原著のデータDOI確認済み、直接DOI取得不可（Scientific Data本文直接取得も不可、検索取得の原著内容で確認）。CLMS全球土壌水分新バージョンは公式発表確認したが個別配布入口が直接取得不可につき保留。NASA Terra観測終了は公式情報検索取得、該当個別製品の配布状況の詳細確認未了。その他の候補は個別配布先・根拠不足等で保留。全監視先の網羅調査ではない。原データ取得なし。"
+    },
+    {
+      "id": "daily-2026-12-11",
+      "day": "2026-12-11",
+      "observed_at": "2026-12-11T09:24:58+09:00",
+      "mode": "live",
+      "status": "completed_partial",
+      "window_start": "2026-12-04",
+      "window_end": "2026-12-11",
+      "sources_checked": [
+        "cdse",
+        "clms",
+        "essd",
+        "gee",
+        "geoinformatics",
+        "geospect",
+        "gsi",
+        "gsi-research",
+        "jaxa",
+        "mhlw",
+        "miyagi",
+        "mlit",
+        "oecd",
+        "scientific-data",
+        "sendai",
+        "statjp",
+        "zenodo"
+      ],
+      "new_datasets": 8,
+      "new_events": 10,
+      "note_ja": "12/4〜12/11を検索し12/1〜2の未登録論文も遡及確認。地球観測・環境、社会人口、集計健康医療の3軸と15カテゴリーの登録件数確認。前回保留のCLMS全球土壌水分2製品のAPI個別仕様・IDを確認、HR-WSI再処理のうちFSCを追加。S5P品質修正の運用切替を確認。仙台・宮城の人口、統計局、国交省、厚労省、JAXA・国土地理院、OECDを探索。東北大学プレスリリース、GeoInformatics・Geospectも探索したが配布根拠未確認の候補は保留。ESSD・Scientific Dataの原著データDOIを確認、3件の直接DOI配布ページ取得不可（Scientific Data本文直接取得不可で原著検索取得内容で確認）。OECD公開版とData Explorer入口確認、JS表表示は未確認。GEE12/2既登録分は重複除外、その他候補は未確認で保留。原データ取得なし・全監視先網羅ではない。"
     }
   ]
 }
