@@ -1187,6 +1187,344 @@
         ],
         "caution": "家計調査とは別の標本調査。2021年に調査項目が変更されており時系列比較に注意。地域表の粒度と対象世帯を確認する。"
       }
+    },
+    {
+      "id": "google-gem15-v11",
+      "title": "GEM-15 v1.1: Near-Global Surface and Terrain Elevation Models (15m) (Experimental)",
+      "category": "terrain",
+      "publisher": "Google Research",
+      "provider": "Google Earth Engine",
+      "region": "Near-global",
+      "spatial_coverage": "準全球（南緯60度〜北緯84度、一部地域除外）",
+      "resolution": "15 m格子",
+      "temporal_coverage": "主な光学原画像は2022〜2024年、補助センサー等は2026年まで（仕様参照）",
+      "format": "GEE ImageCollection、Cloud Optimized GeoTIFF、STAC",
+      "access_status": "registration",
+      "license": "CC BY 4.0（指定帰属表示あり）",
+      "tags": [
+        "標高",
+        "地形",
+        "DEM",
+        "DSM",
+        "DTM"
+      ],
+      "summary_ja": "光学ステレオ由来の地表標高と地形標高を改良した版。複数センサーを利用した地形推定と縞状誤差低減が更新点。",
+      "use_ja": "地形・標高を用いた地域環境共変量の精度比較。",
+      "access_url": "https://developers.google.com/earth-engine/datasets/catalog/projects_climate-and-sustainability_assets_gem-15_v1_1",
+      "source_id": "gee",
+      "identifier": "projects/climate-and-sustainability/assets/gem-15_v1_1",
+      "first_seen_at": "2026-12-13T08:42:32+09:00",
+      "last_verified_at": "2026-12-13T08:42:32+09:00",
+      "status": "active",
+      "ja": {
+        "title": "Google GEM-15 v1.1 準全球15m地表・地形標高（実験版）",
+        "coverage": "準全球（南緯60度〜北緯84度、一部地域除外）",
+        "resolution": "15 m格子",
+        "period": "主な光学原画像は2022〜2024年、補助センサー等は2026年まで（仕様参照）",
+        "format": "GEE ImageCollection、Cloud Optimized GeoTIFF、STAC",
+        "tags": [
+          "標高",
+          "地形",
+          "DEM",
+          "DSM",
+          "DTM"
+        ],
+        "caution": "実験版。地域・地表条件により欠測や精度差あり。v1.0と混在させず、標高基準・独立検証を確認。"
+      }
+    },
+    {
+      "id": "gedi-l2a-vector-v3",
+      "title": "GEDI L2A Vector Canopy Top Height (Version 3)",
+      "category": "vegetation",
+      "publisher": "USFS Laboratory for Applications of Remote Sensing in Ecology (LARSE)",
+      "provider": "NASA GEDI / NASA EOSDIS LP DAAC / Google Earth Engine",
+      "region": "Global",
+      "spatial_coverage": "南北緯51.6度間の軌道観測範囲",
+      "resolution": "平均25 mフットプリントの点観測",
+      "temporal_coverage": "2019年4月〜2026年6月（GEE掲載範囲）",
+      "format": "ベクター点テーブル（GEE FeatureCollection）",
+      "access_status": "registration",
+      "license": "Public domain（GEE個別製品記載）",
+      "tags": [
+        "樹冠高",
+        "森林構造",
+        "衛星LiDAR",
+        "標高"
+      ],
+      "summary_ja": "宇宙搭載ライダーによる相対高などの森林垂直構造・標高指標。v3で位置や標高の整合性、品質関連項目が改善。",
+      "use_ja": "緑地の三次元構造と既存樹冠高モデルの比較・検証。",
+      "access_url": "https://developers.google.com/earth-engine/datasets/catalog/LARSE_GEDI_GEDI02_A_003",
+      "source_id": "gee",
+      "identifier": "LARSE/GEDI/GEDI02_A_003",
+      "first_seen_at": "2026-12-13T08:42:32+09:00",
+      "last_verified_at": "2026-12-13T08:42:32+09:00",
+      "status": "active",
+      "ja": {
+        "title": "GEDI L2A 樹冠上端高・標高点観測 v3",
+        "coverage": "南北緯51.6度間の軌道観測範囲",
+        "resolution": "平均25 mフットプリントの点観測",
+        "period": "2019年4月〜2026年6月（GEE掲載範囲）",
+        "format": "ベクター点テーブル（GEE FeatureCollection）",
+        "tags": [
+          "樹冠高",
+          "森林構造",
+          "衛星LiDAR",
+          "標高"
+        ],
+        "caution": "連続格子ではなく点観測。観測休止期間と品質フラグに注意。月次ラスタ版は2027年第1四半期予定で現時点の追加対象外。"
+      }
+    },
+    {
+      "id": "gedi-l2b-vector-v3",
+      "title": "GEDI L2B Vector Canopy Cover Vertical Profile Metrics (Version 3)",
+      "category": "vegetation",
+      "publisher": "USFS Laboratory for Applications of Remote Sensing in Ecology (LARSE)",
+      "provider": "NASA GEDI / NASA EOSDIS LP DAAC / Google Earth Engine",
+      "region": "Global",
+      "spatial_coverage": "南北緯51.6度間の軌道観測範囲",
+      "resolution": "平均25 mフットプリント・鉛直プロファイル5 m刻み",
+      "temporal_coverage": "2019年4月〜2026年7月（GEE掲載範囲）",
+      "format": "ベクター点テーブル（GEE FeatureCollection）",
+      "access_status": "registration",
+      "license": "Public domain（GEE個別製品記載）",
+      "tags": [
+        "樹冠被覆",
+        "植生構造",
+        "植物面積指数",
+        "衛星LiDAR"
+      ],
+      "summary_ja": "ライダー波形から樹冠被覆率、植物面積指数、鉛直植生構造等を推定する製品。v3では位置精度や算出項目を更新。",
+      "use_ja": "植生量と立体構造を区別した緑地環境の研究や、連続面推定の検証。",
+      "access_url": "https://developers.google.com/earth-engine/datasets/catalog/LARSE_GEDI_GEDI02_B_003",
+      "source_id": "gee",
+      "identifier": "LARSE/GEDI/GEDI02_B_003",
+      "first_seen_at": "2026-12-13T08:42:32+09:00",
+      "last_verified_at": "2026-12-13T08:42:32+09:00",
+      "status": "active",
+      "ja": {
+        "title": "GEDI L2B 樹冠被覆率・植生鉛直構造 v3",
+        "coverage": "南北緯51.6度間の軌道観測範囲",
+        "resolution": "平均25 mフットプリント・鉛直プロファイル5 m刻み",
+        "period": "2019年4月〜2026年7月（GEE掲載範囲）",
+        "format": "ベクター点テーブル（GEE FeatureCollection）",
+        "tags": [
+          "樹冠被覆",
+          "植生構造",
+          "植物面積指数",
+          "衛星LiDAR"
+        ],
+        "caution": "点サンプリングで連続面ではない。バージョンごとに品質・算出方法が変わる。月次ラスタ版は未公開。"
+      }
+    },
+    {
+      "id": "copernicus-marine-sss-ssd-nrt-v2",
+      "title": "Multi Observation Global Ocean Sea Surface Salinity and Sea Surface Density : Daily, Near Real Time V2",
+      "category": "water",
+      "publisher": "Copernicus Marine Service",
+      "provider": "Google Earth Engine",
+      "region": "Global",
+      "spatial_coverage": "全球海洋",
+      "resolution": "1/8度格子（GEE表記14,000m）・日次",
+      "temporal_coverage": "2024年1月〜（GEE掲載時点の最新2026年12月4日）",
+      "format": "GEE ImageCollection（ラスタ）",
+      "access_status": "registration",
+      "license": "Copernicus Marine Service Service Level Agreement（SLA）",
+      "tags": [
+        "海洋",
+        "塩分",
+        "密度",
+        "水循環"
+      ],
+      "summary_ja": "複数衛星と現場観測を統合した海面塩分・密度の全球日次推定値と誤差情報。",
+      "use_ja": "広域海洋環境や沿岸の気候背景の比較。",
+      "access_url": "https://developers.google.com/earth-engine/datasets/catalog/COPERNICUS_MARINE_GLOBAL_SEA_SURFACE_NRT_DAILY_V2",
+      "source_id": "gee",
+      "identifier": "COPERNICUS/MARINE/GLOBAL_SEA_SURFACE/NRT_DAILY_V2",
+      "first_seen_at": "2026-12-13T08:42:32+09:00",
+      "last_verified_at": "2026-12-13T08:42:32+09:00",
+      "status": "active",
+      "ja": {
+        "title": "Copernicus 全球海面塩分・密度の日次準リアルタイム解析 v2",
+        "coverage": "全球海洋",
+        "resolution": "1/8度格子（GEE表記14,000m）・日次",
+        "period": "2024年1月〜（GEE掲載時点の最新2026年12月4日）",
+        "format": "GEE ImageCollection（ラスタ）",
+        "tags": [
+          "海洋",
+          "塩分",
+          "密度",
+          "水循環"
+        ],
+        "caution": "衛星・現場観測を補間した解析値。上流入力の変更により旧版との画素値差があり得る。"
+      }
+    },
+    {
+      "id": "us-tiger-counties-2026",
+      "title": "TIGER: US Census Counties 2026",
+      "category": "administrative",
+      "publisher": "US Census Bureau",
+      "provider": "Google Earth Engine",
+      "region": "United States",
+      "spatial_coverage": "米国の郡・郡相当区域等",
+      "resolution": "郡・郡相当区域のベクター境界",
+      "temporal_coverage": "2026年版",
+      "format": "GEE FeatureCollection（ポリゴン）",
+      "access_status": "registration",
+      "license": "US Census Bureauの利用条件・出典表示を確認",
+      "tags": [
+        "行政界",
+        "地域コード",
+        "統計地理",
+        "米国"
+      ],
+      "summary_ja": "米国国勢調査局の2026年版郡境界と地域識別子。",
+      "use_ja": "米国の地域別公的集計を空間結合するための参照境界。",
+      "access_url": "https://developers.google.com/earth-engine/datasets/catalog/TIGER_2026_Counties",
+      "source_id": "gee",
+      "identifier": "TIGER/2026/Counties",
+      "first_seen_at": "2026-12-13T08:42:32+09:00",
+      "last_verified_at": "2026-12-13T08:42:32+09:00",
+      "status": "active",
+      "ja": {
+        "title": "米国郡・郡相当区域境界 TIGER 2026",
+        "coverage": "米国の郡・郡相当区域等",
+        "resolution": "郡・郡相当区域のベクター境界",
+        "period": "2026年版",
+        "format": "GEE FeatureCollection（ポリゴン）",
+        "tags": [
+          "行政界",
+          "地域コード",
+          "統計地理",
+          "米国"
+        ],
+        "caution": "郡相当区域の定義や時点の差異がある。異なる年の統計を接続する際には区域対応を確認。"
+      }
+    },
+    {
+      "id": "china-tidal-vsc-v5",
+      "title": "ChinaTidalVSC: Annual 10 m vegetation structural complexity maps of China’s tidal wetlands (2017–2025) with field LiDAR samples and inference tools",
+      "category": "vegetation",
+      "publisher": "Guanpu Qi et al.",
+      "provider": "Figshare",
+      "region": "China",
+      "spatial_coverage": "中国の潮汐湿地",
+      "resolution": "10 m格子（年次）",
+      "temporal_coverage": "2017〜2025年",
+      "format": "GeoTIFF、関連観測資料・説明書",
+      "access_status": "public",
+      "license": "CC BY 4.0（原著記載）",
+      "tags": [
+        "湿地",
+        "植生構造",
+        "AlphaEarth",
+        "LiDAR"
+      ],
+      "summary_ja": "ライダーに基づく植生構造指標と衛星埋め込みを用いて推定した潮汐湿地の年次分布。",
+      "use_ja": "沿岸の植生構造変化研究や衛星埋め込みを用いた派生指標開発の参考。",
+      "access_url": "https://doi.org/10.6084/m9.figshare.30588722.v5",
+      "source_id": "essd",
+      "identifier": "10.6084/m9.figshare.30588722.v5",
+      "first_seen_at": "2026-12-13T08:42:32+09:00",
+      "last_verified_at": "2026-12-13T08:42:32+09:00",
+      "status": "active",
+      "ja": {
+        "title": "中国潮汐湿地の植生構造複雑度 ChinaTidalVSC v5",
+        "coverage": "中国の潮汐湿地",
+        "resolution": "10 m格子（年次）",
+        "period": "2017〜2025年",
+        "format": "GeoTIFF、関連観測資料・説明書",
+        "tags": [
+          "湿地",
+          "植生構造",
+          "AlphaEarth",
+          "LiDAR"
+        ],
+        "caution": "AlphaEarth埋め込み等を用いた推定指標であり、実測樹冠高と同一ではない。原著記載のデータDOIを確認したが配布ページ直接取得不可。"
+      }
+    },
+    {
+      "id": "jp-construction-orders-survey",
+      "title": "建設工事受注動態統計調査",
+      "category": "socioeconomic",
+      "publisher": "国土交通省",
+      "provider": "e-Stat",
+      "region": "Japan",
+      "spatial_coverage": "日本全国・地域別等（表による）",
+      "resolution": "地域別・工事種類別等の公表集計",
+      "temporal_coverage": "月次・最新2026年10月分",
+      "format": "e-Stat統計表、報告PDF（表形式は配布先で確認）",
+      "access_status": "public",
+      "license": "政府統計の利用条件を確認",
+      "tags": [
+        "建設",
+        "社会経済",
+        "地域統計",
+        "受注"
+      ],
+      "summary_ja": "建設業の受注金額を地域、発注者、工事種別等の公表集計で把握する統計。",
+      "use_ja": "地域の建設活動や経済条件の時間的背景を検討する。",
+      "access_url": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00600130&tstat=000001015811",
+      "source_id": "mlit",
+      "identifier": "e-Stat:00600130",
+      "first_seen_at": "2026-12-13T08:42:32+09:00",
+      "last_verified_at": "2026-12-13T08:42:32+09:00",
+      "status": "active",
+      "ja": {
+        "title": "建設工事受注動態統計（地域別公表集計）",
+        "coverage": "日本全国・地域別等（表による）",
+        "resolution": "地域別・工事種類別等の公表集計",
+        "period": "月次・最新2026年10月分",
+        "format": "e-Stat統計表、報告PDF（表形式は配布先で確認）",
+        "tags": [
+          "建設",
+          "社会経済",
+          "地域統計",
+          "受注"
+        ],
+        "caution": "受注額は工事完成・土地被覆変化と同一ではない。2021年度から推計方法変更、時系列比較に注意。"
+      }
+    },
+    {
+      "id": "who-global-health-estimates-2023",
+      "title": "WHO Global Health Estimates 2023",
+      "category": "health",
+      "publisher": "World Health Organization (WHO)",
+      "provider": "World Health Organization (WHO)",
+      "region": "Global",
+      "spatial_coverage": "世界・地域・国別",
+      "resolution": "国・広域地域単位の公表集計",
+      "temporal_coverage": "2000〜2023年",
+      "format": "オンライン統計・ダウンロードファイル（詳細は配布先で確認）",
+      "access_status": "public",
+      "license": "WHO利用条件を確認",
+      "tags": [
+        "死亡",
+        "平均寿命",
+        "健康寿命",
+        "国際比較"
+      ],
+      "summary_ja": "国・地域別の死亡、健康寿命等を比較できる長期公表推計。世界保健統計年次報告とは別のデータシリーズ。",
+      "use_ja": "国・地域単位の公衆衛生指標の時系列・国際比較。",
+      "access_url": "https://www.who.int/data/global-health-estimates",
+      "source_id": "who",
+      "identifier": null,
+      "first_seen_at": "2026-12-13T08:42:32+09:00",
+      "last_verified_at": "2026-12-13T08:42:32+09:00",
+      "status": "active",
+      "ja": {
+        "title": "WHO 世界健康推計2023（死亡・健康寿命等）",
+        "coverage": "世界・地域・国別",
+        "resolution": "国・広域地域単位の公表集計",
+        "period": "2000〜2023年",
+        "format": "オンライン統計・ダウンロードファイル（詳細は配布先で確認）",
+        "tags": [
+          "死亡",
+          "平均寿命",
+          "健康寿命",
+          "国際比較"
+        ],
+        "caution": "複数の資料を統合した推計値。旧版と推計方法が異なるため版間の直接比較は避ける。国別定義・不確実性を確認。"
+      }
     }
   ],
   "events": [
@@ -1843,6 +2181,150 @@
       "evidence_url": "https://www.mlit.go.jp/report/press/tochi_fudousan_kensetsugyo05_hh_000001_00284.html",
       "observed_at": "2026-12-12T09:10:09+09:00",
       "mode": "live"
+    },
+    {
+      "id": "google-gem15-v11--2026-12-10--catalog_added",
+      "dataset_id": "google-gem15-v11",
+      "date": "2026-12-10",
+      "date_basis": "catalog_entry",
+      "type": "catalog_added",
+      "evidence_kind": "release_notes",
+      "title": "GEM-15 v1.1がGEEカタログに追加",
+      "summary_ja": "12月10日付のカタログ追加。v1.0から地形推定と地表標高層を更新。元製品の初回公開日とは区別。",
+      "evidence_url": "https://developers.google.com/earth-engine/docs/data-catalog/release-notes",
+      "observed_at": "2026-12-13T08:42:32+09:00",
+      "mode": "live"
+    },
+    {
+      "id": "gedi-l2a-vector-v3--2026-12-10--catalog_added",
+      "dataset_id": "gedi-l2a-vector-v3",
+      "date": "2026-12-10",
+      "date_basis": "catalog_entry",
+      "type": "catalog_added",
+      "evidence_kind": "release_notes",
+      "title": "GEDI L2A v3ベクター版をGEE追加",
+      "summary_ja": "12月10日カタログ追加を確認。元データの初回公開日とは区別。月次ラスタは未公開。",
+      "evidence_url": "https://developers.google.com/earth-engine/docs/data-catalog/release-notes",
+      "observed_at": "2026-12-13T08:42:32+09:00",
+      "mode": "live",
+      "context_links": [
+        {
+          "label": "原製品データDOI",
+          "url": "https://doi.org/10.5067/GEDI/GEDI02_A.003",
+          "kind": "catalog"
+        }
+      ]
+    },
+    {
+      "id": "gedi-l2b-vector-v3--2026-12-10--catalog_added",
+      "dataset_id": "gedi-l2b-vector-v3",
+      "date": "2026-12-10",
+      "date_basis": "catalog_entry",
+      "type": "catalog_added",
+      "evidence_kind": "release_notes",
+      "title": "GEDI L2B v3ベクター版をGEE追加",
+      "summary_ja": "12月10日カタログ追加を確認。L2Aとは異なる樹冠被覆等の製品。月次ラスタは将来予定。",
+      "evidence_url": "https://developers.google.com/earth-engine/docs/data-catalog/release-notes",
+      "observed_at": "2026-12-13T08:42:32+09:00",
+      "mode": "live",
+      "context_links": [
+        {
+          "label": "原製品データDOI",
+          "url": "https://doi.org/10.5067/GEDI/GEDI02_B.003",
+          "kind": "catalog"
+        }
+      ]
+    },
+    {
+      "id": "copernicus-marine-sss-ssd-nrt-v2--2026-12-10--catalog_added",
+      "dataset_id": "copernicus-marine-sss-ssd-nrt-v2",
+      "date": "2026-12-10",
+      "date_basis": "catalog_entry",
+      "type": "catalog_added",
+      "evidence_kind": "release_notes",
+      "title": "全球海面塩分・密度NRT v2がGEE追加",
+      "summary_ja": "12月10日のカタログ追加。元Copernicusデータの版202607を取り込んだコレクション。元の公開日とは区別。",
+      "evidence_url": "https://developers.google.com/earth-engine/docs/data-catalog/release-notes",
+      "observed_at": "2026-12-13T08:42:32+09:00",
+      "mode": "live"
+    },
+    {
+      "id": "us-tiger-counties-2026--2026-12-10--catalog_added",
+      "dataset_id": "us-tiger-counties-2026",
+      "date": "2026-12-10",
+      "date_basis": "catalog_entry",
+      "type": "catalog_added",
+      "evidence_kind": "release_notes",
+      "title": "TIGER米国郡境界2026がGEE追加",
+      "summary_ja": "12月10日のカタログ追加を確認。元データの初回公開日とは区別。",
+      "evidence_url": "https://developers.google.com/earth-engine/docs/data-catalog/release-notes",
+      "observed_at": "2026-12-13T08:42:32+09:00",
+      "mode": "live"
+    },
+    {
+      "id": "china-tidal-vsc-v5--2026-12-08--research_publication",
+      "dataset_id": "china-tidal-vsc-v5",
+      "date": "2026-12-08",
+      "date_basis": "paper_publication",
+      "type": "research_publication",
+      "evidence_kind": "research_paper",
+      "title": "ChinaTidalVSCデータ論文掲載",
+      "summary_ja": "12月8日、論文掲載。原著で年次GeoTIFFとデータDOI・利用条件を確認、DOI先直接取得不可。",
+      "evidence_url": "https://essd.copernicus.org/articles/18/9407/2026/",
+      "observed_at": "2026-12-13T08:42:32+09:00",
+      "mode": "live"
+    },
+    {
+      "id": "jp-construction-orders-survey--2026-12-10--data_update",
+      "dataset_id": "jp-construction-orders-survey",
+      "date": "2026-12-10",
+      "date_basis": "official_posting",
+      "type": "data_update",
+      "evidence_kind": "official_statistics",
+      "title": "建設工事受注動態統計2026年10月分",
+      "summary_ja": "12月10日の公式公表。e-Statの統計ファイル入口を確認。",
+      "evidence_url": "https://www.mlit.go.jp/report/press/joho04_hh_001408.html",
+      "observed_at": "2026-12-13T08:42:32+09:00",
+      "mode": "live"
+    },
+    {
+      "id": "who-global-health-estimates-2023--2026-10-02--data_update",
+      "dataset_id": "who-global-health-estimates-2023",
+      "date": "2026-10-02",
+      "date_basis": "official_release",
+      "type": "data_update",
+      "evidence_kind": "official_statistics",
+      "title": "WHO Global Health Estimates 2023公表",
+      "summary_ja": "12月のWHO関連資料から遡及確認。実際の公表日は10月2日と公式発表に明記。国別集計の入口は確認。",
+      "evidence_url": "https://www.who.int/news/item/02-10-2026-new-who-estimates-show-changing-global-health-landscape",
+      "observed_at": "2026-12-13T08:42:32+09:00",
+      "mode": "live"
+    },
+    {
+      "id": "japan-medical-facility--2026-11-10--correction",
+      "dataset_id": "japan-medical-facility",
+      "date": "2026-11-10",
+      "date_basis": "official_release",
+      "type": "correction",
+      "evidence_kind": "official_statistics",
+      "title": "2025年医療施設調査 人口対比率の再計算",
+      "summary_ja": "国勢調査の確定集計を分母として人口10万対施設数・病床数等を再計算。11月10日更新を公式通知で確認。従前の統計表公表とは別の修正イベント。",
+      "evidence_url": "https://www.mhlw.go.jp/toukei/saikin/hw/iryosd/25/dl/12osirase.pdf",
+      "observed_at": "2026-12-13T08:42:32+09:00",
+      "mode": "live"
+    },
+    {
+      "id": "japan-hospital-report--2026-11-10--correction",
+      "dataset_id": "japan-hospital-report",
+      "date": "2026-11-10",
+      "date_basis": "official_release",
+      "type": "correction",
+      "evidence_kind": "official_statistics",
+      "title": "2025年病院報告 人口対比率の再計算",
+      "summary_ja": "国勢調査の人口等基本集計を用いて人口10万対1日平均患者数を再計算し、11月10日に統計表を更新。",
+      "evidence_url": "https://www.mhlw.go.jp/toukei/saikin/hw/iryosd/25/dl/12osirase.pdf",
+      "observed_at": "2026-12-13T08:42:32+09:00",
+      "mode": "live"
     }
   ],
   "sources": [
@@ -2003,6 +2485,35 @@
       "new_datasets": 6,
       "new_events": 9,
       "note_ja": "12/5〜12/12を検索、12/1〜2及び7月の未登録資料を遡及確認。地球観測・環境、社会人口、集計健康医療の3軸と全15カテゴリーの登録件数を確認。CDSE再処理アーカイブから水面出現日数、ESSD降水量、Scientific Data北米土地被覆を追加。国内統計で国勢調査小地域集計、価格指数、CTI・家計消費状況を確認。宮城県・仙台市の人口結果は既登録／既更新の範囲、厚労省の直近定例結果は既登録。英国ONSの週次死亡集計と年別版を確認し監視先追加。GEE、NASA、国土地理院、東北大学研究発表、WHO、がん統計、専門ニュース等も探索。WHOファクトシートは新データ公開と未確認、NASA予告やその他候補は配布根拠不足で保留。論文2件のデータDOIは原著で確認したが直接配布ページ取得不可、北米データはORNL記録を確認。原データ取得なし、全情報源網羅ではない。"
+    },
+    {
+      "id": "daily-2026-12-13",
+      "day": "2026-12-13",
+      "observed_at": "2026-12-13T08:42:32+09:00",
+      "mode": "live",
+      "status": "completed_partial",
+      "window_start": "2026-12-06",
+      "window_end": "2026-12-13",
+      "sources_checked": [
+        "cdse",
+        "clms",
+        "essd",
+        "estat",
+        "gee",
+        "geoinformatics",
+        "geospect",
+        "mhlw",
+        "miyagi",
+        "mlit",
+        "nasa",
+        "scientific-data",
+        "sendai",
+        "statjp",
+        "who"
+      ],
+      "new_datasets": 8,
+      "new_events": 10,
+      "note_ja": "12/6〜12/13を検索し、10月・11月の未登録公式更新も遡及確認。地球観測・環境、社会人口、集計健康医療の3軸・15カテゴリーの件数を確認。GEE12/10追加からGEM-15、GEDI L2A/L2B、海洋製品、郡境界を個別仕様確認。ESSDのChinaTidalVSC原著のデータDOI・ライセンス確認、DOI先取得不可。国交省建設統計、WHO健康推計の10/2公開、医療施設・病院統計分母の11/10再計算を確認。宮城・仙台の人口統計は既登録の範囲。NASA MODIS v7段階提供の公式発表は確認したが個別製品の配布入口未確認につき保留。Scientific Data候補、東北大学の研究発表、GeoInformatics・Geospectのニュースも探索、配布根拠未確認や対象外の資料は登録しない。全監視先網羅ではなく原データ取得なし。"
     }
   ]
 }

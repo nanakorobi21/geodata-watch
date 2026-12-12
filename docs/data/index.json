@@ -4,7 +4,7 @@
     "2026-11",
     "2026-12"
   ],
-  "updated_at": "2026-12-12T09:10:09+09:00",
+  "updated_at": "2026-12-13T08:42:32+09:00",
   "datasets": [
     {
       "id": "ait-global-no2",
@@ -77,6 +77,14 @@
       "category": "soil",
       "identifier": "10.11888/Terre.tpdc.302333",
       "access_url": "https://doi.org/10.11888/Terre.tpdc.302333"
+    },
+    {
+      "id": "china-tidal-vsc-v5",
+      "title": "ChinaTidalVSC: Annual 10 m vegetation structural complexity maps of China’s tidal wetlands (2017–2025) with field LiDAR samples and inference tools",
+      "publisher": "Guanpu Qi et al.",
+      "category": "vegetation",
+      "identifier": "10.6084/m9.figshare.30588722.v5",
+      "access_url": "https://doi.org/10.6084/m9.figshare.30588722.v5"
     },
     {
       "id": "clms-fapar-300m-v2",
@@ -157,6 +165,14 @@
       "category": "terrain",
       "identifier": null,
       "access_url": "https://dataspace.copernicus.eu/news/2026-10-26-copernicus-dem-view-service-dataset-update"
+    },
+    {
+      "id": "copernicus-marine-sss-ssd-nrt-v2",
+      "title": "Multi Observation Global Ocean Sea Surface Salinity and Sea Surface Density : Daily, Near Real Time V2",
+      "publisher": "Copernicus Marine Service",
+      "category": "water",
+      "identifier": "COPERNICUS/MARINE/GLOBAL_SEA_SURFACE/NRT_DAILY_V2",
+      "access_url": "https://developers.google.com/earth-engine/datasets/catalog/COPERNICUS_MARINE_GLOBAL_SEA_SURFACE_NRT_DAILY_V2"
     },
     {
       "id": "copernicus-protected2021",
@@ -327,6 +343,22 @@
       "access_url": "https://developers.google.com/earth-engine/datasets/catalog/LARSE_GEDI_GRIDDEDVEG_002_V1_6KM"
     },
     {
+      "id": "gedi-l2a-vector-v3",
+      "title": "GEDI L2A Vector Canopy Top Height (Version 3)",
+      "publisher": "USFS Laboratory for Applications of Remote Sensing in Ecology (LARSE)",
+      "category": "vegetation",
+      "identifier": "LARSE/GEDI/GEDI02_A_003",
+      "access_url": "https://developers.google.com/earth-engine/datasets/catalog/LARSE_GEDI_GEDI02_A_003"
+    },
+    {
+      "id": "gedi-l2b-vector-v3",
+      "title": "GEDI L2B Vector Canopy Cover Vertical Profile Metrics (Version 3)",
+      "publisher": "USFS Laboratory for Applications of Remote Sensing in Ecology (LARSE)",
+      "category": "vegetation",
+      "identifier": "LARSE/GEDI/GEDI02_B_003",
+      "access_url": "https://developers.google.com/earth-engine/datasets/catalog/LARSE_GEDI_GEDI02_B_003"
+    },
+    {
       "id": "gems-ger",
       "title": "GEMS-GER benchmark groundwater levels",
       "publisher": "Marc Ohmer ほか",
@@ -477,6 +509,14 @@
       "category": "terrain",
       "identifier": "projects/climate-and-sustainability/assets/gem-15_v1",
       "access_url": "https://developers.google.com/earth-engine/datasets/catalog/projects_climate-and-sustainability_assets_gem-15_v1"
+    },
+    {
+      "id": "google-gem15-v11",
+      "title": "GEM-15 v1.1: Near-Global Surface and Terrain Elevation Models (15m) (Experimental)",
+      "publisher": "Google Research",
+      "category": "terrain",
+      "identifier": "projects/climate-and-sustainability/assets/gem-15_v1_1",
+      "access_url": "https://developers.google.com/earth-engine/datasets/catalog/projects_climate-and-sustainability_assets_gem-15_v1_1"
     },
     {
       "id": "gsi-dem",
@@ -685,6 +725,14 @@
       "category": "health",
       "identifier": null,
       "access_url": "https://www.mhlw.go.jp/toukei/saikin/hw/c-hoken/24/dl/R06gaikyo.pdf"
+    },
+    {
+      "id": "jp-construction-orders-survey",
+      "title": "建設工事受注動態統計調査",
+      "publisher": "国土交通省",
+      "category": "socioeconomic",
+      "identifier": "e-Stat:00600130",
+      "access_url": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00600130&tstat=000001015811"
     },
     {
       "id": "jp-consumer-price-index",
@@ -1503,6 +1551,14 @@
       "access_url": "https://www.census.gov/data-tools/demo/idb/"
     },
     {
+      "id": "us-tiger-counties-2026",
+      "title": "TIGER: US Census Counties 2026",
+      "publisher": "US Census Bureau",
+      "category": "administrative",
+      "identifier": "TIGER/2026/Counties",
+      "access_url": "https://developers.google.com/earth-engine/datasets/catalog/TIGER_2026_Counties"
+    },
+    {
       "id": "usda-solus100",
       "title": "SOLUS Soil properties 100m",
       "publisher": "USDA-ARS",
@@ -1567,6 +1623,14 @@
       "access_url": "https://data.worldbank.org/"
     },
     {
+      "id": "who-global-health-estimates-2023",
+      "title": "WHO Global Health Estimates 2023",
+      "publisher": "World Health Organization (WHO)",
+      "category": "health",
+      "identifier": null,
+      "access_url": "https://www.who.int/data/global-health-estimates"
+    },
+    {
       "id": "who-world-health-2026",
       "title": "World Health Statistics 2026",
       "publisher": "WHO（世界保健機関）",
@@ -1609,6 +1673,7 @@
     "central-eu-meteorological--2026-05-08--research_publication",
     "china-soc-density--2026-02-02--research_publication",
     "china-soil-temperature--2026-01-06--research_publication",
+    "china-tidal-vsc-v5--2026-12-08--research_publication",
     "clms-fapar-300m-v2--2026-02-05--new_version",
     "clms-fcover-300m-v2--2026-02-05--new_version",
     "clms-fsc-europe-20m-v2--2026-12-09--access_update",
@@ -1620,6 +1685,7 @@
     "coastal-rrs-china-us--2026-10-13--research_publication",
     "copernicus-dem--2026-07-14--catalog_added",
     "copernicus-dem--2026-10-26--access_update",
+    "copernicus-marine-sss-ssd-nrt-v2--2026-12-10--catalog_added",
     "copernicus-protected2021--2026-11-06--new_dataset",
     "cora-oa--2026-11-24--research_publication",
     "crisp-third-pole-precipitation--2026-12-01--research_publication",
@@ -1644,6 +1710,8 @@
     "european-forest-types-grid--2026-09-04--research_publication",
     "fao-gaul-2025-l2--2026-09-23--catalog_added",
     "forest-disturbance-regimes--2026-08-18--research_publication",
+    "gedi-l2a-vector-v3--2026-12-10--catalog_added",
+    "gedi-l2b-vector-v3--2026-12-10--catalog_added",
     "gems-ger--2026-01-05--research_publication",
     "geos-cf-ana-v2--2026-07-14--catalog_added",
     "german-small-lakes--2026-01-06--research_publication",
@@ -1662,6 +1730,7 @@
     "glosvet--2026-09-16--research_publication",
     "google-aef-custom-v1-samples--2026-12-02--catalog_added",
     "google-gem15-v1--2026-10-13--catalog_added",
+    "google-gem15-v11--2026-12-10--catalog_added",
     "gsi-dem--2026-03-07--access_update",
     "gsi-dem--2026-10-07--correction",
     "gsi-fgd--2026-03-07--access_update",
@@ -1680,6 +1749,7 @@
     "indicators-climate-2025--2026-06-11--research_publication",
     "israd-v2--2026-08-10--research_publication",
     "japan-hospital-report--2026-11-06--data_update",
+    "japan-hospital-report--2026-11-10--correction",
     "japan-hospital-report--2026-12-08--data_update",
     "japan-kaigo-benefits--2026-09-30--data_update",
     "japan-kaigo-benefits--2026-10-30--data_update",
@@ -1692,6 +1762,7 @@
     "japan-medias--2026-10-30--data_update",
     "japan-medias--2026-11-27--data_update",
     "japan-medical-facility--2026-10-30--data_update",
+    "japan-medical-facility--2026-11-10--correction",
     "japan-medical-facility--2026-11-10--data_update",
     "japan-monthly-fossil-co2--2026-11-03--research_publication",
     "japan-vital-flash--2026-10-23--data_update",
@@ -1705,6 +1776,7 @@
     "jp-building-starts--2026-11-30--data_update",
     "jp-cancer-stat--2026-04-01--data_update",
     "jp-community-health--2026-03-17--data_update",
+    "jp-construction-orders-survey--2026-12-10--data_update",
     "jp-consumer-price-index--2026-11-20--data_update",
     "jp-consumer-price-index--2026-11-27--data_update",
     "jp-consumption-trend-index--2026-12-08--data_update",
@@ -1829,6 +1901,7 @@
     "uk-ons-weekly-death-registrations--2026-12-09--data_update",
     "us-agricultural-liming--2026-11-24--research_publication",
     "us-census-idb--2026-11-05--data_update",
+    "us-tiger-counties-2026--2026-12-10--catalog_added",
     "usda-solus100--2026-03-31--catalog_added",
     "usfs-tcc-v2025-6--2026-06-16--catalog_added",
     "viirs-albedo-1km--2026-08-25--catalog_added",
@@ -1837,6 +1910,7 @@
     "vulcan-ahf--2026-11-24--research_publication",
     "wb-pip--2026-09-22--data_update",
     "wb-wdi--2026-10-08--data_update",
+    "who-global-health-estimates-2023--2026-10-02--data_update",
     "who-world-health-2026--2026-05-13--research_announcement",
     "worldpop-r2025a-100m--2026-10-27--catalog_added",
     "worldpop-r2025a-100m--2026-11-27--access_update",
@@ -1855,6 +1929,7 @@
     "daily-2026-12-10",
     "daily-2026-12-11",
     "daily-2026-12-12",
+    "daily-2026-12-13",
     "initialize-2026-11-26"
   ]
 }
