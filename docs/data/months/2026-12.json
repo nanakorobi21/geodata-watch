@@ -935,6 +935,258 @@
         ],
         "caution": "国別の最新年・暫定値が異なる。2026年版では日本の最新値は2024年。Data Explorerの表表示はJavaScriptが必要で直接読み戻せなかった。"
       }
+    },
+    {
+      "id": "clms-wcd-europe-10m-v1",
+      "title": "WCD Europe 10m Yearly V1",
+      "category": "water",
+      "publisher": "Copernicus Land Monitoring Service (CLMS)",
+      "provider": "Copernicus Land Monitoring Service (CLMS)",
+      "region": "Europe",
+      "spatial_coverage": "欧州",
+      "resolution": "10 m格子（年次）",
+      "temporal_coverage": "2016年〜現在（アーカイブ2016〜2025年の再処理告知）",
+      "format": "ラスタ（BYOC COG、Sentinel Hub API）",
+      "access_status": "registration",
+      "license": "Copernicus CLMS data policy（無償・出典表示等の条件あり）",
+      "tags": [
+        "水面",
+        "水文",
+        "湿地",
+        "衛星リモセン"
+      ],
+      "summary_ja": "光学・レーダー衛星による水面の年間出現日数の格子データ。",
+      "use_ja": "水域・湿地の季節的持続性や地域環境の比較に利用可能。",
+      "access_url": "https://documentation.dataspace.copernicus.eu/APIs/SentinelHub/Data/clms/bio-geophysical-parameters/water-bodies/water-extent/clms_wsi_water-cover-duration_europe_utm_10m_yearly_v1.html",
+      "source_id": "clms",
+      "identifier": "6cbd4f0b-834d-4e91-aa56-8c347b9cf971",
+      "first_seen_at": "2026-12-12T09:10:09+09:00",
+      "last_verified_at": "2026-12-12T09:10:09+09:00",
+      "status": "active",
+      "ja": {
+        "title": "Copernicus 欧州水面出現日数（10m・年次）v1",
+        "coverage": "欧州",
+        "resolution": "10 m格子（年次）",
+        "period": "2016年〜現在（アーカイブ2016〜2025年の再処理告知）",
+        "format": "ラスタ（BYOC COG、Sentinel Hub API）",
+        "tags": [
+          "水面",
+          "水文",
+          "湿地",
+          "衛星リモセン"
+        ],
+        "caution": "9月1日開始の水文年で集計された水面出現頻度。暦年とは異なる。品質フラグを確認し、流量や水深の直接観測と区別する。"
+      }
+    },
+    {
+      "id": "crisp-third-pole-precipitation",
+      "title": "A multidimensional daily precipitation dataset (1998–2024) over the Third Pole with uncertainty estimates and precipitation phase information (CRISP)",
+      "category": "climate",
+      "publisher": "Yi Lyu and Bin Yong",
+      "provider": "National Tibetan Plateau Data Center",
+      "region": "Third Pole",
+      "spatial_coverage": "チベット高原",
+      "resolution": "0.1度格子（日次）",
+      "temporal_coverage": "1998〜2024年",
+      "format": "NetCDF",
+      "access_status": "unknown",
+      "license": "要確認（配布ページ直接取得不可）",
+      "tags": [
+        "降水量",
+        "降雪",
+        "山岳気候",
+        "不確実性"
+      ],
+      "summary_ja": "長期の降水量と雨雪の区分、不確実性を提供する格子データ。",
+      "use_ja": "高地の水循環や気象条件の長期比較、環境曝露研究の気候背景に。",
+      "access_url": "https://doi.org/10.11888/Atmos.tpdc.303469",
+      "source_id": "essd",
+      "identifier": "10.11888/Atmos.tpdc.303469",
+      "first_seen_at": "2026-12-12T09:10:09+09:00",
+      "last_verified_at": "2026-12-12T09:10:09+09:00",
+      "status": "active",
+      "ja": {
+        "title": "チベット高原の日次降水量・降水相データ CRISP",
+        "coverage": "チベット高原",
+        "resolution": "0.1度格子（日次）",
+        "period": "1998〜2024年",
+        "format": "NetCDF",
+        "tags": [
+          "降水量",
+          "降雪",
+          "山岳気候",
+          "不確実性"
+        ],
+        "caution": "複数観測とモデルを組み合わせた推定値。山岳域では不確実性や雨雪判定を確認する。原著にデータDOIあり、配布ページは直接取得不可。"
+      }
+    },
+    {
+      "id": "north-america-elm-land-properties-1km",
+      "title": "Gridded Vegetation and Land Unit Datasets over North America (1 km × 1 km) for E3SM Land Model",
+      "category": "vegetation",
+      "publisher": "Dali Wang et al.",
+      "provider": "Oak Ridge National Laboratory / Zenodo",
+      "region": "North America",
+      "spatial_coverage": "北米",
+      "resolution": "1 km格子（Daymet整合）",
+      "temporal_coverage": "2020年頃の土地被覆（静的）",
+      "format": "NetCDF、README",
+      "access_status": "public",
+      "license": "要確認（データDOI配布ページ直接取得不可）",
+      "tags": [
+        "土地被覆",
+        "植生",
+        "地表面",
+        "北米"
+      ],
+      "summary_ja": "北米の植生機能型・自然植生・都市・湖・氷河などの土地割合を1km格子に整理した地表面モデル用データ。",
+      "use_ja": "土地被覆組成と地域環境条件の比較や陸面モデル入力の検討。",
+      "access_url": "https://doi.org/10.5281/zenodo.21436272",
+      "source_id": "scientific-data",
+      "identifier": "10.5281/zenodo.21436272",
+      "first_seen_at": "2026-12-12T09:10:09+09:00",
+      "last_verified_at": "2026-12-12T09:10:09+09:00",
+      "status": "active",
+      "ja": {
+        "title": "北米1km土地被覆・植生機能型・地表面属性データ",
+        "coverage": "北米",
+        "resolution": "1 km格子（Daymet整合）",
+        "period": "2020年頃の土地被覆（静的）",
+        "format": "NetCDF、README",
+        "tags": [
+          "土地被覆",
+          "植生",
+          "地表面",
+          "北米"
+        ],
+        "caution": "2020年頃の土地被覆を集約した静的製品。植生機能型や土地被覆割合の分母に注意。研究機関のメタデータで確認済み、データDOI直接取得不可。"
+      }
+    },
+    {
+      "id": "uk-ons-weekly-death-registrations",
+      "title": "Deaths registered weekly in England and Wales, provisional",
+      "category": "health",
+      "publisher": "Office for National Statistics (ONS)",
+      "provider": "Office for National Statistics (ONS)",
+      "region": "England and Wales",
+      "spatial_coverage": "イングランド・ウェールズ",
+      "resolution": "地域別等の公表集計、週次",
+      "temporal_coverage": "年別版（最新2026年11月27日までの週の公表）",
+      "format": "Excel（xlsx）",
+      "access_status": "public",
+      "license": "Open Government Licence（ONS利用条件、例外・出典表示を確認）",
+      "tags": [
+        "死亡統計",
+        "週次",
+        "公表集計",
+        "英国"
+      ],
+      "summary_ja": "死亡登録数を地域等の公開集計として週次で提供し、過去版も案内する公的統計。",
+      "use_ja": "地域別死亡の季節変動や長期的な公衆衛生指標の比較に。",
+      "access_url": "https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/datasets/weeklyprovisionalfiguresondeathsregisteredinenglandandwales",
+      "source_id": "uk-ons",
+      "identifier": null,
+      "first_seen_at": "2026-12-12T09:10:09+09:00",
+      "last_verified_at": "2026-12-12T09:10:09+09:00",
+      "status": "active",
+      "ja": {
+        "title": "英国イングランド・ウェールズ 週次死亡登録数（暫定集計）",
+        "coverage": "イングランド・ウェールズ",
+        "resolution": "地域別等の公表集計、週次",
+        "period": "年別版（最新2026年11月27日までの週の公表）",
+        "format": "Excel（xlsx）",
+        "tags": [
+          "死亡統計",
+          "週次",
+          "公表集計",
+          "英国"
+        ],
+        "caution": "登録日ベースの暫定値であり、発生日とは異なる。改定履歴と集計定義を確認し、率の算出時は適切な人口分母を用いる。"
+      }
+    },
+    {
+      "id": "jp-consumption-trend-index",
+      "title": "消費動向指数（CTI）",
+      "category": "socioeconomic",
+      "publisher": "総務省統計局",
+      "provider": "総務省統計局",
+      "region": "Japan",
+      "spatial_coverage": "日本全国",
+      "resolution": "全国の世帯区分等の集計（日付は月次）",
+      "temporal_coverage": "2025年基準・最新2026年10月分",
+      "format": "e-Stat統計表、参考CSV・PDF",
+      "access_status": "public",
+      "license": "政府統計の利用条件を確認",
+      "tags": [
+        "消費",
+        "家計",
+        "経済指標",
+        "時系列"
+      ],
+      "summary_ja": "世帯平均消費支出と世帯全体の消費支出総額を指数化する公的統計。",
+      "use_ja": "環境・健康の長期研究で全国経済の時間的な背景指標として利用。",
+      "access_url": "https://www.stat.go.jp/data/cti/index2.html",
+      "source_id": "statjp",
+      "identifier": null,
+      "first_seen_at": "2026-12-12T09:10:09+09:00",
+      "last_verified_at": "2026-12-12T09:10:09+09:00",
+      "status": "active",
+      "ja": {
+        "title": "消費動向指数（CTI・世帯消費と総消費）",
+        "coverage": "日本全国",
+        "resolution": "全国の世帯区分等の集計（日付は月次）",
+        "period": "2025年基準・最新2026年10月分",
+        "format": "e-Stat統計表、参考CSV・PDF",
+        "tags": [
+          "消費",
+          "家計",
+          "経済指標",
+          "時系列"
+        ],
+        "caution": "世帯平均のミクロ指数と総額のマクロ指数は推定対象が異なる。全国指標であり地域内差を直接表さない。遡及改定に注意。"
+      }
+    },
+    {
+      "id": "jp-household-consumption-expenditure-survey",
+      "title": "家計消費状況調査",
+      "category": "socioeconomic",
+      "publisher": "総務省統計局",
+      "provider": "総務省統計局",
+      "region": "Japan",
+      "spatial_coverage": "日本全国（地域別表の対象範囲は配布先で確認）",
+      "resolution": "世帯区分別等の公表集計",
+      "temporal_coverage": "月次・四半期・年次、最新支出集計2026年10月",
+      "format": "e-Stat統計表、Excel、PDF",
+      "access_status": "public",
+      "license": "政府統計の利用条件を確認",
+      "tags": [
+        "消費支出",
+        "家計",
+        "生活環境",
+        "ICT"
+      ],
+      "summary_ja": "ICT関連消費、購入頻度が少ない商品・サービス、ネット購入等の公開統計。",
+      "use_ja": "家計の生活経済環境の時間変化や地域健康研究の背景を把握。",
+      "access_url": "https://www.stat.go.jp/data/joukyou/12.html",
+      "source_id": "statjp",
+      "identifier": null,
+      "first_seen_at": "2026-12-12T09:10:09+09:00",
+      "last_verified_at": "2026-12-12T09:10:09+09:00",
+      "status": "active",
+      "ja": {
+        "title": "家計消費状況調査（高額支出・ICT関連消費の集計）",
+        "coverage": "日本全国（地域別表の対象範囲は配布先で確認）",
+        "resolution": "世帯区分別等の公表集計",
+        "period": "月次・四半期・年次、最新支出集計2026年10月",
+        "format": "e-Stat統計表、Excel、PDF",
+        "tags": [
+          "消費支出",
+          "家計",
+          "生活環境",
+          "ICT"
+        ],
+        "caution": "家計調査とは別の標本調査。2021年に調査項目が変更されており時系列比較に注意。地域表の粒度と対象世帯を確認する。"
+      }
     }
   ],
   "events": [
@@ -1467,6 +1719,130 @@
       "evidence_url": "https://dataspace.copernicus.eu/news/2026-12-10-copernicus-sentinel-5-precursor-s5p-upas-processor-v302-operational-switch",
       "observed_at": "2026-12-11T09:24:58+09:00",
       "mode": "live"
+    },
+    {
+      "id": "clms-wcd-europe-10m-v1--2026-12-09--access_update",
+      "dataset_id": "clms-wcd-europe-10m-v1",
+      "date": "2026-12-09",
+      "date_basis": "official_posting",
+      "type": "access_update",
+      "evidence_kind": "release_notes",
+      "title": "欧州水面出現日数を含むHR-WSI再処理アーカイブの提供",
+      "summary_ja": "12月9日、製品群の2016〜2025年再処理アーカイブがCDSEで利用可能と発表。個別仕様とコレクションIDを照合。初回公開日とは区別。",
+      "evidence_url": "https://dataspace.copernicus.eu/news/2026-12-9-product-update-water-snow-and-ice-portfolio",
+      "observed_at": "2026-12-12T09:10:09+09:00",
+      "mode": "live"
+    },
+    {
+      "id": "crisp-third-pole-precipitation--2026-12-01--research_publication",
+      "dataset_id": "crisp-third-pole-precipitation",
+      "date": "2026-12-01",
+      "date_basis": "paper_publication",
+      "type": "research_publication",
+      "evidence_kind": "research_paper",
+      "title": "CRISP長期降水量データ論文掲載",
+      "summary_ja": "12月1日掲載。原著のCode and data availabilityでデータDOIとNetCDF形式を確認。配布ページ直接取得不可。",
+      "evidence_url": "https://essd.copernicus.org/articles/18/9095/2026/",
+      "observed_at": "2026-12-12T09:10:09+09:00",
+      "mode": "live"
+    },
+    {
+      "id": "north-america-elm-land-properties-1km--2026-12-02--research_publication",
+      "dataset_id": "north-america-elm-land-properties-1km",
+      "date": "2026-12-02",
+      "date_basis": "paper_publication",
+      "type": "research_publication",
+      "evidence_kind": "research_paper",
+      "title": "北米1km地表面属性データ論文掲載",
+      "summary_ja": "12月2日掲載。原著PDFのData availabilityとORNLのデータ記録から同一DOIを確認。直接DOIページは取得不可。",
+      "evidence_url": "https://www.nature.com/articles/s41597-026-08861-1",
+      "observed_at": "2026-12-12T09:10:09+09:00",
+      "mode": "live",
+      "context_links": [
+        {
+          "label": "ORNL公式データ記録",
+          "url": "https://impact.ornl.gov/en/datasets/gridded-vegetation-and-land-unit-datasets-over-north-america-1-km/",
+          "kind": "catalog"
+        }
+      ]
+    },
+    {
+      "id": "north-america-elm-land-properties-1km--2026-07-19--new_dataset",
+      "dataset_id": "north-america-elm-land-properties-1km",
+      "date": "2026-07-19",
+      "date_basis": "official_release",
+      "type": "new_dataset",
+      "evidence_kind": "official_research_data",
+      "title": "北米1km地表面属性データの公開記録",
+      "summary_ja": "ORNLデータ記録のDate made availableは2026年7月19日。12月の論文掲載と区別し、今回の遡及確認として記録。",
+      "evidence_url": "https://impact.ornl.gov/en/datasets/gridded-vegetation-and-land-unit-datasets-over-north-america-1-km/",
+      "observed_at": "2026-12-12T09:10:09+09:00",
+      "mode": "live"
+    },
+    {
+      "id": "uk-ons-weekly-death-registrations--2026-12-09--data_update",
+      "dataset_id": "uk-ons-weekly-death-registrations",
+      "date": "2026-12-09",
+      "date_basis": "official_release",
+      "type": "data_update",
+      "evidence_kind": "official_statistics",
+      "title": "英国週次死亡登録統計 2026年11月27日終了週",
+      "summary_ja": "12月9日公表。公式データページと年別版・改定履歴の入口を確認。個票取得なし。",
+      "evidence_url": "https://www.ons.gov.uk/releases/deathsregisteredweeklyinenglandandwalesprovisionalweekending27november2026",
+      "observed_at": "2026-12-12T09:10:09+09:00",
+      "mode": "live"
+    },
+    {
+      "id": "jp-consumption-trend-index--2026-12-08--data_update",
+      "dataset_id": "jp-consumption-trend-index",
+      "date": "2026-12-08",
+      "date_basis": "official_posting",
+      "type": "data_update",
+      "evidence_kind": "official_statistics",
+      "title": "消費動向指数2026年10月分",
+      "summary_ja": "12月8日公表。2025年基準の公式結果ページとe-Stat統計表入口を確認。",
+      "evidence_url": "https://www.stat.go.jp/whatsnew/index.htm",
+      "observed_at": "2026-12-12T09:10:09+09:00",
+      "mode": "live"
+    },
+    {
+      "id": "jp-household-consumption-expenditure-survey--2026-12-08--data_update",
+      "dataset_id": "jp-household-consumption-expenditure-survey",
+      "date": "2026-12-08",
+      "date_basis": "official_posting",
+      "type": "data_update",
+      "evidence_kind": "official_statistics",
+      "title": "家計消費状況調査 支出関連項目2026年10月分",
+      "summary_ja": "12月8日に二人以上の世帯の月次結果が公表。統計表入口を確認。",
+      "evidence_url": "https://www.stat.go.jp/data/joukyou/12.html",
+      "observed_at": "2026-12-12T09:10:09+09:00",
+      "mode": "live"
+    },
+    {
+      "id": "ec-jp-census2025--2026-12-01--data_update",
+      "dataset_id": "ec-jp-census2025",
+      "date": "2026-12-01",
+      "date_basis": "official_posting",
+      "type": "data_update",
+      "evidence_kind": "official_statistics",
+      "title": "令和7年国勢調査 人口等基本集計に関する小地域集計公表",
+      "summary_ja": "人口・世帯・住居等の公開された集計結果が12月1日に公表。統計局の結果ページで確認。",
+      "evidence_url": "https://www.stat.go.jp/data/kokusei/2025/kekka.html",
+      "observed_at": "2026-12-12T09:10:09+09:00",
+      "mode": "live"
+    },
+    {
+      "id": "jp-real-estate-price-index--2026-12-11--data_update",
+      "dataset_id": "jp-real-estate-price-index",
+      "date": "2026-12-11",
+      "date_basis": "official_posting",
+      "type": "data_update",
+      "evidence_kind": "official_statistics",
+      "title": "不動産価格指数 住宅2026年8月・商業用2026年第2四半期",
+      "summary_ja": "国交省による12月11日公表。住宅・商業用不動産の価格指数の更新を確認。",
+      "evidence_url": "https://www.mlit.go.jp/report/press/tochi_fudousan_kensetsugyo05_hh_000001_00284.html",
+      "observed_at": "2026-12-12T09:10:09+09:00",
+      "mode": "live"
     }
   ],
   "sources": [
@@ -1483,6 +1859,21 @@
       ],
       "status": "checked",
       "last_checked_at": "2026-12-01T08:45:00+09:00"
+    },
+    {
+      "id": "uk-ons",
+      "name": "Office for National Statistics (ONS)",
+      "name_ja": "英国国家統計局",
+      "scope": "United Kingdom",
+      "url": "https://www.ons.gov.uk/releasecalendar",
+      "kind": "Official statistical releases",
+      "topics": [
+        "health",
+        "population",
+        "socioeconomic"
+      ],
+      "status": "checked",
+      "last_checked_at": "2026-12-12T09:10:09+09:00"
     }
   ],
   "runs": [
@@ -1579,6 +1970,39 @@
       "new_datasets": 8,
       "new_events": 10,
       "note_ja": "12/4〜12/11を検索し12/1〜2の未登録論文も遡及確認。地球観測・環境、社会人口、集計健康医療の3軸と15カテゴリーの登録件数確認。前回保留のCLMS全球土壌水分2製品のAPI個別仕様・IDを確認、HR-WSI再処理のうちFSCを追加。S5P品質修正の運用切替を確認。仙台・宮城の人口、統計局、国交省、厚労省、JAXA・国土地理院、OECDを探索。東北大学プレスリリース、GeoInformatics・Geospectも探索したが配布根拠未確認の候補は保留。ESSD・Scientific Dataの原著データDOIを確認、3件の直接DOI配布ページ取得不可（Scientific Data本文直接取得不可で原著検索取得内容で確認）。OECD公開版とData Explorer入口確認、JS表表示は未確認。GEE12/2既登録分は重複除外、その他候補は未確認で保留。原データ取得なし・全監視先網羅ではない。"
+    },
+    {
+      "id": "daily-2026-12-12",
+      "day": "2026-12-12",
+      "observed_at": "2026-12-12T09:10:09+09:00",
+      "mode": "live",
+      "status": "completed_partial",
+      "window_start": "2026-12-05",
+      "window_end": "2026-12-12",
+      "sources_checked": [
+        "cdse",
+        "clms",
+        "essd",
+        "estat",
+        "gee",
+        "geoinformatics",
+        "geospect",
+        "gsi",
+        "mhlw",
+        "miyagi",
+        "mlit",
+        "nasa",
+        "ncc-cancer-stat",
+        "scientific-data",
+        "sendai",
+        "statjp",
+        "uk-ons",
+        "who",
+        "zenodo"
+      ],
+      "new_datasets": 6,
+      "new_events": 9,
+      "note_ja": "12/5〜12/12を検索、12/1〜2及び7月の未登録資料を遡及確認。地球観測・環境、社会人口、集計健康医療の3軸と全15カテゴリーの登録件数を確認。CDSE再処理アーカイブから水面出現日数、ESSD降水量、Scientific Data北米土地被覆を追加。国内統計で国勢調査小地域集計、価格指数、CTI・家計消費状況を確認。宮城県・仙台市の人口結果は既登録／既更新の範囲、厚労省の直近定例結果は既登録。英国ONSの週次死亡集計と年別版を確認し監視先追加。GEE、NASA、国土地理院、東北大学研究発表、WHO、がん統計、専門ニュース等も探索。WHOファクトシートは新データ公開と未確認、NASA予告やその他候補は配布根拠不足で保留。論文2件のデータDOIは原著で確認したが直接配布ページ取得不可、北米データはORNL記録を確認。原データ取得なし、全情報源網羅ではない。"
     }
   ]
 }
