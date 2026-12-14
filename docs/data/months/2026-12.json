@@ -1525,6 +1525,226 @@
         ],
         "caution": "複数の資料を統合した推計値。旧版と推計方法が異なるため版間の直接比較は避ける。国別定義・不確実性を確認。"
       }
+    },
+    {
+      "id": "gee-lhscat",
+      "title": "LHScat:A global long-term, high-resolution satellite radar backscatter datasets",
+      "category": "imagery",
+      "publisher": "PKURELAB",
+      "provider": "PKURELAB",
+      "region": "Global",
+      "spatial_coverage": "世界の陸域",
+      "resolution": "約8.9 km",
+      "temporal_coverage": "1992年4月〜2021年8月（月次、GEE掲載期間）",
+      "format": "Google Earth Engine ImageCollection",
+      "access_status": "registration",
+      "license": "CC-BY-NC-4.0",
+      "tags": [
+        "マイクロ波",
+        "後方散乱",
+        "長期時系列",
+        "陸域",
+        "衛星観測"
+      ],
+      "summary_ja": "ERS、QSCAT、ASCATの衛星散乱計信号を統合した長期月次のCバンド相当のレーダー後方散乱データ。",
+      "use_ja": "陸域の水分・植生状態に関連する長期環境指標の候補として、気象や土地利用と組み合わせて地域比較に活用できる。",
+      "access_url": "https://developers.google.com/earth-engine/datasets/catalog/projects_ee-pkurelab_assets_LHScat",
+      "source_id": "gee",
+      "identifier": "projects/ee-pkurelab/assets/LHScat",
+      "first_seen_at": "2026-12-14T09:23:16+09:00",
+      "last_verified_at": "2026-12-14T09:23:16+09:00",
+      "status": "active",
+      "ja": {
+        "title": "LHScat：全球陸域の長期レーダー後方散乱（月次）",
+        "coverage": "世界の陸域",
+        "resolution": "約8.9 km",
+        "period": "1992年4月〜2021年8月（月次、GEE掲載期間）",
+        "format": "Google Earth Engine ImageCollection",
+        "tags": [
+          "マイクロ波",
+          "後方散乱",
+          "長期時系列",
+          "陸域",
+          "衛星観測"
+        ],
+        "caution": "複数センサーの統合・変換による値であり、観測条件や時期による差を確認。商用利用不可。GEE利用条件も確認。"
+      }
+    },
+    {
+      "id": "ornl-bioscape-foliar-v2",
+      "title": "Foliar Trait and Spectroscopy Data, Greater Cape Floristic Region, South Africa, V2",
+      "category": "ecology",
+      "publisher": "ORNL DAAC",
+      "provider": "Frye et al. / BioSCape",
+      "region": "South Africa",
+      "spatial_coverage": "南アフリカ・ケープ植物区系",
+      "resolution": "現地調査・分光測定単位（格子データではない）",
+      "temporal_coverage": "1966〜2014年、葉形質測定は2010〜2014年",
+      "format": "CSV",
+      "access_status": "registration",
+      "license": "NASA Earthdata Data Use Guidance（公開・制限なし、ダウンロードにはサインイン）",
+      "tags": [
+        "植物形質",
+        "分光反射",
+        "植生調査",
+        "生態系",
+        "南アフリカ"
+      ],
+      "summary_ja": "葉の化学・構造形質と可視近赤外分光測定、植生調査をまとめたデータ。配布版は2.1。",
+      "use_ja": "衛星・航空分光から推定した植生機能の検証や、地域の環境特性と生態系の比較に利用できる。",
+      "access_url": "https://daac.ornl.gov/cgi-bin/dsviewer.pl?ds_id=2528",
+      "source_id": "nasa",
+      "identifier": "10.3334/ORNLDAAC/2528",
+      "first_seen_at": "2026-12-14T09:23:16+09:00",
+      "last_verified_at": "2026-12-14T09:23:16+09:00",
+      "status": "active",
+      "ja": {
+        "title": "南アフリカ・ケープ植物区系の葉形質・分光データ V2",
+        "coverage": "南アフリカ・ケープ植物区系",
+        "resolution": "現地調査・分光測定単位（格子データではない）",
+        "period": "1966〜2014年、葉形質測定は2010〜2014年",
+        "format": "CSV",
+        "tags": [
+          "植物形質",
+          "分光反射",
+          "植生調査",
+          "生態系",
+          "南アフリカ"
+        ],
+        "caution": "観測点の分布・採取時期が均一ではなく、地域全体を代表する連続面ではない。"
+      }
+    },
+    {
+      "id": "jp-employment-service-stat",
+      "title": "一般職業紹介状況（職業安定業務統計）",
+      "category": "socioeconomic",
+      "publisher": "厚生労働省",
+      "provider": "厚生労働省",
+      "region": "Japan",
+      "spatial_coverage": "日本全国・都道府県",
+      "resolution": "全国・都道府県別などの公表集計",
+      "temporal_coverage": "月次（2026年10月分までの発表を確認）",
+      "format": "PDF統計表・e-Stat時系列表",
+      "access_status": "public",
+      "license": "要確認",
+      "tags": [
+        "求人倍率",
+        "雇用",
+        "労働市場",
+        "地域格差",
+        "都道府県"
+      ],
+      "summary_ja": "公共職業安定所での求人・求職・就職状況から、求人倍率等を月次で集計する統計。",
+      "use_ja": "地域の雇用環境を表す社会経済的な共変量として、集計健康指標との地域相関の検討に使える。",
+      "access_url": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00450222&tstat=000001020327",
+      "source_id": "mhlw",
+      "identifier": "00450222",
+      "first_seen_at": "2026-12-14T09:23:16+09:00",
+      "last_verified_at": "2026-12-14T09:23:16+09:00",
+      "status": "active",
+      "ja": {
+        "title": "一般職業紹介状況（求人・求職・就職）",
+        "coverage": "日本全国・都道府県",
+        "resolution": "全国・都道府県別などの公表集計",
+        "period": "月次（2026年10月分までの発表を確認）",
+        "format": "PDF統計表・e-Stat時系列表",
+        "tags": [
+          "求人倍率",
+          "雇用",
+          "労働市場",
+          "地域格差",
+          "都道府県"
+        ],
+        "caution": "ハローワークの取扱状況に基づく指標で、労働市場全体を直接測定したものではない。就業地別と受理地別を区別する。"
+      }
+    },
+    {
+      "id": "jp-building-renovation",
+      "title": "建築物リフォーム・リニューアル調査",
+      "category": "urban",
+      "publisher": "国土交通省",
+      "provider": "国土交通省",
+      "region": "Japan",
+      "spatial_coverage": "日本全国",
+      "resolution": "全国集計（詳細な地域別表の有無は配布先で確認）",
+      "temporal_coverage": "2008年度以降、2018年度以降は四半期公表",
+      "format": "Excel、PDF",
+      "access_status": "public",
+      "license": "要確認",
+      "tags": [
+        "住宅",
+        "建築",
+        "改修",
+        "建築ストック",
+        "住環境"
+      ],
+      "summary_ja": "建設業許可業者を対象に、住宅・非住宅のリフォーム等の工事受注動向を調べる公的統計。",
+      "use_ja": "住宅ストックや建築環境への投資動向を評価する背景指標として利用。地域分析には表の集計単位を確認する。",
+      "access_url": "https://www.mlit.go.jp/sogoseisaku/jouhouka/sosei_jouhouka_mn4_000002.html",
+      "source_id": "mlit",
+      "identifier": null,
+      "first_seen_at": "2026-12-14T09:23:16+09:00",
+      "last_verified_at": "2026-12-14T09:23:16+09:00",
+      "status": "active",
+      "ja": {
+        "title": "建築物リフォーム・リニューアル調査",
+        "coverage": "日本全国",
+        "resolution": "全国集計（詳細な地域別表の有無は配布先で確認）",
+        "period": "2008年度以降、2018年度以降は四半期公表",
+        "format": "Excel、PDF",
+        "tags": [
+          "住宅",
+          "建築",
+          "改修",
+          "建築ストック",
+          "住環境"
+        ],
+        "caution": "受注した工事の集計であり、居住者個人の住宅改修の有無や完成時期を直接示さない。"
+      }
+    },
+    {
+      "id": "jp-national-health-nutrition",
+      "title": "国民健康・栄養調査",
+      "category": "health",
+      "publisher": "厚生労働省",
+      "provider": "厚生労働省",
+      "region": "Japan",
+      "spatial_coverage": "日本全国",
+      "resolution": "全国の公表集計（地域別表の有無は配布先で確認）",
+      "temporal_coverage": "年次調査（2025年11月調査の結果概要を確認）",
+      "format": "PDF結果概要・報告書・統計表（年次別）",
+      "access_status": "public",
+      "license": "要確認",
+      "tags": [
+        "健康",
+        "栄養",
+        "生活習慣",
+        "睡眠",
+        "公的統計"
+      ],
+      "summary_ja": "国民の身体状況、栄養摂取や生活習慣を把握する年次調査。2025年調査はICT活用と休養・睡眠を重点に集計。",
+      "use_ja": "地域の健康指標を解釈する際の全国基準や、生活習慣に関する研究仮説の検討に利用できる。",
+      "access_url": "https://www.mhlw.go.jp/bunya/kenkou/kenkou_eiyou_chousa.html",
+      "source_id": "mhlw",
+      "identifier": null,
+      "first_seen_at": "2026-12-14T09:23:16+09:00",
+      "last_verified_at": "2026-12-14T09:23:16+09:00",
+      "status": "active",
+      "ja": {
+        "title": "国民健康・栄養調査（公開集計）",
+        "coverage": "日本全国",
+        "resolution": "全国の公表集計（地域別表の有無は配布先で確認）",
+        "period": "年次調査（2025年11月調査の結果概要を確認）",
+        "format": "PDF結果概要・報告書・統計表（年次別）",
+        "tags": [
+          "健康",
+          "栄養",
+          "生活習慣",
+          "睡眠",
+          "公的統計"
+        ],
+        "caution": "標本調査。集計区分や調査方法による比較可能性を確認する。公開集計のみ対象で個票は含まない。"
+      }
     }
   ],
   "events": [
@@ -2325,6 +2545,118 @@
       "evidence_url": "https://www.mhlw.go.jp/toukei/saikin/hw/iryosd/25/dl/12osirase.pdf",
       "observed_at": "2026-12-13T08:42:32+09:00",
       "mode": "live"
+    },
+    {
+      "id": "gee-lhscat--2026-12-10--catalog_added",
+      "dataset_id": "gee-lhscat",
+      "date": "2026-12-10",
+      "date_basis": "catalog_entry",
+      "type": "catalog_added",
+      "evidence_kind": "release_notes",
+      "title": "LHScatをGEEカタログに追加",
+      "summary_ja": "12月10日のカタログ追加を確認。元データの初回公開日ではない。",
+      "evidence_url": "https://developers.google.com/earth-engine/docs/data-catalog/release-notes",
+      "observed_at": "2026-12-14T09:23:16+09:00",
+      "mode": "live",
+      "context_links": [
+        {
+          "label": "LHScat個別カタログ",
+          "url": "https://developers.google.com/earth-engine/datasets/catalog/projects_ee-pkurelab_assets_LHScat",
+          "kind": "catalog"
+        }
+      ]
+    },
+    {
+      "id": "ornl-bioscape-foliar-v2--2026-09-17--new_version",
+      "dataset_id": "ornl-bioscape-foliar-v2",
+      "date": "2026-09-17",
+      "date_basis": "official_release",
+      "type": "new_version",
+      "evidence_kind": "official_research_data",
+      "title": "ケープ植物区系の葉形質・分光データ V2.1公開",
+      "summary_ja": "ORNL DAACがV2.1の公開日を9月17日と記載。CSV配布入口を確認。",
+      "evidence_url": "https://daac.ornl.gov/cgi-bin/dsviewer.pl?ds_id=2528",
+      "observed_at": "2026-12-14T09:23:16+09:00",
+      "mode": "live"
+    },
+    {
+      "id": "ornl-bioscape-foliar-v2--2026-12-10--research_publication",
+      "dataset_id": "ornl-bioscape-foliar-v2",
+      "date": "2026-12-10",
+      "date_basis": "paper_publication",
+      "type": "research_publication",
+      "evidence_kind": "research_paper",
+      "title": "ケープ植物区系の形質・分光データ論文掲載",
+      "summary_ja": "Scientific Dataのデータ論文が12月10日掲載。論文が引用するデータDOIの配布ページも確認した。データ公開日とは別。",
+      "evidence_url": "https://www.nature.com/articles/s41597-026-09008-y",
+      "observed_at": "2026-12-14T09:23:16+09:00",
+      "mode": "live",
+      "context_links": [
+        {
+          "label": "データ配布（ORNL DAAC）",
+          "url": "https://daac.ornl.gov/cgi-bin/dsviewer.pl?ds_id=2528",
+          "kind": "catalog"
+        }
+      ]
+    },
+    {
+      "id": "jp-employment-service-stat--2026-12-01--data_update",
+      "dataset_id": "jp-employment-service-stat",
+      "date": "2026-12-01",
+      "date_basis": "official_posting",
+      "type": "data_update",
+      "evidence_kind": "official_statistics",
+      "title": "2026年10月の一般職業紹介状況を公表",
+      "summary_ja": "都道府県別求人倍率を含む10月の集計を12月1日に公表。定例統計の更新。",
+      "evidence_url": "https://www.mhlw.go.jp/stf/newpage_77601.html",
+      "observed_at": "2026-12-14T09:23:16+09:00",
+      "mode": "live",
+      "context_links": [
+        {
+          "label": "e-Stat時系列表",
+          "url": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00450222&tstat=000001020327",
+          "kind": "catalog"
+        }
+      ]
+    },
+    {
+      "id": "jp-building-renovation--2026-12-10--data_update",
+      "dataset_id": "jp-building-renovation",
+      "date": "2026-12-10",
+      "date_basis": "official_posting",
+      "type": "data_update",
+      "evidence_kind": "official_statistics",
+      "title": "2026年度第2四半期の建築物改修工事受注統計を公表",
+      "summary_ja": "7〜9月の受注結果を公表。発表ページにExcel調査報告データとPDFを掲載。",
+      "evidence_url": "https://www.mlit.go.jp/report/press/joho04_hh_001407.html",
+      "observed_at": "2026-12-14T09:23:16+09:00",
+      "mode": "live"
+    },
+    {
+      "id": "jp-national-health-nutrition--2026-12-01--data_update",
+      "dataset_id": "jp-national-health-nutrition",
+      "date": "2026-12-01",
+      "date_basis": "official_posting",
+      "type": "data_update",
+      "evidence_kind": "official_statistics",
+      "title": "2025年国民健康・栄養調査の結果概要を公表",
+      "summary_ja": "2025年11月調査の結果概要を12月1日掲載。公表集計のみを登録し、詳細報告書の公開日とは区別する。",
+      "evidence_url": "https://www.mhlw.go.jp/stf/newpage_77460.html",
+      "observed_at": "2026-12-14T09:23:16+09:00",
+      "mode": "live"
+    },
+    {
+      "id": "jp-building-starts--2026-12-10--access_update",
+      "dataset_id": "jp-building-starts",
+      "date": "2026-12-10",
+      "date_basis": "official_posting",
+      "type": "access_update",
+      "evidence_kind": "official_statistics",
+      "title": "宮城県の住宅着工統計に10月分の県抽出表を掲載",
+      "summary_ja": "国の建築着工統計から宮城県分を抽出した14表・18表の月次配布入口を確認。国の11月30日付公表とは別の県掲載情報。",
+      "evidence_url": "https://www.pref.miyagi.jp/soshiki/kentaku/tyakkoushinsetukosuu.html",
+      "observed_at": "2026-12-14T09:23:16+09:00",
+      "mode": "live"
     }
   ],
   "sources": [
@@ -2514,6 +2846,34 @@
       "new_datasets": 8,
       "new_events": 10,
       "note_ja": "12/6〜12/13を検索し、10月・11月の未登録公式更新も遡及確認。地球観測・環境、社会人口、集計健康医療の3軸・15カテゴリーの件数を確認。GEE12/10追加からGEM-15、GEDI L2A/L2B、海洋製品、郡境界を個別仕様確認。ESSDのChinaTidalVSC原著のデータDOI・ライセンス確認、DOI先取得不可。国交省建設統計、WHO健康推計の10/2公開、医療施設・病院統計分母の11/10再計算を確認。宮城・仙台の人口統計は既登録の範囲。NASA MODIS v7段階提供の公式発表は確認したが個別製品の配布入口未確認につき保留。Scientific Data候補、東北大学の研究発表、GeoInformatics・Geospectのニュースも探索、配布根拠未確認や対象外の資料は登録しない。全監視先網羅ではなく原データ取得なし。"
+    },
+    {
+      "id": "daily-2026-12-14",
+      "day": "2026-12-14",
+      "observed_at": "2026-12-14T09:23:16+09:00",
+      "mode": "live",
+      "status": "completed_partial",
+      "window_start": "2026-12-07",
+      "window_end": "2026-12-14",
+      "sources_checked": [
+        "gee",
+        "miyagi",
+        "sendai",
+        "statjp",
+        "estat",
+        "mhlw",
+        "mlit",
+        "nasa",
+        "scientific-data",
+        "essd",
+        "who",
+        "uk-ons",
+        "geoinformatics",
+        "geospect"
+      ],
+      "new_datasets": 5,
+      "new_events": 7,
+      "note_ja": "12/7〜12/14を検索し、9/17および12/1の未登録公開も遡及確認。地球観測・環境、社会人口、集計健康医療の3軸と15カテゴリーの現行件数を確認。GEEの12/10追加からLHScatの仕様・ライセンスを確認。Scientific Dataの葉形質・分光論文とORNL DAACのデータDOIおよびV2.1公開日を別々に確認。官公庁の発表・統計入口から宮城の住宅着工県抽出表、国交省の建築改修、厚労省の職業紹介・健康栄養の公表集計を確認。宮城・仙台の人口統計、WHO・ONSの健康死亡統計は確認範囲では追加なし。ESSD、東北大学等の研究発表とGeoInformatics・Geospectも探索。NASA MODIS v7は個別配布先未確認、その他の候補も出典・配布根拠不足や対象外のものは保留。国交省の改修調査概要ページは検索結果で確認したが再取得時に本文を抽出できず、12/10発表ページで報告データの配布リンクを確認。全監視先の網羅ではなく、元データ取得なし。"
     }
   ]
 }

@@ -4,7 +4,7 @@
     "2026-11",
     "2026-12"
   ],
-  "updated_at": "2026-12-13T08:42:32+09:00",
+  "updated_at": "2026-12-14T09:23:16+09:00",
   "datasets": [
     {
       "id": "ait-global-no2",
@@ -359,6 +359,14 @@
       "access_url": "https://developers.google.com/earth-engine/datasets/catalog/LARSE_GEDI_GEDI02_B_003"
     },
     {
+      "id": "gee-lhscat",
+      "title": "LHScat:A global long-term, high-resolution satellite radar backscatter datasets",
+      "publisher": "PKURELAB",
+      "category": "imagery",
+      "identifier": "projects/ee-pkurelab/assets/LHScat",
+      "access_url": "https://developers.google.com/earth-engine/datasets/catalog/projects_ee-pkurelab_assets_LHScat"
+    },
+    {
       "id": "gems-ger",
       "title": "GEMS-GER benchmark groundwater levels",
       "publisher": "Marc Ohmer ほか",
@@ -703,6 +711,14 @@
       "access_url": "https://www.e-stat.go.jp/stat-search/files?layout=dataset&month=0&page=1&toukei=00450061&tstat=000001244376&year=20250"
     },
     {
+      "id": "jp-building-renovation",
+      "title": "建築物リフォーム・リニューアル調査",
+      "publisher": "国土交通省",
+      "category": "urban",
+      "identifier": null,
+      "access_url": "https://www.mlit.go.jp/sogoseisaku/jouhouka/sosei_jouhouka_mn4_000002.html"
+    },
+    {
       "id": "jp-building-starts",
       "title": "建築着工統計調査",
       "publisher": "国土交通省",
@@ -757,6 +773,14 @@
       "category": "health",
       "identifier": null,
       "access_url": "https://www.mhlw.go.jp/topics/medias/shika_iryou/2026/07/"
+    },
+    {
+      "id": "jp-employment-service-stat",
+      "title": "一般職業紹介状況（職業安定業務統計）",
+      "publisher": "厚生労働省",
+      "category": "socioeconomic",
+      "identifier": "00450222",
+      "access_url": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00450222&tstat=000001020327"
     },
     {
       "id": "jp-family-income-expenditure-monthly",
@@ -861,6 +885,14 @@
       "category": "vegetation",
       "identifier": "A45",
       "access_url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-A45-2024.html"
+    },
+    {
+      "id": "jp-national-health-nutrition",
+      "title": "国民健康・栄養調査",
+      "publisher": "厚生労働省",
+      "category": "health",
+      "identifier": null,
+      "access_url": "https://www.mhlw.go.jp/bunya/kenkou/kenkou_eiyou_chousa.html"
     },
     {
       "id": "jp-national-medical-expenditure",
@@ -1303,6 +1335,14 @@
       "access_url": "https://developers.google.com/earth-engine/datasets/catalog/OPERA_DSWX_L3_V1_S1"
     },
     {
+      "id": "ornl-bioscape-foliar-v2",
+      "title": "Foliar Trait and Spectroscopy Data, Greater Cape Floristic Region, South Africa, V2",
+      "publisher": "ORNL DAAC",
+      "category": "ecology",
+      "identifier": "10.3334/ORNLDAAC/2528",
+      "access_url": "https://daac.ornl.gov/cgi-bin/dsviewer.pl?ds_id=2528"
+    },
+    {
       "id": "overture-maps",
       "title": "Overture Maps — global open base maps",
       "publisher": "Overture Maps Foundation",
@@ -1712,6 +1752,7 @@
     "forest-disturbance-regimes--2026-08-18--research_publication",
     "gedi-l2a-vector-v3--2026-12-10--catalog_added",
     "gedi-l2b-vector-v3--2026-12-10--catalog_added",
+    "gee-lhscat--2026-12-10--catalog_added",
     "gems-ger--2026-01-05--research_publication",
     "geos-cf-ana-v2--2026-07-14--catalog_added",
     "german-small-lakes--2026-01-06--research_publication",
@@ -1773,7 +1814,9 @@
     "jaxa-gsmap-v9-operational--2026-11-17--catalog_added",
     "jp-admin-n03--2026-04-24--data_update",
     "jp-basic-living-2025--2026-07-15--data_update",
+    "jp-building-renovation--2026-12-10--data_update",
     "jp-building-starts--2026-11-30--data_update",
+    "jp-building-starts--2026-12-10--access_update",
     "jp-cancer-stat--2026-04-01--data_update",
     "jp-community-health--2026-03-17--data_update",
     "jp-construction-orders-survey--2026-12-10--data_update",
@@ -1781,6 +1824,7 @@
     "jp-consumer-price-index--2026-11-27--data_update",
     "jp-consumption-trend-index--2026-12-08--data_update",
     "jp-dental-medias--2026-11-27--data_update",
+    "jp-employment-service-stat--2026-12-01--data_update",
     "jp-family-income-expenditure-monthly--2026-12-08--data_update",
     "jp-flood-inundation-river--2026-10-16--data_update",
     "jp-household-consumption-expenditure-survey--2026-12-08--data_update",
@@ -1795,6 +1839,7 @@
     "jp-monthly-labour--2026-12-08--data_update",
     "jp-national-family-income-expenditure-2024--2026-10-30--data_update",
     "jp-national-forest--2026-05-22--data_update",
+    "jp-national-health-nutrition--2026-12-01--data_update",
     "jp-national-medical-expenditure--2026-10-30--data_update",
     "jp-ndb-opendata-11--2026-06-16--new_version",
     "jp-ndb-opendata-12-monthly--2026-10-06--new_version",
@@ -1864,6 +1909,8 @@
     "opera-dist-ann-hls--2026-09-09--catalog_added",
     "opera-dswx-hls--2026-02-24--catalog_added",
     "opera-dswx-s1--2026-02-24--catalog_added",
+    "ornl-bioscape-foliar-v2--2026-09-17--new_version",
+    "ornl-bioscape-foliar-v2--2026-12-10--research_publication",
     "overture-maps--2026-09-23--new_version",
     "overture-maps--2026-10-21--new_version",
     "overture-maps--2026-11-18--new_version",
@@ -1930,6 +1977,7 @@
     "daily-2026-12-11",
     "daily-2026-12-12",
     "daily-2026-12-13",
+    "daily-2026-12-14",
     "initialize-2026-11-26"
   ]
 }
