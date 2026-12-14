@@ -1745,6 +1745,270 @@
         ],
         "caution": "標本調査。集計区分や調査方法による比較可能性を確認する。公開集計のみ対象で個票は含まない。"
       }
+    },
+    {
+      "id": "miyagi-industrial-production-index",
+      "title": "宮城県鉱工業生産指数",
+      "category": "socioeconomic",
+      "publisher": "宮城県統計課",
+      "provider": "宮城県統計課",
+      "region": "Miyagi / Tohoku",
+      "spatial_coverage": "宮城県。月報に東北・全国の比較値を掲載",
+      "resolution": "県・業種別の集計",
+      "temporal_coverage": "月次・年次。公開月次時系列表は2018年以降。2026年9月分を確認",
+      "format": "Excel統計表・PDF月報",
+      "access_status": "public",
+      "license": "要確認",
+      "tags": [
+        "宮城県",
+        "鉱工業",
+        "経済活動",
+        "業種別",
+        "月次統計"
+      ],
+      "summary_ja": "宮城県の鉱工業生産を業種別の指数で示す公表統計。月報から統計表と長期時系列表を参照できる。",
+      "use_ja": "宮城県の環境・健康時系列を解析する際、県全体の経済活動の変動を表す補助指標として使える。",
+      "access_url": "https://www.pref.miyagi.jp/soshiki/toukei/iipnenpou.html",
+      "source_id": "miyagi",
+      "identifier": null,
+      "first_seen_at": "2026-12-15T08:49:23+09:00",
+      "last_verified_at": "2026-12-15T08:49:23+09:00",
+      "status": "active",
+      "ja": {
+        "title": "宮城県鉱工業生産指数（月報・年報）",
+        "coverage": "宮城県。月報に東北・全国の比較値を掲載",
+        "resolution": "県・業種別の集計",
+        "period": "月次・年次。公開月次時系列表は2018年以降。2026年9月分を確認",
+        "format": "Excel統計表・PDF月報",
+        "tags": [
+          "宮城県",
+          "鉱工業",
+          "経済活動",
+          "業種別",
+          "月次統計"
+        ],
+        "caution": "原指数と季節調整済指数を区別する。県内の市町村ごとの生産や排出量を表す指標ではない。"
+      }
+    },
+    {
+      "id": "jp-accommodation-travel-statistics",
+      "title": "宿泊旅行統計調査",
+      "category": "socioeconomic",
+      "publisher": "観光庁",
+      "provider": "観光庁",
+      "region": "Japan",
+      "spatial_coverage": "日本全国・都道府県",
+      "resolution": "全国・都道府県等の集計（速報段階・表による）",
+      "temporal_coverage": "月次。2026年9月第2次速報・10月第1次速報を確認",
+      "format": "Excel集計表・PDF資料",
+      "access_status": "public",
+      "license": "要確認",
+      "tags": [
+        "宿泊旅行",
+        "観光",
+        "都道府県",
+        "交流人口",
+        "月次統計"
+      ],
+      "summary_ja": "宿泊者数や客室稼働率の統計。都道府県別の集計は公表表の該当項目から参照できる。",
+      "use_ja": "観光地の季節的な滞在人口や医療需要の変動を検討する際に、宿泊活動を示す補助指標として使える。",
+      "access_url": "https://www.mlit.go.jp/kankocho/tokei_hakusyo/shukuhakutokei.html",
+      "source_id": "mlit",
+      "identifier": null,
+      "first_seen_at": "2026-12-15T08:49:23+09:00",
+      "last_verified_at": "2026-12-15T08:49:23+09:00",
+      "status": "active",
+      "ja": {
+        "title": "宿泊旅行統計調査（都道府県別宿泊者数・稼働率）",
+        "coverage": "日本全国・都道府県",
+        "resolution": "全国・都道府県等の集計（速報段階・表による）",
+        "period": "月次。2026年9月第2次速報・10月第1次速報を確認",
+        "format": "Excel集計表・PDF資料",
+        "tags": [
+          "宿泊旅行",
+          "観光",
+          "都道府県",
+          "交流人口",
+          "月次統計"
+        ],
+        "caution": "2026年1月分から抽出の層化基準を変更。前年同月比較や速報値の改定に注意し、日帰り客は別資料で補う。"
+      }
+    },
+    {
+      "id": "who-world-malaria-2026-annexes",
+      "title": "Annexes: World malaria report 2026",
+      "category": "health",
+      "publisher": "World Health Organization",
+      "provider": "World Health Organization",
+      "region": "Global",
+      "spatial_coverage": "世界・WHO地域・対象国および地域",
+      "resolution": "国・地域別の年次公表集計",
+      "temporal_coverage": "主な推計は2000〜2025年。指標によって異なる",
+      "format": "Excel付表、データ閲覧・CSV出力",
+      "access_status": "public",
+      "license": "要確認",
+      "tags": [
+        "マラリア",
+        "罹患",
+        "死亡",
+        "人口分母",
+        "国際比較"
+      ],
+      "summary_ja": "WHO報告書に対応する付表。国・地域ごとの報告件数、推計罹患・死亡、率の計算に用いる人口分母などを提供する。",
+      "use_ja": "国・広域地域単位で疾病負荷の時間変化を比較する際に、報告値と推計値を区別して参照できる。",
+      "access_url": "https://www.who.int/publications/m/item/annexes-world-malaria-report-2026",
+      "source_id": "who",
+      "identifier": null,
+      "first_seen_at": "2026-12-15T08:49:23+09:00",
+      "last_verified_at": "2026-12-15T08:49:23+09:00",
+      "status": "active",
+      "ja": {
+        "title": "WHO世界マラリア報告2026の国・地域別集計",
+        "coverage": "世界・WHO地域・対象国および地域",
+        "resolution": "国・地域別の年次公表集計",
+        "period": "主な推計は2000〜2025年。指標によって異なる",
+        "format": "Excel付表、データ閲覧・CSV出力",
+        "tags": [
+          "マラリア",
+          "罹患",
+          "死亡",
+          "人口分母",
+          "国際比較"
+        ],
+        "caution": "報告件数とWHO推計値を区別し、指標別の対象国、期間、推計の不確実性を確認する。"
+      }
+    },
+    {
+      "id": "nl-bodemdalingskaart-2026",
+      "title": "De Actuele Bodemdalingskaart van Nederland",
+      "category": "hazards",
+      "publisher": "SkyGeo",
+      "provider": "Netherlands Centre for Geodesy and Geo-Informatics (NCG) / TU Delft / SkyGeo",
+      "region": "Netherlands",
+      "spatial_coverage": "オランダ全域",
+      "resolution": "20 m × 20 mの集計セル",
+      "temporal_coverage": "2021年10月〜2026年7月（公開時点の観測範囲）",
+      "format": "公開ウェブ地図・変動時系列表示",
+      "access_status": "public_metadata",
+      "license": "公開閲覧は無料・登録不要。二次利用・一括配布条件は要確認",
+      "tags": [
+        "地盤沈下",
+        "衛星レーダー",
+        "地盤変動",
+        "不確実性",
+        "オランダ"
+      ],
+      "summary_ja": "衛星レーダーから推定した地盤・地表物の変位を、推定の不確実性とともに閲覧できる全国地図。",
+      "use_ja": "地盤変動と浸水リスクや生活インフラの分布を重ね、調査対象地域の選定を補助できる。",
+      "access_url": "https://bodemdalingskaart.nl/",
+      "source_id": "skygeo-bodemdalingskaart",
+      "identifier": null,
+      "first_seen_at": "2026-12-15T08:49:23+09:00",
+      "last_verified_at": "2026-12-15T08:49:23+09:00",
+      "status": "active",
+      "ja": {
+        "title": "オランダ全国地盤変動マップ（2026年版）",
+        "coverage": "オランダ全域",
+        "resolution": "20 m × 20 mの集計セル",
+        "period": "2021年10月〜2026年7月（公開時点の観測範囲）",
+        "format": "公開ウェブ地図・変動時系列表示",
+        "tags": [
+          "地盤沈下",
+          "衛星レーダー",
+          "地盤変動",
+          "不確実性",
+          "オランダ"
+        ],
+        "caution": "衛星が捉えた反射体の変動を集計した値。個別の建物の状態や変動原因を判定する用途には追加調査が必要。"
+      }
+    },
+    {
+      "id": "oreo-earthcare-ocean-dust",
+      "title": "The OREO EarthCARE-based product for dust and dust-Iron deposition over oceans",
+      "category": "air",
+      "publisher": "Proestakis et al.",
+      "provider": "Proestakis et al.",
+      "region": "Global",
+      "spatial_coverage": "南緯60度〜北緯60度の海域",
+      "resolution": "経度5度 × 緯度2度の格子・季節平均",
+      "temporal_coverage": "2024年9月〜2025年8月",
+      "format": "配布先で確認",
+      "access_status": "unknown",
+      "license": "要確認",
+      "tags": [
+        "鉱物ダスト",
+        "大気輸送",
+        "海洋沈着",
+        "EarthCARE",
+        "季節平均"
+      ],
+      "summary_ja": "EarthCAREのライダー観測とERA5などを用い、海面への鉱物ダストとダスト由来の鉄の沈着を季節別に推計した。",
+      "use_ja": "海洋・沿岸域の広域環境背景を比較する際に参照できる。健康研究では陸域濃度など別の曝露指標と併用する。",
+      "access_url": "https://doi.org/10.5281/zenodo.24444408",
+      "source_id": "essd",
+      "identifier": "10.5281/zenodo.24444408",
+      "first_seen_at": "2026-12-15T08:49:23+09:00",
+      "last_verified_at": "2026-12-15T08:49:23+09:00",
+      "status": "active",
+      "ja": {
+        "title": "OREO：EarthCAREに基づく海洋への鉱物ダスト・鉄沈着推計",
+        "coverage": "南緯60度〜北緯60度の海域",
+        "resolution": "経度5度 × 緯度2度の格子・季節平均",
+        "period": "2024年9月〜2025年8月",
+        "format": "配布先で確認",
+        "tags": [
+          "鉱物ダスト",
+          "大気輸送",
+          "海洋沈着",
+          "EarthCARE",
+          "季節平均"
+        ],
+        "caution": "衛星観測と再解析を組み合わせた海洋向け推計。査読前で、配布ページの直接確認と利用条件の確認は未了。"
+      }
+    },
+    {
+      "id": "italian-coast-bias-adjusted-wave-series",
+      "title": "A bias-adjusted wave dataset of reanalyses, hindcasts and climate projections along the Italian coast",
+      "category": "water",
+      "publisher": "Codato et al.",
+      "provider": "Codato et al.",
+      "region": "Italy",
+      "spatial_coverage": "イタリア沿岸の波浪ブイ15地点",
+      "resolution": "ブイ地点に対応した点時系列",
+      "temporal_coverage": "再解析・過去再現・将来予測で異なる。詳細は配布先で確認",
+      "format": "ZIP内の地点別テキスト時系列",
+      "access_status": "unknown",
+      "license": "要確認",
+      "tags": [
+        "波浪",
+        "沿岸災害",
+        "再解析",
+        "将来予測",
+        "バイアス補正"
+      ],
+      "summary_ja": "沿岸ブイ観測を基準に複数の波浪モデル系列を補正し、補正前後の地点別モデル時系列をまとめた。",
+      "use_ja": "沿岸集落の海況や暴浪リスクを比較する際に、観測地点に対応する環境指標の候補となる。",
+      "access_url": "https://doi.org/10.5281/zenodo.17854569",
+      "source_id": "scientific-data",
+      "identifier": "10.5281/zenodo.17854569",
+      "first_seen_at": "2026-12-15T08:49:23+09:00",
+      "last_verified_at": "2026-12-15T08:49:23+09:00",
+      "status": "active",
+      "ja": {
+        "title": "イタリア沿岸15地点のバイアス補正波浪時系列",
+        "coverage": "イタリア沿岸の波浪ブイ15地点",
+        "resolution": "ブイ地点に対応した点時系列",
+        "period": "再解析・過去再現・将来予測で異なる。詳細は配布先で確認",
+        "format": "ZIP内の地点別テキスト時系列",
+        "tags": [
+          "波浪",
+          "沿岸災害",
+          "再解析",
+          "将来予測",
+          "バイアス補正"
+        ],
+        "caution": "地点別のモデル時系列。気候シナリオ・補正法・対象期間を区別する。配布ページの直接確認と利用条件の確認は未了。"
+      }
     }
   ],
   "events": [
@@ -2657,6 +2921,110 @@
       "evidence_url": "https://www.pref.miyagi.jp/soshiki/kentaku/tyakkoushinsetukosuu.html",
       "observed_at": "2026-12-14T09:23:16+09:00",
       "mode": "live"
+    },
+    {
+      "id": "miyagi-industrial-production-index--2026-11-30--data_update",
+      "dataset_id": "miyagi-industrial-production-index",
+      "date": "2026-11-30",
+      "type": "data_update",
+      "date_basis": "official_posting",
+      "evidence_kind": "official_statistics",
+      "title": "宮城県鉱工業生産指数の2026年9月分を掲載",
+      "summary_ja": "県の公表ページに9月分の月報、Excel統計表と時系列表を掲載。日付は県ウェブページの掲載日。",
+      "evidence_url": "https://www.pref.miyagi.jp/soshiki/toukei/iipnenpou.html",
+      "observed_at": "2026-12-15T08:49:23+09:00",
+      "mode": "live"
+    },
+    {
+      "id": "jp-accommodation-travel-statistics--2026-11-30--data_update",
+      "dataset_id": "jp-accommodation-travel-statistics",
+      "date": "2026-11-30",
+      "type": "data_update",
+      "date_basis": "official_posting",
+      "evidence_kind": "official_statistics",
+      "title": "宿泊旅行統計の2026年9月第2次速報・10月第1次速報を公表",
+      "summary_ja": "観光庁が両月の速報値を公表。集計表の配布入口を公式調査ページで確認した。",
+      "evidence_url": "https://www.mlit.go.jp/kankocho/news02_00107.html",
+      "observed_at": "2026-12-15T08:49:23+09:00",
+      "mode": "live",
+      "context_links": [
+        {
+          "label": "宿泊旅行統計調査の集計表",
+          "url": "https://www.mlit.go.jp/kankocho/tokei_hakusyo/shukuhakutokei.html",
+          "kind": "catalog"
+        }
+      ]
+    },
+    {
+      "id": "who-world-malaria-2026-annexes--2026-12-09--new_version",
+      "dataset_id": "who-world-malaria-2026-annexes",
+      "date": "2026-12-09",
+      "type": "new_version",
+      "date_basis": "official_release",
+      "evidence_kind": "official_statistics",
+      "title": "WHOが世界マラリア報告2026の統計付表を公開",
+      "summary_ja": "12月9日付のExcel付表と対応するデータ閲覧入口を確認した。",
+      "evidence_url": "https://www.who.int/publications/m/item/annexes-world-malaria-report-2026",
+      "observed_at": "2026-12-15T08:49:23+09:00",
+      "mode": "live",
+      "context_links": [
+        {
+          "label": "WHOデータエクスプローラー",
+          "url": "https://www.who.int/teams/global-malaria-programme/world-malaria-report-data-explorer",
+          "kind": "catalog"
+        }
+      ]
+    },
+    {
+      "id": "nl-bodemdalingskaart-2026--2026-11-19--new_version",
+      "dataset_id": "nl-bodemdalingskaart-2026",
+      "date": "2026-11-19",
+      "type": "new_version",
+      "date_basis": "official_release",
+      "evidence_kind": "press_release",
+      "title": "オランダ全国地盤変動マップの新版を公開",
+      "summary_ja": "開発元による11月19日の公開記録を確認。12月13日付専門報道は関連情報として記載した。",
+      "evidence_url": "https://es.skygeo.com/blog/new-bodemdalingskaart-live",
+      "observed_at": "2026-12-15T08:49:23+09:00",
+      "mode": "live",
+      "context_links": [
+        {
+          "label": "地図・閲覧入口",
+          "url": "https://bodemdalingskaart.nl/",
+          "kind": "catalog"
+        },
+        {
+          "label": "GeoInformaticsによる12月13日の報道",
+          "url": "https://www.geoinformatics.com/new-dutch-subsidence-map-shows-ground-movement-for-the-whole-country-at-20-metre-resolution/",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "id": "oreo-earthcare-ocean-dust--2026-12-14--research_publication",
+      "dataset_id": "oreo-earthcare-ocean-dust",
+      "date": "2026-12-14",
+      "type": "research_publication",
+      "date_basis": "paper_publication",
+      "evidence_kind": "research_paper",
+      "title": "OREOのデータ記述プレプリントを公開",
+      "summary_ja": "ESSDの公開査読用プレプリントにデータDOIが明記されている。配布ページの直接閲覧は未確認で、イベント日はプレプリントの公開日。",
+      "evidence_url": "https://essd.copernicus.org/preprints/essd-2026-982/",
+      "observed_at": "2026-12-15T08:49:23+09:00",
+      "mode": "live"
+    },
+    {
+      "id": "italian-coast-bias-adjusted-wave-series--2026-12-14--research_publication",
+      "dataset_id": "italian-coast-bias-adjusted-wave-series",
+      "date": "2026-12-14",
+      "type": "research_publication",
+      "date_basis": "paper_publication",
+      "evidence_kind": "research_paper",
+      "title": "イタリア沿岸波浪時系列のデータ論文掲載",
+      "summary_ja": "Scientific Dataの先行公開版のData RecordsがデータDOIと配布形式を明記。配布ページの直接閲覧は未確認。",
+      "evidence_url": "https://www.nature.com/articles/s41597-026-09045-7",
+      "observed_at": "2026-12-15T08:49:23+09:00",
+      "mode": "live"
     }
   ],
   "sources": [
@@ -2688,6 +3056,21 @@
       ],
       "status": "checked",
       "last_checked_at": "2026-12-12T09:10:09+09:00"
+    },
+    {
+      "id": "skygeo-bodemdalingskaart",
+      "name": "Bodemdalingskaart Nederland (NCG / SkyGeo)",
+      "name_ja": "オランダ全国地盤変動マップ（NCG・SkyGeo）",
+      "scope": "Netherlands",
+      "url": "https://bodemdalingskaart.nl/",
+      "kind": "Official dataset and viewer",
+      "topics": [
+        "terrain",
+        "hazards",
+        "imagery"
+      ],
+      "status": "checked",
+      "last_checked_at": "2026-12-15T08:49:23+09:00"
     }
   ],
   "runs": [
@@ -2874,6 +3257,37 @@
       "new_datasets": 5,
       "new_events": 7,
       "note_ja": "12/7〜12/14を検索し、9/17および12/1の未登録公開も遡及確認。地球観測・環境、社会人口、集計健康医療の3軸と15カテゴリーの現行件数を確認。GEEの12/10追加からLHScatの仕様・ライセンスを確認。Scientific Dataの葉形質・分光論文とORNL DAACのデータDOIおよびV2.1公開日を別々に確認。官公庁の発表・統計入口から宮城の住宅着工県抽出表、国交省の建築改修、厚労省の職業紹介・健康栄養の公表集計を確認。宮城・仙台の人口統計、WHO・ONSの健康死亡統計は確認範囲では追加なし。ESSD、東北大学等の研究発表とGeoInformatics・Geospectも探索。NASA MODIS v7は個別配布先未確認、その他の候補も出典・配布根拠不足や対象外のものは保留。国交省の改修調査概要ページは検索結果で確認したが再取得時に本文を抽出できず、12/10発表ページで報告データの配布リンクを確認。全監視先の網羅ではなく、元データ取得なし。"
+    },
+    {
+      "id": "daily-2026-12-15",
+      "day": "2026-12-15",
+      "observed_at": "2026-12-15T08:49:23+09:00",
+      "mode": "live",
+      "status": "completed_partial",
+      "window_start": "2026-12-08",
+      "window_end": "2026-12-15",
+      "sources_checked": [
+        "clms",
+        "datacite",
+        "essd",
+        "gee",
+        "geoinformatics",
+        "geospect",
+        "mhlw",
+        "miyagi",
+        "mlit",
+        "nasa",
+        "scientific-data",
+        "sendai",
+        "skygeo-bodemdalingskaart",
+        "statjp",
+        "uk-ons",
+        "who",
+        "zenodo"
+      ],
+      "new_datasets": 6,
+      "new_events": 6,
+      "note_ja": "12/8〜12/15を重点検索し、11月の未登録情報も遡及確認。地球観測・環境、社会・人口、集計健康・医療の3軸と現行15カテゴリーの登録件数を確認。GEE、CLMS、NASAのカタログ・公表情報、宮城県・仙台市・統計局・観光庁・厚労省・WHO・英国ONSの公表資料、Scientific Data・ESSD、東北大学のプレスリリース、GeoInformatics・Geospect、Zenodo・DataCiteを探索。宮城・仙台の人口統計と厚労省・ONSの直近定例更新は既登録分を除外。オランダ地盤変動は専門報道から公式閲覧入口と開発元の公開日を確認し、報道日は別扱い。OREOとイタリア沿岸波浪のデータDOIはプレプリント・原著で確認したが、Zenodo・DataCiteの個別参照を取得できず、元データの公開日・利用条件は未確認。NASA MODIS v7は個別配布先の確認が未了で保留。原データ取得なし。"
     }
   ]
 }

@@ -4,7 +4,7 @@
     "2026-11",
     "2026-12"
   ],
-  "updated_at": "2026-12-14T09:23:16+09:00",
+  "updated_at": "2026-12-15T08:49:23+09:00",
   "datasets": [
     {
       "id": "ait-global-no2",
@@ -623,6 +623,14 @@
       "access_url": "https://doi.org/10.5281/zenodo.17860507"
     },
     {
+      "id": "italian-coast-bias-adjusted-wave-series",
+      "title": "A bias-adjusted wave dataset of reanalyses, hindcasts and climate projections along the Italian coast",
+      "publisher": "Codato et al.",
+      "category": "water",
+      "identifier": "10.5281/zenodo.17854569",
+      "access_url": "https://doi.org/10.5281/zenodo.17854569"
+    },
+    {
       "id": "japan-hospital-report",
       "title": "病院報告（Hospital report）",
       "publisher": "厚生労働省",
@@ -693,6 +701,14 @@
       "category": "climate",
       "identifier": "JAXA/GPM_L3/GSMaP/v9/operational",
       "access_url": "https://developers.google.com/earth-engine/datasets/catalog/JAXA_GPM_L3_GSMaP_v9_operational"
+    },
+    {
+      "id": "jp-accommodation-travel-statistics",
+      "title": "宿泊旅行統計調査",
+      "publisher": "観光庁",
+      "category": "socioeconomic",
+      "identifier": null,
+      "access_url": "https://www.mlit.go.jp/kankocho/tokei_hakusyo/shukuhakutokei.html"
     },
     {
       "id": "jp-admin-n03",
@@ -1103,6 +1119,14 @@
       "access_url": "https://www.pref.miyagi.jp/soshiki/toukei/keiki.html"
     },
     {
+      "id": "miyagi-industrial-production-index",
+      "title": "宮城県鉱工業生産指数",
+      "publisher": "宮城県統計課",
+      "category": "socioeconomic",
+      "identifier": null,
+      "access_url": "https://www.pref.miyagi.jp/soshiki/toukei/iipnenpou.html"
+    },
+    {
       "id": "miyagi-pop-estimate",
       "title": "宮城県推計人口（月報）",
       "publisher": "宮城県統計課",
@@ -1197,6 +1221,14 @@
       "category": "imagery",
       "identifier": null,
       "access_url": "https://pi-sarx3.nict.go.jp/"
+    },
+    {
+      "id": "nl-bodemdalingskaart-2026",
+      "title": "De Actuele Bodemdalingskaart van Nederland",
+      "publisher": "SkyGeo",
+      "category": "hazards",
+      "identifier": null,
+      "access_url": "https://bodemdalingskaart.nl/"
     },
     {
       "id": "noaa-viirs-aod-v3",
@@ -1333,6 +1365,14 @@
       "category": "water",
       "identifier": "OPERA/DSWX/L3_V1/S1",
       "access_url": "https://developers.google.com/earth-engine/datasets/catalog/OPERA_DSWX_L3_V1_S1"
+    },
+    {
+      "id": "oreo-earthcare-ocean-dust",
+      "title": "The OREO EarthCARE-based product for dust and dust-Iron deposition over oceans",
+      "publisher": "Proestakis et al.",
+      "category": "air",
+      "identifier": "10.5281/zenodo.24444408",
+      "access_url": "https://doi.org/10.5281/zenodo.24444408"
     },
     {
       "id": "ornl-bioscape-foliar-v2",
@@ -1679,6 +1719,14 @@
       "access_url": "https://data.who.int/"
     },
     {
+      "id": "who-world-malaria-2026-annexes",
+      "title": "Annexes: World malaria report 2026",
+      "publisher": "World Health Organization",
+      "category": "health",
+      "identifier": null,
+      "access_url": "https://www.who.int/publications/m/item/annexes-world-malaria-report-2026"
+    },
+    {
       "id": "worldpop-r2025a-100m",
       "title": "WorldPop Global Project Population Data (R2025A): Estimated Residential Population",
       "publisher": "WorldPop",
@@ -1789,6 +1837,7 @@
     "imd-daily-rainfall-025--2026-12-02--catalog_added",
     "indicators-climate-2025--2026-06-11--research_publication",
     "israd-v2--2026-08-10--research_publication",
+    "italian-coast-bias-adjusted-wave-series--2026-12-14--research_publication",
     "japan-hospital-report--2026-11-06--data_update",
     "japan-hospital-report--2026-11-10--correction",
     "japan-hospital-report--2026-12-08--data_update",
@@ -1812,6 +1861,7 @@
     "japan-vital-monthly--2026-11-04--data_update",
     "japan-vital-monthly--2026-12-04--data_update",
     "jaxa-gsmap-v9-operational--2026-11-17--catalog_added",
+    "jp-accommodation-travel-statistics--2026-11-30--data_update",
     "jp-admin-n03--2026-04-24--data_update",
     "jp-basic-living-2025--2026-07-15--data_update",
     "jp-building-renovation--2026-12-10--data_update",
@@ -1877,6 +1927,7 @@
     "miyagi-economic-monthly--2026-09-30--data_update",
     "miyagi-economic-monthly--2026-11-02--data_update",
     "miyagi-economic-monthly--2026-11-30--data_update",
+    "miyagi-industrial-production-index--2026-11-30--data_update",
     "miyagi-pop-estimate--2026-10-30--data_update",
     "miyagi-pop-estimate--2026-11-30--data_update",
     "miyagi-resident-register--2026-10-30--data_update",
@@ -1891,6 +1942,7 @@
     "nasa-viirs-vj221a1n-v2--2026-11-04--catalog_added",
     "nh-ft-kgml--2026-11-30--research_publication",
     "nict-pisar-x3--2026-09-03--access_update",
+    "nl-bodemdalingskaart-2026--2026-11-19--new_version",
     "noaa-viirs-aod-v3--2026-06-09--catalog_added",
     "north-america-elm-land-properties-1km--2026-07-19--new_dataset",
     "north-america-elm-land-properties-1km--2026-12-02--research_publication",
@@ -1909,6 +1961,7 @@
     "opera-dist-ann-hls--2026-09-09--catalog_added",
     "opera-dswx-hls--2026-02-24--catalog_added",
     "opera-dswx-s1--2026-02-24--catalog_added",
+    "oreo-earthcare-ocean-dust--2026-12-14--research_publication",
     "ornl-bioscape-foliar-v2--2026-09-17--new_version",
     "ornl-bioscape-foliar-v2--2026-12-10--research_publication",
     "overture-maps--2026-09-23--new_version",
@@ -1959,6 +2012,7 @@
     "wb-wdi--2026-10-08--data_update",
     "who-global-health-estimates-2023--2026-10-02--data_update",
     "who-world-health-2026--2026-05-13--research_announcement",
+    "who-world-malaria-2026-annexes--2026-12-09--new_version",
     "worldpop-r2025a-100m--2026-10-27--catalog_added",
     "worldpop-r2025a-100m--2026-11-27--access_update",
     "wri-drivers-forest-loss--2026-05-12--catalog_added",
@@ -1978,6 +2032,7 @@
     "daily-2026-12-12",
     "daily-2026-12-13",
     "daily-2026-12-14",
+    "daily-2026-12-15",
     "initialize-2026-11-26"
   ]
 }
