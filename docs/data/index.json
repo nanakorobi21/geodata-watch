@@ -4,7 +4,7 @@
     "2026-11",
     "2026-12"
   ],
-  "updated_at": "2026-12-15T08:49:23+09:00",
+  "updated_at": "2026-12-16T09:21:09+09:00",
   "datasets": [
     {
       "id": "ait-global-no2",
@@ -333,6 +333,14 @@
       "category": "vegetation",
       "identifier": "10.17617/3.EF4QGR",
       "access_url": "https://doi.org/10.17617/3.EF4QGR"
+    },
+    {
+      "id": "fr-little-ice-age-glacier-inventory",
+      "title": "A glacier inventory for the last Little Ice Age maximum in mainland France",
+      "publisher": "Mourey et al.",
+      "category": "water",
+      "identifier": "10.6084/m9.figshare.31249708",
+      "access_url": "https://doi.org/10.6084/m9.figshare.31249708"
     },
     {
       "id": "gedi-grid-6km",
@@ -1031,6 +1039,14 @@
       "access_url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-S12-2024.html"
     },
     {
+      "id": "jp-survey-research-development",
+      "title": "科学技術研究調査",
+      "publisher": "総務省統計局",
+      "category": "socioeconomic",
+      "identifier": null,
+      "access_url": "https://www.stat.go.jp/data/kagaku/kekka/"
+    },
+    {
       "id": "jp-vital-stat-final",
       "title": "人口動態統計（年報・確定数）",
       "publisher": "厚生労働省",
@@ -1045,6 +1061,14 @@
       "category": "socioeconomic",
       "identifier": null,
       "access_url": "https://www.e-stat.go.jp/stat-search/files?cycle=0&tclass=000001229518"
+    },
+    {
+      "id": "jp-wintering-waterfowl-survey",
+      "title": "ガンカモ類の生息調査",
+      "publisher": "環境省 生物多様性センター",
+      "category": "ecology",
+      "identifier": null,
+      "access_url": "https://www.biodic.go.jp/gankamo/gankamo_top.html"
     },
     {
       "id": "jrc-forest-types-2020-v2",
@@ -1109,6 +1133,14 @@
       "category": "health",
       "identifier": "projects/malariaatlasproject/assets/accessibility/accessibility_to_healthcare/2019",
       "access_url": "https://developers.google.com/earth-engine/datasets/catalog/projects_malariaatlasproject_assets_accessibility_accessibility_to_healthcare_2019"
+    },
+    {
+      "id": "miyagi-bed-function-report",
+      "title": "病床機能報告（宮城県）",
+      "publisher": "宮城県",
+      "category": "health",
+      "identifier": null,
+      "access_url": "https://www.pref.miyagi.jp/site/byoushoukinou/index.html"
     },
     {
       "id": "miyagi-economic-monthly",
@@ -1591,6 +1623,14 @@
       "access_url": "https://developers.google.com/earth-engine/datasets/catalog/TOMS_MERGED_V4"
     },
     {
+      "id": "tplakes-multivariable",
+      "title": "TPLakes: A comprehensive multi-variable lake dataset for the Tibetan Plateau",
+      "publisher": "Chen et al.",
+      "category": "water",
+      "identifier": "10.6084/m9.figshare.32995547",
+      "access_url": "https://doi.org/10.6084/m9.figshare.32995547"
+    },
+    {
       "id": "tsukuba-roadkill",
       "title": "Tsukuba roadkill database (11-year citizen reports)",
       "publisher": "Shoma Jingu et al.",
@@ -1637,6 +1677,14 @@
       "category": "administrative",
       "identifier": "TIGER/2026/Counties",
       "access_url": "https://developers.google.com/earth-engine/datasets/catalog/TIGER_2026_Counties"
+    },
+    {
+      "id": "us-tiger-states-2026",
+      "title": "TIGER: US Census States 2026",
+      "publisher": "United States Census Bureau",
+      "category": "administrative",
+      "identifier": "TIGER/2026/States",
+      "access_url": "https://developers.google.com/earth-engine/datasets/catalog/TIGER_2026_States"
     },
     {
       "id": "usda-solus100",
@@ -1798,6 +1846,7 @@
     "european-forest-types-grid--2026-09-04--research_publication",
     "fao-gaul-2025-l2--2026-09-23--catalog_added",
     "forest-disturbance-regimes--2026-08-18--research_publication",
+    "fr-little-ice-age-glacier-inventory--2026-12-14--research_publication",
     "gedi-l2a-vector-v3--2026-12-10--catalog_added",
     "gedi-l2b-vector-v3--2026-12-10--catalog_added",
     "gee-lhscat--2026-12-10--catalog_added",
@@ -1913,9 +1962,11 @@
     "jp-retail-prices--2026-11-27--data_update",
     "jp-road-n13--2026-04-01--data_update",
     "jp-station-passengers--2026-04-24--data_update",
+    "jp-survey-research-development--2026-12-15--data_update",
     "jp-vital-stat-final--2026-09-30--data_update",
     "jp-vital-stat-final--2026-11-27--data_update",
     "jp-wage-pref--2026-03-24--data_update",
+    "jp-wintering-waterfowl-survey--2026-10-19--data_update",
     "jrc-forest-types-2020-v2--2026-11-17--catalog_added",
     "jrc-forest2020-v4--2026-10-13--catalog_added",
     "kr-tidal-flat-sediments-v11--2026-12-08--research_publication",
@@ -1924,6 +1975,7 @@
     "lst-gapless-daily-1km--2026-09-04--research_publication",
     "map-access-city--2026-02-03--catalog_added",
     "map-access-health--2026-02-03--catalog_added",
+    "miyagi-bed-function-report--2026-04-20--data_update",
     "miyagi-economic-monthly--2026-09-30--data_update",
     "miyagi-economic-monthly--2026-11-02--data_update",
     "miyagi-economic-monthly--2026-11-30--data_update",
@@ -1996,12 +2048,14 @@
     "tnc-human-modification-90m--2026-06-02--catalog_added",
     "tohoku-agricultural-census-dashboard--2026-11-30--access_update",
     "toms-omi-ozone-v4--2026-08-01--catalog_added",
+    "tplakes-multivariable--2026-12-15--research_publication",
     "tsukuba-roadkill--2026-10-05--research_announcement",
     "twstore--2026-03-09--research_publication",
     "uk-ons-weekly-death-registrations--2026-12-09--data_update",
     "us-agricultural-liming--2026-11-24--research_publication",
     "us-census-idb--2026-11-05--data_update",
     "us-tiger-counties-2026--2026-12-10--catalog_added",
+    "us-tiger-states-2026--2026-12-10--catalog_added",
     "usda-solus100--2026-03-31--catalog_added",
     "usfs-tcc-v2025-6--2026-06-16--catalog_added",
     "viirs-albedo-1km--2026-08-25--catalog_added",
@@ -2033,6 +2087,7 @@
     "daily-2026-12-13",
     "daily-2026-12-14",
     "daily-2026-12-15",
+    "daily-2026-12-16",
     "initialize-2026-11-26"
   ]
 }

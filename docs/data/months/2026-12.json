@@ -2009,6 +2009,270 @@
         ],
         "caution": "地点別のモデル時系列。気候シナリオ・補正法・対象期間を区別する。配布ページの直接確認と利用条件の確認は未了。"
       }
+    },
+    {
+      "id": "miyagi-bed-function-report",
+      "title": "病床機能報告（宮城県）",
+      "category": "health",
+      "publisher": "宮城県",
+      "provider": "宮城県",
+      "region": "Miyagi / Tohoku",
+      "spatial_coverage": "宮城県全体・県内二次医療圏",
+      "resolution": "県・二次医療圏別の公表集計",
+      "temporal_coverage": "年次。令和7年度は2025年10〜11月に報告。2026年の機能予定も別表で掲載",
+      "format": "公開ウェブ統計表",
+      "access_status": "public",
+      "license": "要確認",
+      "tags": [
+        "宮城県",
+        "病床",
+        "二次医療圏",
+        "医療提供体制",
+        "医療アクセス"
+      ],
+      "summary_ja": "高度急性期、急性期、回復期、慢性期等の病床数を二次医療圏別に集計。令和7年度の公表表を確認した。",
+      "use_ja": "人口や交通アクセスの指標と医療圏単位で結合し、入院医療資源の地域差を記述できる。",
+      "access_url": "https://www.pref.miyagi.jp/site/byoushoukinou/index.html",
+      "source_id": "miyagi",
+      "identifier": null,
+      "first_seen_at": "2026-12-16T09:21:09+09:00",
+      "last_verified_at": "2026-12-16T09:21:09+09:00",
+      "status": "active",
+      "ja": {
+        "title": "宮城県の病床機能報告（二次医療圏別集計）",
+        "coverage": "宮城県全体・県内二次医療圏",
+        "resolution": "県・二次医療圏別の公表集計",
+        "period": "年次。令和7年度は2025年10〜11月に報告。2026年の機能予定も別表で掲載",
+        "format": "公開ウェブ統計表",
+        "tags": [
+          "宮城県",
+          "病床",
+          "二次医療圏",
+          "医療提供体制",
+          "医療アクセス"
+        ],
+        "caution": "医療機関が選択した病床機能による報告。現状値と将来予定を区別して利用する。"
+      }
+    },
+    {
+      "id": "jp-survey-research-development",
+      "title": "科学技術研究調査",
+      "category": "socioeconomic",
+      "publisher": "総務省統計局",
+      "provider": "総務省統計局",
+      "region": "Japan",
+      "spatial_coverage": "日本全国。一部の公営施設集計は都道府県別",
+      "resolution": "全国・組織種別、対象表では都道府県別",
+      "temporal_coverage": "年次。2026年調査結果を確認",
+      "format": "Excel、e-Stat閲覧用データベース、PDF概要",
+      "access_status": "public",
+      "license": "要確認",
+      "tags": [
+        "研究費",
+        "研究人材",
+        "都道府県",
+        "公営施設",
+        "年次統計"
+      ],
+      "summary_ja": "企業、非営利団体・公的機関、大学等の研究従業者数と研究費を集計。公営施設については都道府県別表もある。",
+      "use_ja": "地域の公的研究資源を示す社会経済的な補助指標として、都道府県比較に利用できる。",
+      "access_url": "https://www.stat.go.jp/data/kagaku/kekka/",
+      "source_id": "statjp",
+      "identifier": null,
+      "first_seen_at": "2026-12-16T09:21:09+09:00",
+      "last_verified_at": "2026-12-16T09:21:09+09:00",
+      "status": "active",
+      "ja": {
+        "title": "科学技術研究調査（研究人材・研究費）",
+        "coverage": "日本全国。一部の公営施設集計は都道府県別",
+        "resolution": "全国・組織種別、対象表では都道府県別",
+        "period": "年次。2026年調査結果を確認",
+        "format": "Excel、e-Stat閲覧用データベース、PDF概要",
+        "tags": [
+          "研究費",
+          "研究人材",
+          "都道府県",
+          "公営施設",
+          "年次統計"
+        ],
+        "caution": "確認した都道府県別表は公営の施設が対象。地域内の企業や大学を含めた全研究活動の総量としては使えない。"
+      }
+    },
+    {
+      "id": "us-tiger-states-2026",
+      "title": "TIGER: US Census States 2026",
+      "category": "administrative",
+      "publisher": "United States Census Bureau",
+      "provider": "United States Census Bureau",
+      "region": "United States",
+      "spatial_coverage": "米国50州、コロンビア特別区、プエルトリコ等の州相当区域",
+      "resolution": "州・州相当区域のベクター境界",
+      "temporal_coverage": "2026年版",
+      "format": "Google Earth Engine FeatureCollection",
+      "access_status": "registration",
+      "license": "米国国勢調査局の利用条件・出典表示およびGoogle Earth Engine利用条件を確認",
+      "tags": [
+        "州境界",
+        "地域コード",
+        "米国",
+        "行政界",
+        "地理集計"
+      ],
+      "summary_ja": "米国国勢調査局の州・州相当区域の境界。州FIPSコードや陸水面積を収録。",
+      "use_ja": "州別の人口分母や公表健康指標を地図化する際の参照境界に利用できる。",
+      "access_url": "https://developers.google.com/earth-engine/datasets/catalog/TIGER_2026_States",
+      "source_id": "gee",
+      "identifier": "TIGER/2026/States",
+      "first_seen_at": "2026-12-16T09:21:09+09:00",
+      "last_verified_at": "2026-12-16T09:21:09+09:00",
+      "status": "active",
+      "ja": {
+        "title": "米国の州・州相当区域境界 TIGER 2026",
+        "coverage": "米国50州、コロンビア特別区、プエルトリコ等の州相当区域",
+        "resolution": "州・州相当区域のベクター境界",
+        "period": "2026年版",
+        "format": "Google Earth Engine FeatureCollection",
+        "tags": [
+          "州境界",
+          "地域コード",
+          "米国",
+          "行政界",
+          "地理集計"
+        ],
+        "caution": "州相当区域を含む。統計の対象地域および州FIPSコードの版を確認して結合する。"
+      }
+    },
+    {
+      "id": "tplakes-multivariable",
+      "title": "TPLakes: A comprehensive multi-variable lake dataset for the Tibetan Plateau",
+      "category": "water",
+      "publisher": "Chen et al.",
+      "provider": "Chen et al.",
+      "region": "Tibetan Plateau",
+      "spatial_coverage": "チベット高原の湖沼",
+      "resolution": "湖沼別。指標別の空間・時間仕様は配布先で確認",
+      "temporal_coverage": "湖面積・水位・貯水量の解析は1970年代〜2024年。指標ごとに異なる",
+      "format": "配布先で確認",
+      "access_status": "unknown",
+      "license": "要確認",
+      "tags": [
+        "湖沼",
+        "水位",
+        "透明度",
+        "水温",
+        "チベット高原"
+      ],
+      "summary_ja": "衛星画像・高度計等を統合し、面積、水位、貯水量、色、透明度、塩分、水温、結氷時期の8指標を整理。",
+      "use_ja": "高原の集落周辺における水環境の長期変化を比較する際の背景データに利用できる。",
+      "access_url": "https://doi.org/10.6084/m9.figshare.32995547",
+      "source_id": "essd",
+      "identifier": "10.6084/m9.figshare.32995547",
+      "first_seen_at": "2026-12-16T09:21:09+09:00",
+      "last_verified_at": "2026-12-16T09:21:09+09:00",
+      "status": "active",
+      "ja": {
+        "title": "TPLakes チベット高原の湖沼環境8指標",
+        "coverage": "チベット高原の湖沼",
+        "resolution": "湖沼別。指標別の空間・時間仕様は配布先で確認",
+        "period": "湖面積・水位・貯水量の解析は1970年代〜2024年。指標ごとに異なる",
+        "format": "配布先で確認",
+        "tags": [
+          "湖沼",
+          "水位",
+          "透明度",
+          "水温",
+          "チベット高原"
+        ],
+        "caution": "指標ごとに元観測、対象期間、検証方法が異なる。プレプリント段階で、配布ページの利用条件は未確認。"
+      }
+    },
+    {
+      "id": "fr-little-ice-age-glacier-inventory",
+      "title": "A glacier inventory for the last Little Ice Age maximum in mainland France",
+      "category": "water",
+      "publisher": "Mourey et al.",
+      "provider": "Mourey et al.",
+      "region": "France",
+      "spatial_coverage": "フランス側のアルプス・ピレネー",
+      "resolution": "個別氷河の復元輪郭",
+      "temporal_coverage": "小氷期末の最大前進期（おおむね1820〜1850年）",
+      "format": "配布先で確認",
+      "access_status": "unknown",
+      "license": "CC BY 4.0（原著記載。配布ページ直接確認は未了）",
+      "tags": [
+        "氷河",
+        "小氷期",
+        "気候変動",
+        "アルプス",
+        "ピレネー"
+      ],
+      "summary_ja": "フランスのアルプスとピレネーにおける小氷期末の氷河最大範囲を地形や史料から復元した地理データ。",
+      "use_ja": "山地の氷河後退と流域の水環境や災害リスクの変化を調べるための歴史基準に利用できる。",
+      "access_url": "https://doi.org/10.6084/m9.figshare.31249708",
+      "source_id": "scientific-data",
+      "identifier": "10.6084/m9.figshare.31249708",
+      "first_seen_at": "2026-12-16T09:21:09+09:00",
+      "last_verified_at": "2026-12-16T09:21:09+09:00",
+      "status": "active",
+      "ja": {
+        "title": "フランス本土の小氷期最大期の氷河分布",
+        "coverage": "フランス側のアルプス・ピレネー",
+        "resolution": "個別氷河の復元輪郭",
+        "period": "小氷期末の最大前進期（おおむね1820〜1850年）",
+        "format": "配布先で確認",
+        "tags": [
+          "氷河",
+          "小氷期",
+          "気候変動",
+          "アルプス",
+          "ピレネー"
+        ],
+        "caution": "地形・史料等から復元した輪郭であり、氷河ごとに不確実性が異なる。"
+      }
+    },
+    {
+      "id": "jp-wintering-waterfowl-survey",
+      "title": "ガンカモ類の生息調査",
+      "category": "ecology",
+      "publisher": "環境省 生物多様性センター",
+      "provider": "環境省 生物多様性センター",
+      "region": "Japan",
+      "spatial_coverage": "日本全国・都道府県",
+      "resolution": "都道府県別の種別羽数集計表",
+      "temporal_coverage": "年次。2026年実施の令和7年度第57回確定値を確認",
+      "format": "XLSX（過年度にXLS・PDFあり）",
+      "access_status": "public",
+      "license": "要確認",
+      "tags": [
+        "ガンカモ類",
+        "湿地",
+        "生物多様性",
+        "都道府県",
+        "越冬"
+      ],
+      "summary_ja": "越冬期のガンカモ類などの羽数をまとめた全国調査。カタログでは都道府県別の公表集計を案内する。",
+      "use_ja": "湿地環境の年次変化や水鳥の分布の地域差を記述する補助情報として参照できる。",
+      "access_url": "https://www.biodic.go.jp/gankamo/gankamo_top.html",
+      "source_id": "jp-biodiversity-center",
+      "identifier": null,
+      "first_seen_at": "2026-12-16T09:21:09+09:00",
+      "last_verified_at": "2026-12-16T09:21:09+09:00",
+      "status": "active",
+      "ja": {
+        "title": "全国のガンカモ類の生息調査（都道府県別集計）",
+        "coverage": "日本全国・都道府県",
+        "resolution": "都道府県別の種別羽数集計表",
+        "period": "年次。2026年実施の令和7年度第57回確定値を確認",
+        "format": "XLSX（過年度にXLS・PDFあり）",
+        "tags": [
+          "ガンカモ類",
+          "湿地",
+          "生物多様性",
+          "都道府県",
+          "越冬"
+        ],
+        "caution": "調査時の観測羽数で、調査地点数や条件の違いに影響される。経年比較では調査範囲と方法を確認する。"
+      }
     }
   ],
   "events": [
@@ -3025,6 +3289,110 @@
       "evidence_url": "https://www.nature.com/articles/s41597-026-09045-7",
       "observed_at": "2026-12-15T08:49:23+09:00",
       "mode": "live"
+    },
+    {
+      "id": "miyagi-bed-function-report--2026-04-20--data_update",
+      "dataset_id": "miyagi-bed-function-report",
+      "date": "2026-04-20",
+      "type": "data_update",
+      "date_basis": "official_posting",
+      "evidence_kind": "official_statistics",
+      "title": "宮城県が令和7年度病床機能報告を掲載",
+      "summary_ja": "二次医療圏別の現状と2026年の予定を示した公表表を確認。",
+      "evidence_url": "https://www.pref.miyagi.jp/soshiki/iryou/r7byousyoukinouhoukokukekka.html",
+      "observed_at": "2026-12-16T09:21:09+09:00",
+      "mode": "live"
+    },
+    {
+      "id": "jp-survey-research-development--2026-12-15--data_update",
+      "dataset_id": "jp-survey-research-development",
+      "date": "2026-12-15",
+      "type": "data_update",
+      "date_basis": "official_posting",
+      "evidence_kind": "official_statistics",
+      "title": "2026年科学技術研究調査の結果を公表",
+      "summary_ja": "12月15日に掲載されたExcel・閲覧用データベースのうち、公営施設の都道府県別表を確認した。",
+      "evidence_url": "https://www.e-stat.go.jp/stat-search/files?layout=datalist&lid=000001496490&page=1",
+      "observed_at": "2026-12-16T09:21:09+09:00",
+      "mode": "live"
+    },
+    {
+      "id": "us-tiger-states-2026--2026-12-10--catalog_added",
+      "dataset_id": "us-tiger-states-2026",
+      "date": "2026-12-10",
+      "type": "catalog_added",
+      "date_basis": "catalog_entry",
+      "evidence_kind": "release_notes",
+      "title": "米国州境界 TIGER 2026をGEEカタログに追加",
+      "summary_ja": "12月10日付リリースノートでGEEへの収載を確認した。",
+      "evidence_url": "https://developers.google.com/earth-engine/docs/data-catalog/release-notes",
+      "observed_at": "2026-12-16T09:21:09+09:00",
+      "mode": "live",
+      "context_links": [
+        {
+          "label": "GEE個別カタログ",
+          "url": "https://developers.google.com/earth-engine/datasets/catalog/TIGER_2026_States",
+          "kind": "catalog"
+        }
+      ]
+    },
+    {
+      "id": "tplakes-multivariable--2026-12-15--research_publication",
+      "dataset_id": "tplakes-multivariable",
+      "date": "2026-12-15",
+      "type": "research_publication",
+      "date_basis": "paper_publication",
+      "evidence_kind": "research_paper",
+      "title": "TPLakesのデータ記述プレプリントを公開",
+      "summary_ja": "データDOIは著者のプレプリントで確認。Figshareと第三極環境データセンターの配布ページは直接閲覧できなかった。",
+      "evidence_url": "https://essd.copernicus.org/preprints/essd-2026-788/",
+      "observed_at": "2026-12-16T09:21:09+09:00",
+      "mode": "live",
+      "context_links": [
+        {
+          "label": "第三極環境データセンターのデータDOI",
+          "url": "https://doi.org/10.11888/Terre.tpdc.303572",
+          "kind": "catalog"
+        }
+      ]
+    },
+    {
+      "id": "fr-little-ice-age-glacier-inventory--2026-12-14--research_publication",
+      "dataset_id": "fr-little-ice-age-glacier-inventory",
+      "date": "2026-12-14",
+      "type": "research_publication",
+      "date_basis": "paper_publication",
+      "evidence_kind": "research_paper",
+      "title": "フランス小氷期氷河インベントリの論文掲載",
+      "summary_ja": "12月14日に掲載。原著のData availabilityにあるFigshare DOIとCC BY 4.0を確認した。配布ページ直接閲覧は未確認。",
+      "evidence_url": "https://www.nature.com/articles/s41597-026-09097-9",
+      "observed_at": "2026-12-16T09:21:09+09:00",
+      "mode": "live"
+    },
+    {
+      "id": "jp-wintering-waterfowl-survey--2026-10-19--data_update",
+      "dataset_id": "jp-wintering-waterfowl-survey",
+      "date": "2026-10-19",
+      "type": "data_update",
+      "date_basis": "official_posting",
+      "evidence_kind": "official_research_data",
+      "title": "令和7年度ガンカモ類生息調査の確定値を掲載",
+      "summary_ja": "公式の新着情報で第57回確定値の公表日を確認。調査ページに都道府県別Excel表がある。",
+      "evidence_url": "https://www.biodic.go.jp/news/news2026.html",
+      "observed_at": "2026-12-16T09:21:09+09:00",
+      "mode": "live",
+      "context_links": [
+        {
+          "label": "環境省の集計表",
+          "url": "https://www.biodic.go.jp/gankamo/gankamo_top.html",
+          "kind": "catalog"
+        },
+        {
+          "label": "Geospectの更新情報",
+          "url": "https://geospect.jp/updates/",
+          "kind": "news"
+        }
+      ]
     }
   ],
   "sources": [
@@ -3071,6 +3439,20 @@
       ],
       "status": "checked",
       "last_checked_at": "2026-12-15T08:49:23+09:00"
+    },
+    {
+      "id": "jp-biodiversity-center",
+      "name": "Biodiversity Center of Japan, Ministry of the Environment",
+      "name_ja": "環境省 生物多様性センター",
+      "scope": "Japan",
+      "url": "https://www.biodic.go.jp/news/news2026.html",
+      "kind": "Official monitoring and releases",
+      "topics": [
+        "ecology",
+        "water"
+      ],
+      "status": "checked",
+      "last_checked_at": "2026-12-16T09:21:09+09:00"
     }
   ],
   "runs": [
@@ -3288,6 +3670,37 @@
       "new_datasets": 6,
       "new_events": 6,
       "note_ja": "12/8〜12/15を重点検索し、11月の未登録情報も遡及確認。地球観測・環境、社会・人口、集計健康・医療の3軸と現行15カテゴリーの登録件数を確認。GEE、CLMS、NASAのカタログ・公表情報、宮城県・仙台市・統計局・観光庁・厚労省・WHO・英国ONSの公表資料、Scientific Data・ESSD、東北大学のプレスリリース、GeoInformatics・Geospect、Zenodo・DataCiteを探索。宮城・仙台の人口統計と厚労省・ONSの直近定例更新は既登録分を除外。オランダ地盤変動は専門報道から公式閲覧入口と開発元の公開日を確認し、報道日は別扱い。OREOとイタリア沿岸波浪のデータDOIはプレプリント・原著で確認したが、Zenodo・DataCiteの個別参照を取得できず、元データの公開日・利用条件は未確認。NASA MODIS v7は個別配布先の確認が未了で保留。原データ取得なし。"
+    },
+    {
+      "id": "daily-2026-12-16",
+      "day": "2026-12-16",
+      "observed_at": "2026-12-16T09:21:09+09:00",
+      "mode": "live",
+      "status": "completed_partial",
+      "window_start": "2026-12-09",
+      "window_end": "2026-12-16",
+      "sources_checked": [
+        "cdse",
+        "essd",
+        "estat",
+        "gee",
+        "geoinformatics",
+        "geospect",
+        "jaxa",
+        "jp-biodiversity-center",
+        "mhlw",
+        "miyagi",
+        "mlit",
+        "nasa",
+        "scientific-data",
+        "sendai",
+        "statjp",
+        "uk-ons",
+        "who"
+      ],
+      "new_datasets": 6,
+      "new_events": 6,
+      "note_ja": "12/9〜12/16を重点検索し、4月・10月の国内公開情報も遡及確認。地球観測・環境、社会・人口、集計健康・医療の3軸および全15カテゴリーの登録数を確認。GEE、CDSE、NASA、JAXA、環境省、宮城県・仙台市、統計局・e-Stat、国交省、厚労省、WHO、ONS、Scientific Data・ESSD、東北大学のプレスリリース、GeoInformatics・Geospectを探索。宮城・仙台の人口統計と厚労省の直近月報は登録済み分を除外。ONSの次回公表は観測時刻より後のため対象外。ガンカモ類の確定値は専門情報から環境省の掲載日と集計入口を確認。TPLakesとフランス氷河は著者が記載したデータDOIを確認したが、配布ページの直接取得は不可。フランス氷河のCC BY 4.0は原著記載、TPLakesの利用条件は要確認。NASA MODIS v7の個別配布先は確認できず、JAXAとCDSEのサービス告知は個別データの版更新として扱わなかった。原データ取得なし。"
     }
   ]
 }
