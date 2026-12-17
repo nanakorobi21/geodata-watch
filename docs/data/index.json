@@ -4,7 +4,7 @@
     "2026-11",
     "2026-12"
   ],
-  "updated_at": "2026-12-16T09:21:09+09:00",
+  "updated_at": "2026-12-17T09:23:25+09:00",
   "datasets": [
     {
       "id": "ait-global-no2",
@@ -85,6 +85,14 @@
       "category": "vegetation",
       "identifier": "10.6084/m9.figshare.30588722.v5",
       "access_url": "https://doi.org/10.6084/m9.figshare.30588722.v5"
+    },
+    {
+      "id": "climit-italian-peninsula-climate",
+      "title": "ClimIT: A high-resolution dataset of paleo, historical, and future climate for the Italian Peninsula and surrounding islands",
+      "publisher": "Serafini et al.",
+      "category": "climate",
+      "identifier": "10.5061/dryad.x69p8d014",
+      "access_url": "https://doi.org/10.5061/dryad.x69p8d014"
     },
     {
       "id": "clms-fapar-300m-v2",
@@ -815,6 +823,14 @@
       "access_url": "https://www.stat.go.jp/data/kakei/index.html"
     },
     {
+      "id": "jp-flood-damage-statistics",
+      "title": "水害統計調査",
+      "publisher": "国土交通省",
+      "category": "hazards",
+      "identifier": "e-Stat:00600590",
+      "access_url": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00600590"
+    },
+    {
       "id": "jp-flood-inundation-river",
       "title": "国土数値情報 洪水浸水想定区域データ（河川単位）",
       "publisher": "国土交通省",
@@ -1029,6 +1045,14 @@
       "category": "urban",
       "identifier": "N13",
       "access_url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N13-2024.html"
+    },
+    {
+      "id": "jp-ssds-municipalities-2026",
+      "title": "統計でみる市区町村のすがた2026",
+      "publisher": "総務省統計局",
+      "category": "socioeconomic",
+      "identifier": "e-Stat:lid=000001484933",
+      "access_url": "https://www.e-stat.go.jp/stat-search/files?layout=datalist&lid=000001484933&page=1"
     },
     {
       "id": "jp-station-passengers",
@@ -1559,6 +1583,14 @@
       "access_url": "https://developers.google.com/earth-engine/datasets/catalog/CSIC_SPEI_2_11"
     },
     {
+      "id": "srec-sea-surface-salinity-v1",
+      "title": "Quasi-global SSS product based on pure observational data using an SSS-RecNet deep learning model (SREC V1.0)",
+      "publisher": "Yan et al.",
+      "category": "water",
+      "identifier": "10.57760/sciencedb.014ku",
+      "access_url": "https://doi.org/10.57760/sciencedb.014ku"
+    },
+    {
       "id": "sstci-daily",
       "title": "Standardized Soil Moisture–Temperature Compound Index (SSTCI)",
       "publisher": "Rukhshinda Aftab et al.",
@@ -1810,6 +1842,7 @@
     "china-soc-density--2026-02-02--research_publication",
     "china-soil-temperature--2026-01-06--research_publication",
     "china-tidal-vsc-v5--2026-12-08--research_publication",
+    "climit-italian-peninsula-climate--2026-12-16--research_publication",
     "clms-fapar-300m-v2--2026-02-05--new_version",
     "clms-fcover-300m-v2--2026-02-05--new_version",
     "clms-fsc-europe-20m-v2--2026-12-09--access_update",
@@ -1925,6 +1958,7 @@
     "jp-dental-medias--2026-11-27--data_update",
     "jp-employment-service-stat--2026-12-01--data_update",
     "jp-family-income-expenditure-monthly--2026-12-08--data_update",
+    "jp-flood-damage-statistics--2026-12-16--data_update",
     "jp-flood-inundation-river--2026-10-16--data_update",
     "jp-household-consumption-expenditure-survey--2026-12-08--data_update",
     "jp-labour-force-survey--2026-12-01--data_update",
@@ -1961,6 +1995,7 @@
     "jp-retail-prices--2026-11-20--data_update",
     "jp-retail-prices--2026-11-27--data_update",
     "jp-road-n13--2026-04-01--data_update",
+    "jp-ssds-municipalities-2026--2026-06-19--new_version",
     "jp-station-passengers--2026-04-24--data_update",
     "jp-survey-research-development--2026-12-15--data_update",
     "jp-vital-stat-final--2026-09-30--data_update",
@@ -2040,6 +2075,7 @@
     "smhi-gridclim--2026-11-20--research_publication",
     "spams10--2026-09-21--research_publication",
     "spei-base-211--2026-06-24--catalog_added",
+    "srec-sea-surface-salinity-v1--2026-12-16--research_publication",
     "sstci-daily--2026-11-03--research_publication",
     "sysu-twsa--2026-07-03--research_publication",
     "tallo-v1--2026-09-09--catalog_added",
@@ -2052,6 +2088,7 @@
     "tsukuba-roadkill--2026-10-05--research_announcement",
     "twstore--2026-03-09--research_publication",
     "uk-ons-weekly-death-registrations--2026-12-09--data_update",
+    "uk-ons-weekly-death-registrations--2026-12-16--data_update",
     "us-agricultural-liming--2026-11-24--research_publication",
     "us-census-idb--2026-11-05--data_update",
     "us-tiger-counties-2026--2026-12-10--catalog_added",
@@ -2088,6 +2125,7 @@
     "daily-2026-12-14",
     "daily-2026-12-15",
     "daily-2026-12-16",
+    "daily-2026-12-17",
     "initialize-2026-11-26"
   ]
 }

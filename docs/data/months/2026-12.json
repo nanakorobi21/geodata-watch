@@ -2273,6 +2273,182 @@
         ],
         "caution": "調査時の観測羽数で、調査地点数や条件の違いに影響される。経年比較では調査範囲と方法を確認する。"
       }
+    },
+    {
+      "id": "jp-flood-damage-statistics",
+      "title": "水害統計調査",
+      "category": "hazards",
+      "publisher": "国土交通省",
+      "provider": "国土交通省",
+      "region": "Japan",
+      "spatial_coverage": "日本全国・都道府県等",
+      "resolution": "全国・都道府県等の公表集計。集計単位は表による",
+      "temporal_coverage": "1961年からの年次調査。2025年分の暫定公表を確認",
+      "format": "e-Stat統計表、速報・暫定資料のPDF",
+      "access_status": "public",
+      "license": "要確認",
+      "tags": [
+        "水害",
+        "被害額",
+        "都道府県",
+        "豪雨",
+        "災害統計"
+      ],
+      "summary_ja": "洪水・内水・高潮等に伴う資産や公共施設の被害を集計する。2025年分は全国値、主要災害別および上位都道府県等の暫定資料を確認。",
+      "use_ja": "自治体や都道府県の被災負担を把握し、人口と地域の医療・福祉指標を組み合わせた災害後の比較に利用できる。",
+      "access_url": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00600590",
+      "source_id": "mlit",
+      "identifier": "e-Stat:00600590",
+      "first_seen_at": "2026-12-17T09:23:25+09:00",
+      "last_verified_at": "2026-12-17T09:23:25+09:00",
+      "status": "active",
+      "ja": {
+        "title": "水害統計調査（被害額・被害状況）",
+        "coverage": "日本全国・都道府県等",
+        "resolution": "全国・都道府県等の公表集計。集計単位は表による",
+        "period": "1961年からの年次調査。2025年分の暫定公表を確認",
+        "format": "e-Stat統計表、速報・暫定資料のPDF",
+        "tags": [
+          "水害",
+          "被害額",
+          "都道府県",
+          "豪雨",
+          "災害統計"
+        ],
+        "caution": "2025年分は暫定値。被害評価単価や報告内容の精査で金額が変わり得る。"
+      }
+    },
+    {
+      "id": "jp-ssds-municipalities-2026",
+      "title": "統計でみる市区町村のすがた2026",
+      "category": "socioeconomic",
+      "publisher": "総務省統計局",
+      "provider": "総務省統計局",
+      "region": "Japan",
+      "spatial_coverage": "全国の市区町村",
+      "resolution": "市区町村別の集計",
+      "temporal_coverage": "2026年刊行版。対象年は指標ごとに異なる",
+      "format": "Excel基礎データ・PDF",
+      "access_status": "public",
+      "license": "要確認",
+      "tags": [
+        "市区町村",
+        "人口",
+        "社会経済",
+        "健康・医療",
+        "地域比較"
+      ],
+      "summary_ja": "社会・人口統計体系から、人口・世帯、経済基盤、健康・医療など全国の市区町村の基礎データ89項目を収録。",
+      "use_ja": "宮城県内外の市区町村を比較する際に、人口分母と複数の地域共変量を市区町村単位で揃えられる。",
+      "access_url": "https://www.e-stat.go.jp/stat-search/files?layout=datalist&lid=000001484933&page=1",
+      "source_id": "statjp",
+      "identifier": "e-Stat:lid=000001484933",
+      "first_seen_at": "2026-12-17T09:23:25+09:00",
+      "last_verified_at": "2026-12-17T09:23:25+09:00",
+      "status": "active",
+      "ja": {
+        "title": "統計でみる市区町村のすがた 2026",
+        "coverage": "全国の市区町村",
+        "resolution": "市区町村別の集計",
+        "period": "2026年刊行版。対象年は指標ごとに異なる",
+        "format": "Excel基礎データ・PDF",
+        "tags": [
+          "市区町村",
+          "人口",
+          "社会経済",
+          "健康・医療",
+          "地域比較"
+        ],
+        "caution": "原統計によって基準年・収録範囲・定義が異なるため、結合前に各表の注記を確認する。"
+      }
+    },
+    {
+      "id": "climit-italian-peninsula-climate",
+      "title": "ClimIT: A high-resolution dataset of paleo, historical, and future climate for the Italian Peninsula and surrounding islands",
+      "category": "climate",
+      "publisher": "Serafini et al.",
+      "provider": "Serafini et al.",
+      "region": "Italy / Alpine region",
+      "spatial_coverage": "イタリア半島、アルプス弧、コルシカ、マルタなど周辺島嶼",
+      "resolution": "気温90 m、降水1 km。生物気候指標は変数による",
+      "temporal_coverage": "1981〜2010年平年値、最終氷期極大期以降の古気候、2100年までの将来予測",
+      "format": "格子ラスタ。ファイル形式は配布先で確認",
+      "access_status": "unknown",
+      "license": "要確認",
+      "tags": [
+        "気温",
+        "降水",
+        "気候予測",
+        "古気候",
+        "イタリア"
+      ],
+      "summary_ja": "地上気象観測に基づく月別気候面と、古気候復元および複数シナリオの将来気候を収録する。",
+      "use_ja": "山地や沿岸における気候曝露の空間差や、将来シナリオ間の地域差を検討する際に参照できる。",
+      "access_url": "https://doi.org/10.5061/dryad.x69p8d014",
+      "source_id": "scientific-data",
+      "identifier": "10.5061/dryad.x69p8d014",
+      "first_seen_at": "2026-12-17T09:23:25+09:00",
+      "last_verified_at": "2026-12-17T09:23:25+09:00",
+      "status": "active",
+      "ja": {
+        "title": "ClimIT イタリア半島・周辺の高解像度気候データ",
+        "coverage": "イタリア半島、アルプス弧、コルシカ、マルタなど周辺島嶼",
+        "resolution": "気温90 m、降水1 km。生物気候指標は変数による",
+        "period": "1981〜2010年平年値、最終氷期極大期以降の古気候、2100年までの将来予測",
+        "format": "格子ラスタ。ファイル形式は配布先で確認",
+        "tags": [
+          "気温",
+          "降水",
+          "気候予測",
+          "古気候",
+          "イタリア"
+        ],
+        "caution": "気温・降水の空間解像度が異なり、一部の指標はリサンプリングを含む。配布ページと利用条件は未確認。"
+      }
+    },
+    {
+      "id": "srec-sea-surface-salinity-v1",
+      "title": "Quasi-global SSS product based on pure observational data using an SSS-RecNet deep learning model (SREC V1.0)",
+      "category": "water",
+      "publisher": "Yan et al.",
+      "provider": "Yan et al.",
+      "region": "Quasi-global",
+      "spatial_coverage": "南緯60度〜北緯60度の海域",
+      "resolution": "0.25度格子・日次",
+      "temporal_coverage": "2010〜2023年",
+      "format": "格子データ。ファイル形式は配布先で確認",
+      "access_status": "unknown",
+      "license": "CC BY-NC 4.0（プレプリント記載。配布ページの直接確認は未了）",
+      "tags": [
+        "海面塩分",
+        "衛星観測",
+        "現場観測",
+        "日次推計",
+        "深層学習"
+      ],
+      "summary_ja": "衛星と現場観測の情報を用いて、2010〜2023年の日次海面塩分を準全球で再構成した格子データ。",
+      "use_ja": "沿岸の広域水環境の季節変動を比較するための背景情報として、現地の水質観測と併用できる。",
+      "access_url": "https://doi.org/10.57760/sciencedb.014ku",
+      "source_id": "essd",
+      "identifier": "10.57760/sciencedb.014ku",
+      "first_seen_at": "2026-12-17T09:23:25+09:00",
+      "last_verified_at": "2026-12-17T09:23:25+09:00",
+      "status": "active",
+      "ja": {
+        "title": "SREC v1.0 準全球の日次海面塩分",
+        "coverage": "南緯60度〜北緯60度の海域",
+        "resolution": "0.25度格子・日次",
+        "period": "2010〜2023年",
+        "format": "格子データ。ファイル形式は配布先で確認",
+        "tags": [
+          "海面塩分",
+          "衛星観測",
+          "現場観測",
+          "日次推計",
+          "深層学習"
+        ],
+        "caution": "観測情報に基づく再構成値。格子間隔と実効解像度を区別し、沿岸での適用性を確認する。"
+      }
     }
   ],
   "events": [
@@ -3393,6 +3569,92 @@
           "kind": "news"
         }
       ]
+    },
+    {
+      "id": "jp-flood-damage-statistics--2026-12-16--data_update",
+      "dataset_id": "jp-flood-damage-statistics",
+      "date": "2026-12-16",
+      "type": "data_update",
+      "date_basis": "official_posting",
+      "evidence_kind": "official_statistics",
+      "title": "国土交通省が2025年水害被害額の暫定値を公表",
+      "summary_ja": "12月16日付の公表資料と添付PDF、調査のe-Stat配布入口を確認した。",
+      "evidence_url": "https://www.mlit.go.jp/report/press/mizukokudo03_hh_001376.html",
+      "observed_at": "2026-12-17T09:23:25+09:00",
+      "mode": "live",
+      "context_links": [
+        {
+          "label": "e-Stat 水害統計調査",
+          "url": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00600590",
+          "kind": "catalog"
+        }
+      ]
+    },
+    {
+      "id": "jp-ssds-municipalities-2026--2026-06-19--new_version",
+      "dataset_id": "jp-ssds-municipalities-2026",
+      "date": "2026-06-19",
+      "type": "new_version",
+      "date_basis": "official_posting",
+      "evidence_kind": "official_statistics",
+      "title": "総務省統計局が市区町村のすがた2026を掲載",
+      "summary_ja": "公式掲載日を確認し、e-Statの2026年版基礎データ一覧を登録した。",
+      "evidence_url": "https://www.stat.go.jp/data/s-sugata/index.html",
+      "observed_at": "2026-12-17T09:23:25+09:00",
+      "mode": "live",
+      "context_links": [
+        {
+          "label": "e-Stat基礎データ一覧",
+          "url": "https://www.e-stat.go.jp/stat-search/files?layout=datalist&lid=000001484933&page=1",
+          "kind": "catalog"
+        }
+      ]
+    },
+    {
+      "id": "climit-italian-peninsula-climate--2026-12-16--research_publication",
+      "dataset_id": "climit-italian-peninsula-climate",
+      "date": "2026-12-16",
+      "type": "research_publication",
+      "date_basis": "paper_publication",
+      "evidence_kind": "research_paper",
+      "title": "ClimITのデータ論文をScientific Dataに掲載",
+      "summary_ja": "論文のData availabilityでDryadのデータDOIを確認。配布ページの直接取得と利用条件の確認は未了。",
+      "evidence_url": "https://www.nature.com/articles/s41597-026-09107-w",
+      "observed_at": "2026-12-17T09:23:25+09:00",
+      "mode": "live"
+    },
+    {
+      "id": "srec-sea-surface-salinity-v1--2026-12-16--research_publication",
+      "dataset_id": "srec-sea-surface-salinity-v1",
+      "date": "2026-12-16",
+      "type": "research_publication",
+      "date_basis": "paper_publication",
+      "evidence_kind": "research_paper",
+      "title": "SREC v1.0のデータ記述プレプリントを公開",
+      "summary_ja": "プレプリント記載のScience Data BankのデータDOIと非商用ライセンスを確認。配布ページの直接取得は未了。",
+      "evidence_url": "https://essd.copernicus.org/preprints/essd-2026-1063/",
+      "observed_at": "2026-12-17T09:23:25+09:00",
+      "mode": "live"
+    },
+    {
+      "id": "uk-ons-weekly-death-registrations--2026-12-16--data_update",
+      "dataset_id": "uk-ons-weekly-death-registrations",
+      "date": "2026-12-16",
+      "type": "data_update",
+      "date_basis": "official_posting",
+      "evidence_kind": "official_statistics",
+      "title": "イングランド・ウェールズの週次死亡登録統計を更新",
+      "summary_ja": "12月4日終了週の暫定公表。年齢、性別、地域、剥奪指標等の集計への入口と12月16日の公表日を確認した。",
+      "evidence_url": "https://www.ons.gov.uk/releases/deathsregisteredweeklyinenglandandwalesprovisionalweekending4december2026",
+      "observed_at": "2026-12-17T09:23:25+09:00",
+      "mode": "live",
+      "context_links": [
+        {
+          "label": "ONS週次死亡登録の統計表",
+          "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/datasets/weeklyprovisionalfiguresondeathsregisteredinenglandandwales",
+          "kind": "catalog"
+        }
+      ]
     }
   ],
   "sources": [
@@ -3701,6 +3963,36 @@
       "new_datasets": 6,
       "new_events": 6,
       "note_ja": "12/9〜12/16を重点検索し、4月・10月の国内公開情報も遡及確認。地球観測・環境、社会・人口、集計健康・医療の3軸および全15カテゴリーの登録数を確認。GEE、CDSE、NASA、JAXA、環境省、宮城県・仙台市、統計局・e-Stat、国交省、厚労省、WHO、ONS、Scientific Data・ESSD、東北大学のプレスリリース、GeoInformatics・Geospectを探索。宮城・仙台の人口統計と厚労省の直近月報は登録済み分を除外。ONSの次回公表は観測時刻より後のため対象外。ガンカモ類の確定値は専門情報から環境省の掲載日と集計入口を確認。TPLakesとフランス氷河は著者が記載したデータDOIを確認したが、配布ページの直接取得は不可。フランス氷河のCC BY 4.0は原著記載、TPLakesの利用条件は要確認。NASA MODIS v7の個別配布先は確認できず、JAXAとCDSEのサービス告知は個別データの版更新として扱わなかった。原データ取得なし。"
+    },
+    {
+      "id": "daily-2026-12-17",
+      "day": "2026-12-17",
+      "observed_at": "2026-12-17T09:23:25+09:00",
+      "mode": "live",
+      "status": "completed_partial",
+      "window_start": "2026-12-10",
+      "window_end": "2026-12-17",
+      "sources_checked": [
+        "cdse",
+        "essd",
+        "estat",
+        "gee",
+        "geoinformatics",
+        "geospect",
+        "gsi-research",
+        "mhlw",
+        "miyagi",
+        "mlit",
+        "nasa",
+        "scientific-data",
+        "sendai",
+        "statjp",
+        "uk-ons",
+        "who"
+      ],
+      "new_datasets": 4,
+      "new_events": 5,
+      "note_ja": "12/10〜12/17を重点に調査し、6月の未登録統計も遡及確認。地球観測・環境、社会・人口、集計健康・医療の3軸、現行15カテゴリーの登録件数を確認。GEE、Copernicus、NASA、国土地理院、宮城県・仙台市、統計局・e-Stat、国交省、厚労省、WHO、英国ONS、Scientific Data・ESSD、東北大学の発表とGeoInformatics・Geospectを探索。宮城・仙台の人口統計と厚労省の直近月報は既登録範囲。水害統計と市区町村統計はe-Statの配布入口を照合し、ONSの12/16更新は既存系列に追記。ClimITとSRECは著者記載のデータDOIを確認したがDryadとScience Data Bankの配布ページを直接取得できなかった。ClimITの利用条件は要確認、SRECのCC BY-NC 4.0はプレプリント記載。チリ地質・鉱業情報のIDE収載は提供機関の発表を確認したが、個別レイヤーの条件を精査できず保留。NASA MODIS陸域製品V7は追加対象の配布入口未確認。Copernicusのポータル保守告知はデータ更新に含めなかった。原データ取得なし。"
     }
   ]
 }
