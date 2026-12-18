@@ -4,7 +4,7 @@
     "2026-11",
     "2026-12"
   ],
-  "updated_at": "2026-12-18T09:28:33+09:00",
+  "updated_at": "2026-12-19T08:44:52+09:00",
   "datasets": [
     {
       "id": "ait-global-no2",
@@ -61,6 +61,14 @@
       "category": "climate",
       "identifier": "10.4211/hs.d7f2cbb587ab4a75ac7987854e8f62ca",
       "access_url": "https://doi.org/10.4211/hs.d7f2cbb587ab4a75ac7987854e8f62ca"
+    },
+    {
+      "id": "cherry-river-marsh-water-quality",
+      "title": "Cherry River Marsh dataset",
+      "publisher": "Elmira Hassanzadeh and Ali Nazemi",
+      "category": "water",
+      "identifier": "10.5281/zenodo.22796533",
+      "access_url": "https://doi.org/10.5281/zenodo.22796533"
     },
     {
       "id": "china-soc-density",
@@ -447,6 +455,14 @@
       "access_url": "https://doi.org/10.5281/zenodo.23901323"
     },
     {
+      "id": "global-groundwater-stable-isotopes",
+      "title": "Global Groundwater Stable Water Isotope Dataset",
+      "publisher": "Jiangwei Yang et al.",
+      "category": "water",
+      "identifier": "10.17632/7cxdp3f2bz.1",
+      "access_url": "https://doi.org/10.17632/7cxdp3f2bz.1"
+    },
+    {
       "id": "global-gwsa-1km",
       "title": "High-resolution global groundwater storage anomalies (1 km)",
       "publisher": "Chen Zhang et al.",
@@ -469,6 +485,14 @@
       "category": "water",
       "identifier": "10.5281/zenodo.21933980",
       "access_url": "https://doi.org/10.5281/zenodo.21933980"
+    },
+    {
+      "id": "global-river-sediment-station-reference",
+      "title": "A Harmonized Global Station-Reference Dataset of River Discharge, Suspended Sediment Concentration, and Suspended Sediment Load",
+      "publisher": "Zixin Wei et al.",
+      "category": "water",
+      "identifier": "10.5281/zenodo.21896563",
+      "access_url": "https://doi.org/10.5281/zenodo.21896563"
     },
     {
       "id": "global-sla-30m",
@@ -1215,6 +1239,14 @@
       "access_url": "https://www.pref.miyagi.jp/soshiki/toukei/iipnenpou.html"
     },
     {
+      "id": "miyagi-infectious-disease-weekly",
+      "title": "感染症発生動向調査週報",
+      "publisher": "宮城県",
+      "category": "health",
+      "identifier": null,
+      "access_url": "https://www.pref.miyagi.jp/site/hokans/surveypdf-shuho.html"
+    },
+    {
       "id": "miyagi-pop-estimate",
       "title": "宮城県推計人口（月報）",
       "publisher": "宮城県統計課",
@@ -1373,6 +1405,14 @@
       "category": "water",
       "identifier": "10.5067/1M2W6PZRN4VD",
       "access_url": "https://doi.org/10.5067/1M2W6PZRN4VD"
+    },
+    {
+      "id": "nsidc-viirs-vj110a1-snow-v2",
+      "title": "VIIRS/JPSS1 Snow Cover Daily L3 Global 375m SIN Grid, Version 2",
+      "publisher": "NASA NSIDC DAAC",
+      "category": "water",
+      "identifier": "10.5067/UAJGR7WVWDDI",
+      "access_url": "https://nsidc.org/data/vj110a1/versions/2"
     },
     {
       "id": "nz-beachtopo30",
@@ -1847,6 +1887,14 @@
       "access_url": "https://www.who.int/data/global-health-estimates"
     },
     {
+      "id": "who-mortality-database",
+      "title": "WHO Mortality Database",
+      "publisher": "World Health Organization",
+      "category": "health",
+      "identifier": null,
+      "access_url": "https://www.who.int/data/data-collection-tools/who-mortality-database"
+    },
+    {
       "id": "who-score-health-data-2025",
       "title": "SCORE Assessment Country Summary, 2025",
       "publisher": "World Health Organization",
@@ -1903,6 +1951,7 @@
     "camels-kr-v12--2026-12-02--research_publication",
     "canada-qdm-sdm-cmip6--2026-11-04--research_publication",
     "central-eu-meteorological--2026-05-08--research_publication",
+    "cherry-river-marsh-water-quality--2026-12-16--research_publication",
     "china-soc-density--2026-02-02--research_publication",
     "china-soil-temperature--2026-01-06--research_publication",
     "china-tidal-vsc-v5--2026-12-08--research_publication",
@@ -1932,6 +1981,7 @@
     "ec-jp-census2025--2026-05-29--data_update",
     "ec-jp-census2025--2026-09-29--data_update",
     "ec-jp-census2025--2026-12-01--data_update",
+    "ec-jp-census2025--2026-12-18--data_update",
     "egms-basic--2026-11-04--data_update",
     "eobs--2026-10-15--data_update",
     "eobs--2026-10-29--new_version",
@@ -1955,9 +2005,11 @@
     "glbd-fed--2026-08-03--research_publication",
     "global-carbon-budget-2026--2026-11-10--new_version",
     "global-climatic-niche-grid-v11--2026-12-08--research_publication",
+    "global-groundwater-stable-isotopes--2026-12-14--research_publication",
     "global-gwsa-1km--2026-10-19--research_publication",
     "global-ocean-radiocarbon--2026-11-26--research_publication",
     "global-precipitation-isoscapes--2026-12-01--research_publication",
+    "global-river-sediment-station-reference--2026-12-03--research_publication",
     "global-sla-30m--2026-11-27--research_publication",
     "global-snowmelt-onset--2026-08-14--research_publication",
     "global-storm-surge--2026-08-04--research_publication",
@@ -1979,6 +2031,7 @@
     "gsi-municipal-hazard-link-index--2026-11-27--data_update",
     "gsi-slope-quartermesh--2026-09-11--new_dataset",
     "gsi-tohoku-gnss-aseismic--2026-09-02--new_dataset",
+    "gsi-tohoku-gnss-aseismic--2026-11-17--new_version",
     "gsi-vector-tiles--2026-11-26--data_update",
     "hansen-gfc-2025--2026-05-12--catalog_added",
     "hdm-plot--2026-07-02--research_publication",
@@ -2021,6 +2074,7 @@
     "jp-construction-orders-survey--2026-12-10--data_update",
     "jp-consumer-price-index--2026-11-20--data_update",
     "jp-consumer-price-index--2026-11-27--data_update",
+    "jp-consumer-price-index--2026-12-18--data_update",
     "jp-consumption-trend-index--2026-12-08--data_update",
     "jp-dental-medias--2026-11-27--data_update",
     "jp-employment-service-stat--2026-12-01--data_update",
@@ -2083,6 +2137,7 @@
     "miyagi-economic-monthly--2026-11-02--data_update",
     "miyagi-economic-monthly--2026-11-30--data_update",
     "miyagi-industrial-production-index--2026-11-30--data_update",
+    "miyagi-infectious-disease-weekly--2026-12-17--data_update",
     "miyagi-pop-estimate--2026-10-30--data_update",
     "miyagi-pop-estimate--2026-11-30--data_update",
     "miyagi-resident-register--2026-10-30--data_update",
@@ -2106,6 +2161,7 @@
     "nsidc-measures-precip-phase-rate-v1--2026-11-20--new_dataset",
     "nsidc-mod10a1-v7--2026-11-19--new_version",
     "nsidc-viirs-snow-nrt-v1--2026-10-20--new_dataset",
+    "nsidc-viirs-vj110a1-snow-v2--2026-12-15--catalog_added",
     "nz-beachtopo30--2026-07-03--research_publication",
     "oecd-europe-health-2026--2026-11-25--research_announcement",
     "oecd-revenue-statistics-comparative--2026-12-10--data_update",
@@ -2173,6 +2229,7 @@
     "wb-pip--2026-09-22--data_update",
     "wb-wdi--2026-10-08--data_update",
     "who-global-health-estimates-2023--2026-10-02--data_update",
+    "who-mortality-database--2026-02-23--data_update",
     "who-score-health-data-2025--2026-12-17--research_announcement",
     "who-world-health-2026--2026-05-13--research_announcement",
     "who-world-malaria-2026-annexes--2026-12-09--new_version",
@@ -2199,6 +2256,7 @@
     "daily-2026-12-16",
     "daily-2026-12-17",
     "daily-2026-12-18",
+    "daily-2026-12-19",
     "initialize-2026-11-26"
   ]
 }

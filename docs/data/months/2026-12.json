@@ -2797,6 +2797,270 @@
         ],
         "caution": "コネティカット州では郡相当区分の変更がGEOIDの結合に影響する。比較年の境界とコードを照合する。"
       }
+    },
+    {
+      "id": "miyagi-infectious-disease-weekly",
+      "title": "感染症発生動向調査週報",
+      "category": "health",
+      "publisher": "宮城県",
+      "provider": "宮城県結核・感染症情報センター",
+      "region": "Miyagi, Japan",
+      "spatial_coverage": "宮城県全体、県内保健所管内、仙台市",
+      "resolution": "保健所管内・仙台市の週次集計",
+      "temporal_coverage": "週次のアーカイブ。今回の第50週は2026年12月7〜13日",
+      "format": "週報の集計表（PDF）",
+      "access_status": "public",
+      "license": "資料ごとの二次利用条件は要確認（宮城県公式サイトの利用案内を参照）",
+      "tags": [
+        "宮城県",
+        "定点報告",
+        "保健所",
+        "週次統計",
+        "受診動向"
+      ],
+      "summary_ja": "宮城県と保健所管内ごとに、定点医療機関からの患者報告を週次で集計する。集計表に報告数と定点当たり報告数を掲載する。",
+      "use_ja": "保健所管内の受診・報告動向と、同じ地域・週の気象や人口構成を比較する基礎資料にできる。",
+      "access_url": "https://www.pref.miyagi.jp/site/hokans/surveypdf-shuho.html",
+      "source_id": "miyagi",
+      "identifier": null,
+      "first_seen_at": "2026-12-19T08:44:52+09:00",
+      "last_verified_at": "2026-12-19T08:44:52+09:00",
+      "status": "active",
+      "ja": {
+        "title": "宮城県の感染症発生動向 週次集計",
+        "coverage": "宮城県全体、県内保健所管内、仙台市",
+        "resolution": "保健所管内・仙台市の週次集計",
+        "period": "週次のアーカイブ。今回の第50週は2026年12月7〜13日",
+        "format": "週報の集計表（PDF）",
+        "tags": [
+          "宮城県",
+          "定点報告",
+          "保健所",
+          "週次統計",
+          "受診動向"
+        ],
+        "caution": "定点当たりの値は住民人口当たりの発生率と異なる。2025年第15週に定点数と対象が変わったため、前後比較には注意する。"
+      }
+    },
+    {
+      "id": "nsidc-viirs-vj110a1-snow-v2",
+      "title": "VIIRS/JPSS1 Snow Cover Daily L3 Global 375m SIN Grid, Version 2",
+      "category": "water",
+      "publisher": "NASA NSIDC DAAC",
+      "provider": "NASA NSIDC DAAC at CIRES",
+      "region": "Global",
+      "spatial_coverage": "全球の陸域・内陸水面",
+      "resolution": "375 m格子・日次",
+      "temporal_coverage": "2018年1月5日以降",
+      "format": "配布元はHDF-EOS5、Earth Engineは画像コレクション",
+      "access_status": "registration",
+      "license": "NASA Earthdata Loginが必要。NSIDCの指定に沿ってデータを引用",
+      "tags": [
+        "積雪",
+        "衛星観測",
+        "日次",
+        "雪氷",
+        "品質フラグ"
+      ],
+      "summary_ja": "JPSS-1のVIIRS観測にもとづく全球の日次積雪指数と品質情報を、375 mの格子で提供する。",
+      "use_ja": "東北などの地域で積雪のある日の指標を作り、冬季の移動や受診の地域差を調べる際に使える。",
+      "access_url": "https://nsidc.org/data/vj110a1/versions/2",
+      "source_id": "nsidc",
+      "identifier": "10.5067/UAJGR7WVWDDI",
+      "first_seen_at": "2026-12-19T08:44:52+09:00",
+      "last_verified_at": "2026-12-19T08:44:52+09:00",
+      "status": "active",
+      "ja": {
+        "title": "VIIRSの全球日次積雪指数 375 m（VJ110A1 v2）",
+        "coverage": "全球の陸域・内陸水面",
+        "resolution": "375 m格子・日次",
+        "period": "2018年1月5日以降",
+        "format": "配布元はHDF-EOS5、Earth Engineは画像コレクション",
+        "tags": [
+          "積雪",
+          "衛星観測",
+          "日次",
+          "雪氷",
+          "品質フラグ"
+        ],
+        "caution": "配布されるスケール済みNDSIは積雪面積率と異なる。曇天などは品質フラグと観測可能日数を確認する。"
+      }
+    },
+    {
+      "id": "global-groundwater-stable-isotopes",
+      "title": "Global Groundwater Stable Water Isotope Dataset",
+      "category": "water",
+      "publisher": "Jiangwei Yang et al.",
+      "provider": "Guofeng Zhu / Mendeley Data",
+      "region": "Global",
+      "spatial_coverage": "世界各地の地下水観測地点",
+      "resolution": "採水地点・サンプル単位。深度区分あり",
+      "temporal_coverage": "1961〜2024年",
+      "format": "表計算ファイル（XLSX）",
+      "access_status": "public",
+      "license": "CC BY 4.0（Mendeley Data掲載分。参照先の外部データには各提供元の条件が適用）",
+      "tags": [
+        "地下水",
+        "安定同位体",
+        "飲用水源",
+        "水循環",
+        "全球"
+      ],
+      "summary_ja": "地下水の水素と酸素の安定同位体比について、文献と現地観測を整理し、外部データベースへの照会方法も示す。",
+      "use_ja": "採水地点の地下水の由来や涵養過程を比較し、飲用水源を区分する研究の補助情報にできる。",
+      "access_url": "https://doi.org/10.17632/7cxdp3f2bz.1",
+      "source_id": "scientific-data",
+      "identifier": "10.17632/7cxdp3f2bz.1",
+      "first_seen_at": "2026-12-19T08:44:52+09:00",
+      "last_verified_at": "2026-12-19T08:44:52+09:00",
+      "status": "active",
+      "ja": {
+        "title": "全球の地下水安定同位体データ v1",
+        "coverage": "世界各地の地下水観測地点",
+        "resolution": "採水地点・サンプル単位。深度区分あり",
+        "period": "1961〜2024年",
+        "format": "表計算ファイル（XLSX）",
+        "tags": [
+          "地下水",
+          "安定同位体",
+          "飲用水源",
+          "水循環",
+          "全球"
+        ],
+        "caution": "地点密度や測定深度の分布に偏りがある。外部データベース由来の一部記録は元の提供元で確認する。"
+      }
+    },
+    {
+      "id": "cherry-river-marsh-water-quality",
+      "title": "Cherry River Marsh dataset",
+      "category": "water",
+      "publisher": "Elmira Hassanzadeh and Ali Nazemi",
+      "provider": "Elmira Hassanzadeh and Ali Nazemi / Zenodo",
+      "region": "Québec, Canada",
+      "spatial_coverage": "チェリー川湿地とメンフレマゴグ湖への流出部周辺",
+      "resolution": "全窒素は20地点。水位・水温は一部地点",
+      "temporal_coverage": "2022〜2024年の夏季",
+      "format": "表計算ファイル（XLS）と説明文書",
+      "access_status": "unknown",
+      "license": "要確認（論文に記載されたデータDOIを確認。配布ページは直接取得できず）",
+      "tags": [
+        "淡水湿地",
+        "全窒素",
+        "水温",
+        "水位",
+        "水質観測"
+      ],
+      "summary_ja": "カナダ・ケベック州南部の淡水湿地で、夏季に全窒素濃度を測り、一部の地点では水位と水温も観測した。",
+      "use_ja": "湿地の窒素濃度が地点や日によってどう変わるか調べ、水質の曝露評価で必要な観測頻度の検討に使える。",
+      "access_url": "https://doi.org/10.5281/zenodo.22796533",
+      "source_id": "scientific-data",
+      "identifier": "10.5281/zenodo.22796533",
+      "first_seen_at": "2026-12-19T08:44:52+09:00",
+      "last_verified_at": "2026-12-19T08:44:52+09:00",
+      "status": "active",
+      "ja": {
+        "title": "ケベック州チェリー川湿地の窒素・水位・水温観測",
+        "coverage": "チェリー川湿地とメンフレマゴグ湖への流出部周辺",
+        "resolution": "全窒素は20地点。水位・水温は一部地点",
+        "period": "2022〜2024年の夏季",
+        "format": "表計算ファイル（XLS）と説明文書",
+        "tags": [
+          "淡水湿地",
+          "全窒素",
+          "水温",
+          "水位",
+          "水質観測"
+        ],
+        "caution": "単一の湿地を対象とし、2023年には洪水による欠測がある。配布ページの直接確認と利用条件の確認は未了。"
+      }
+    },
+    {
+      "id": "global-river-sediment-station-reference",
+      "title": "A Harmonized Global Station-Reference Dataset of River Discharge, Suspended Sediment Concentration, and Suspended Sediment Load",
+      "category": "water",
+      "publisher": "Zixin Wei et al.",
+      "provider": "Zixin Wei et al. / Zenodo",
+      "region": "Global",
+      "spatial_coverage": "世界の河川観測所7,135地点を含む主系列",
+      "resolution": "観測所単位。日次・月次・年次は原資料による",
+      "temporal_coverage": "主系列は1912〜2025年。地点によって異なる",
+      "format": "観測時系列はNetCDF。観測所・出典の目録も付属",
+      "access_status": "public",
+      "license": "CC BY 4.0（NLM Dataset Catalogの配布記録に記載）",
+      "tags": [
+        "河川流量",
+        "浮遊土砂",
+        "観測所",
+        "流域",
+        "水質"
+      ],
+      "summary_ja": "世界各地の観測所で測った河川流量、浮遊土砂濃度、土砂輸送量を、出典と品質情報付きで共通形式に整理した。",
+      "use_ja": "流域間で濁りや土砂輸送の季節変動を比較し、下流での水質変動を調べる際の背景資料にできる。",
+      "access_url": "https://doi.org/10.5281/zenodo.21896563",
+      "source_id": "essd",
+      "identifier": "10.5281/zenodo.21896563",
+      "first_seen_at": "2026-12-19T08:44:52+09:00",
+      "last_verified_at": "2026-12-19T08:44:52+09:00",
+      "status": "active",
+      "ja": {
+        "title": "全球の河川流量・浮遊土砂 観測所別データ",
+        "coverage": "世界の河川観測所7,135地点を含む主系列",
+        "resolution": "観測所単位。日次・月次・年次は原資料による",
+        "period": "主系列は1912〜2025年。地点によって異なる",
+        "format": "観測時系列はNetCDF。観測所・出典の目録も付属",
+        "tags": [
+          "河川流量",
+          "浮遊土砂",
+          "観測所",
+          "流域",
+          "水質"
+        ],
+        "caution": "観測頻度・対象期間・観測手法は出典によって異なる。配布元の検索取得メタデータとNLMの個別記録を確認し、Zenodo本文の再取得は不可。"
+      }
+    },
+    {
+      "id": "who-mortality-database",
+      "title": "WHO Mortality Database",
+      "category": "health",
+      "publisher": "World Health Organization",
+      "provider": "World Health Organization",
+      "region": "Global",
+      "spatial_coverage": "死亡登録統計をWHOに提出した国・地域",
+      "resolution": "国・地域、年、年齢、性別、死因別の集計",
+      "temporal_coverage": "1950年以降。利用できる年は国・地域により異なる",
+      "format": "可視化ポータルとカンマ区切りテキスト（ZIP）",
+      "access_status": "restricted",
+      "license": "非商用利用に限る（WHO Mortality Databaseの利用条件）。公開ページから閲覧・取得可",
+      "tags": [
+        "死因別死亡",
+        "人口動態",
+        "死亡登録",
+        "国際比較",
+        "年次統計"
+      ],
+      "summary_ja": "加盟国の人口動態登録に基づく死亡件数を、国・地域、年、死因、性別、年齢別にまとめる。",
+      "use_ja": "年齢階級を揃えた死因別死亡の国際比較や、気候や社会経済指標と同じ国・年での照合に使える。",
+      "access_url": "https://www.who.int/data/data-collection-tools/who-mortality-database",
+      "source_id": "who",
+      "identifier": null,
+      "first_seen_at": "2026-12-19T08:44:52+09:00",
+      "last_verified_at": "2026-12-19T08:44:52+09:00",
+      "status": "active",
+      "ja": {
+        "title": "WHO 死因別死亡統計データベース",
+        "coverage": "死亡登録統計をWHOに提出した国・地域",
+        "resolution": "国・地域、年、年齢、性別、死因別の集計",
+        "period": "1950年以降。利用できる年は国・地域により異なる",
+        "format": "可視化ポータルとカンマ区切りテキスト（ZIP）",
+        "tags": [
+          "死因別死亡",
+          "人口動態",
+          "死亡登録",
+          "国際比較",
+          "年次統計"
+        ],
+        "caution": "登録制度の対象人口や報告対象年は国によって異なる。死因分類の版と登録のカバー率を照合する。"
+      }
     }
   ],
   "events": [
@@ -4140,6 +4404,187 @@
       "evidence_url": "https://developers.google.com/earth-engine/docs/data-catalog/release-notes#december_15_2026",
       "observed_at": "2026-12-18T09:28:33+09:00",
       "mode": "live"
+    },
+    {
+      "id": "ec-jp-census2025--2026-12-18--data_update",
+      "dataset_id": "ec-jp-census2025",
+      "date": "2026-12-18",
+      "date_basis": "official_posting",
+      "type": "data_update",
+      "evidence_kind": "official_statistics",
+      "title": "令和7年国勢調査の人口移動集計を公表",
+      "summary_ja": "2025年の現住地と5年前の常住地の組み合わせを男女・年齢別に集計。市区町村を含む統計表の公開日と入口を確認した。",
+      "evidence_url": "https://www.stat.go.jp/data/kokusei/2025/kekka.html",
+      "observed_at": "2026-12-19T08:44:52+09:00",
+      "mode": "live",
+      "context_links": [
+        {
+          "label": "e-Stat 市区町村を含む集計表4",
+          "url": "https://www.e-stat.go.jp/dbview?sid=0004069847",
+          "kind": "catalog"
+        },
+        {
+          "label": "e-Stat 不詳補完値（参考表）",
+          "url": "https://www.e-stat.go.jp/stat-search/files?layout=datalist&lid=000001496990&page=1",
+          "kind": "catalog"
+        }
+      ]
+    },
+    {
+      "id": "jp-consumer-price-index--2026-12-18--data_update",
+      "dataset_id": "jp-consumer-price-index",
+      "date": "2026-12-18",
+      "date_basis": "official_posting",
+      "type": "data_update",
+      "evidence_kind": "official_statistics",
+      "title": "消費者物価指数 2026年11月分を公表",
+      "summary_ja": "2025年基準の全国概況と、都道府県庁所在市などを含む月次表の公開を確認した。",
+      "evidence_url": "https://www.stat.go.jp/data/cpi/sokuhou/tsuki/index-z.html",
+      "observed_at": "2026-12-19T08:44:52+09:00",
+      "mode": "live",
+      "context_links": [
+        {
+          "label": "e-Stat 2026年11月の配布表一覧",
+          "url": "https://www.e-stat.go.jp/stat-search/files?layout=datalist&lid=000001497209&page=1",
+          "kind": "catalog"
+        }
+      ]
+    },
+    {
+      "id": "miyagi-infectious-disease-weekly--2026-12-17--data_update",
+      "dataset_id": "miyagi-infectious-disease-weekly",
+      "date": "2026-12-17",
+      "date_basis": "official_posting",
+      "type": "data_update",
+      "evidence_kind": "official_statistics",
+      "title": "宮城県の感染症発生動向調査 2026年第50週の集計を公表",
+      "summary_ja": "2026年12月7〜13日を対象とする公開週報の掲載日と、保健所管内別の集計を確認した。",
+      "evidence_url": "https://www.pref.miyagi.jp/site/hokans/kansen-center.html",
+      "observed_at": "2026-12-19T08:44:52+09:00",
+      "mode": "live",
+      "context_links": [
+        {
+          "label": "週報の配布一覧",
+          "url": "https://www.pref.miyagi.jp/site/hokans/surveypdf-shuho.html",
+          "kind": "catalog"
+        },
+        {
+          "label": "宮城県ウェブサイト利用案内",
+          "url": "https://www.pref.miyagi.jp/soshiki/kohou/site-riyou.html",
+          "kind": "catalog"
+        }
+      ]
+    },
+    {
+      "id": "nsidc-viirs-vj110a1-snow-v2--2026-12-15--catalog_added",
+      "dataset_id": "nsidc-viirs-vj110a1-snow-v2",
+      "date": "2026-12-15",
+      "date_basis": "catalog_entry",
+      "type": "catalog_added",
+      "evidence_kind": "release_notes",
+      "title": "Earth EngineにVIIRS日次積雪 VJ110A1.002を追加",
+      "summary_ja": "12月15日はEarth Engineへの収載日。NSIDCの元製品の仕様とデータDOIを確認した。",
+      "evidence_url": "https://developers.google.com/earth-engine/docs/data-catalog/release-notes#december_15_2026",
+      "observed_at": "2026-12-19T08:44:52+09:00",
+      "mode": "live",
+      "context_links": [
+        {
+          "label": "Earth Engineの製品仕様",
+          "url": "https://developers.google.com/earth-engine/datasets/catalog/NASA_VIIRS_002_VJ110A1",
+          "kind": "catalog"
+        }
+      ]
+    },
+    {
+      "id": "global-groundwater-stable-isotopes--2026-12-14--research_publication",
+      "dataset_id": "global-groundwater-stable-isotopes",
+      "date": "2026-12-14",
+      "date_basis": "paper_publication",
+      "type": "research_publication",
+      "evidence_kind": "research_paper",
+      "title": "全球地下水安定同位体データの論文を掲載",
+      "summary_ja": "Scientific Dataがデータ論文を掲載。データのv1はMendeley Dataで2026年9月22日公開と確認した。",
+      "evidence_url": "https://www.nature.com/articles/s41597-026-09068-0",
+      "observed_at": "2026-12-19T08:44:52+09:00",
+      "mode": "live",
+      "context_links": [
+        {
+          "label": "Mendeley Dataの配布記録",
+          "url": "https://data.mendeley.com/datasets/7cxdp3f2bz/1",
+          "kind": "catalog"
+        }
+      ]
+    },
+    {
+      "id": "cherry-river-marsh-water-quality--2026-12-16--research_publication",
+      "dataset_id": "cherry-river-marsh-water-quality",
+      "date": "2026-12-16",
+      "date_basis": "paper_publication",
+      "type": "research_publication",
+      "evidence_kind": "research_paper",
+      "title": "チェリー川湿地の水質・水文観測データの論文を掲載",
+      "summary_ja": "Scientific Dataの早期公開版に記載されたZenodoデータDOIとファイル構成を確認した。",
+      "evidence_url": "https://www.nature.com/articles/s41597-026-09110-1",
+      "observed_at": "2026-12-19T08:44:52+09:00",
+      "mode": "live"
+    },
+    {
+      "id": "global-river-sediment-station-reference--2026-12-03--research_publication",
+      "dataset_id": "global-river-sediment-station-reference",
+      "date": "2026-12-03",
+      "date_basis": "paper_publication",
+      "type": "research_publication",
+      "evidence_kind": "research_paper",
+      "title": "全球河川の浮遊土砂・流量データのプレプリントを公開",
+      "summary_ja": "ESSDの公開査読用プレプリントを確認。論文記載のデータDOIとNLMの配布記録を照合した。",
+      "evidence_url": "https://essd.copernicus.org/preprints/essd-2026-746/",
+      "observed_at": "2026-12-19T08:44:52+09:00",
+      "mode": "live",
+      "context_links": [
+        {
+          "label": "米国国立医学図書館のデータカタログ",
+          "url": "https://datasetcatalog.nlm.nih.gov/dataset?q=0003303030",
+          "kind": "catalog"
+        }
+      ]
+    },
+    {
+      "id": "who-mortality-database--2026-02-23--data_update",
+      "dataset_id": "who-mortality-database",
+      "date": "2026-02-23",
+      "date_basis": "official_posting",
+      "type": "data_update",
+      "evidence_kind": "official_statistics",
+      "title": "WHO死因別死亡統計の配布ファイルを更新",
+      "summary_ja": "WHOがICD-10別の死亡集計ファイルや利用可能な国・年の一覧に2月23日付の更新を表示している。",
+      "evidence_url": "https://www.who.int/data/data-collection-tools/who-mortality-database",
+      "observed_at": "2026-12-19T08:44:52+09:00",
+      "mode": "live"
+    },
+    {
+      "id": "gsi-tohoku-gnss-aseismic--2026-11-17--new_version",
+      "dataset_id": "gsi-tohoku-gnss-aseismic",
+      "date": "2026-11-17",
+      "date_basis": "official_release",
+      "type": "new_version",
+      "evidence_kind": "official_research_data",
+      "title": "東北沖の非地震性すべり解析用GNSSを第2版に更新",
+      "summary_ja": "国土地理院の版履歴で2.0の更新日と配布入口を確認した。初回の2026年9月2日公開は既存の記録に残る。",
+      "evidence_url": "https://research-opendata.gsi.go.jp/tech_data/2026-006-C/2026-006-C-lp.html",
+      "observed_at": "2026-12-19T08:44:52+09:00",
+      "mode": "live",
+      "context_links": [
+        {
+          "label": "国土地理院のダウンロード案内",
+          "url": "https://research-opendata.gsi.go.jp/tech_data/2026-006-C/download.html",
+          "kind": "catalog"
+        },
+        {
+          "label": "Geospectの初回公開紹介",
+          "url": "https://geospect.jp/updates/2/",
+          "kind": "news"
+        }
+      ]
     }
   ],
   "sources": [
@@ -4526,6 +4971,39 @@
       "new_datasets": 8,
       "new_events": 8,
       "note_ja": "12/11〜12/18を重点に調査し、10月の国内災害データと9月のWHO報告書も遡及確認。地球観測・環境、社会・人口・社会経済、集計健康・死亡・医療の3軸と全15カテゴリーの現行件数を確認。宮城県・仙台市、国土地理院、国交省、総務省・e-Stat、厚労省、WHO、英国ONS、Eurostat、OECD、国連、Earth Engine、NASA、Copernicus、Scientific Data・ESSD、東北大学の研究発表、GeoInformatics・Geospectを探索。宮城・仙台の人口・保健統計と厚労省の直近月報は登録済み分を除外。全国CPIの11月分は確認時の結果ページに未掲載。国勢調査の人口移動集計は本日14時の公表予定。Eurostat死因統計は更新日の表示に相違があり保留。G空間情報センターの都市計画修正版は個別配布ページを取得できず保留。SURFと船舶可降水量は論文本文でデータDOIを確認したが、ZenodoとAERISの配布ページは直接取得できず利用条件は要確認。WHOは9月の報告書と12月の発表を区別し、米国国勢調査区はEarth Engineへの追加として記録。原データ取得なし。"
+    },
+    {
+      "id": "daily-2026-12-19",
+      "day": "2026-12-19",
+      "observed_at": "2026-12-19T08:44:52+09:00",
+      "mode": "live",
+      "status": "completed_partial",
+      "window_start": "2026-12-12",
+      "window_end": "2026-12-19",
+      "sources_checked": [
+        "cdse",
+        "essd",
+        "estat",
+        "gee",
+        "geoinformatics",
+        "geospect",
+        "gsi-research",
+        "gspatial",
+        "mhlw",
+        "miyagi",
+        "mlit",
+        "nasa",
+        "nsidc",
+        "scientific-data",
+        "sendai",
+        "statjp",
+        "uk-ons",
+        "who",
+        "zenodo"
+      ],
+      "new_datasets": 6,
+      "new_events": 9,
+      "note_ja": "12/12〜12/19を重点に、2月のWHO死因統計、11月の東北沖GNSS、12/3の河川土砂プレプリントも遡及確認。地球観測・環境、社会経済・人口、集計健康・死亡・医療の3軸および全15カテゴリーの現行登録件数を確認。宮城県・仙台市、国土地理院、総務省・e-Stat、厚労省、国交省、WHO・英国ONS、Earth Engine・NASA・NSIDC・Copernicus、Scientific Data・ESSD、Zenodo・Mendeley Data・NLM、東北大学のプレスリリース、GeoInformatics・Geospectを探索。国勢調査の人口移動集計とCPIは公表済みの統計表を確認し既存系列に追記。仙台市のCPIは県の概要ページと新着表示の更新情報がそろわず、市別表はe-Statの入口を採用。チェリー川湿地は原著記載のZenodo DOIを確認したが配布ページ・利用条件を直接確認できず。全球河川土砂は原著・配布元の検索取得メタデータ・NLMの記録を照合し、Zenodo本文の直接再取得は不可。NASA MODIS陸域V7の個別製品は提供版を確認できず保留。英国の超過死亡推計手法は適用予定の公表として確認し、既存データの更新には計上しなかった。原データ取得なし。"
     }
   ]
 }
