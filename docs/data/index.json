@@ -4,7 +4,7 @@
     "2026-11",
     "2026-12"
   ],
-  "updated_at": "2026-12-17T09:23:25+09:00",
+  "updated_at": "2026-12-18T09:28:33+09:00",
   "datasets": [
     {
       "id": "ait-global-no2",
@@ -351,6 +351,14 @@
       "access_url": "https://doi.org/10.6084/m9.figshare.31249708"
     },
     {
+      "id": "french-research-fleet-gnss-iwv",
+      "title": "Integrated Water Vapor contents from GNSS observations collected onboard research vessels of the French Oceanographic Fleet",
+      "publisher": "Aurélie Panetier and Pierre Bosser",
+      "category": "climate",
+      "identifier": "10.25326/876",
+      "access_url": "https://doi.org/10.25326/876"
+    },
+    {
       "id": "gedi-grid-6km",
       "title": "Gridded GEDI Vegetation Structure Metrics and Biomass Density, 6KM",
       "publisher": "NASA / LARSE",
@@ -567,6 +575,14 @@
       "access_url": "https://research-opendata.gsi.go.jp/tech_data/2026-002-G/2026-002-G-lp.html"
     },
     {
+      "id": "gsi-kumamoto-earthquake-2026",
+      "title": "令和8年（2026年）熊本地震に伴う地殻変動：GNSS・SAR・震源断層モデル",
+      "publisher": "国土地理院",
+      "category": "hazards",
+      "identifier": "10.57499/RESEARCH_2026_008",
+      "access_url": "https://research-opendata.gsi.go.jp/tech_data/2026-008-C/2026-008-C-lp.html"
+    },
+    {
       "id": "gsi-municipal-hazard-link-index",
       "title": "わがまちハザードマップ リンク先情報",
       "publisher": "国土交通省・国土地理院",
@@ -773,6 +789,14 @@
       "category": "health",
       "identifier": null,
       "access_url": "https://www.mhlw.go.jp/toukei/saikin/hw/c-hoken/24/dl/R06gaikyo.pdf"
+    },
+    {
+      "id": "jp-construction-activity",
+      "title": "建設総合統計",
+      "publisher": "国土交通省",
+      "category": "socioeconomic",
+      "identifier": "e-Stat:00600260",
+      "access_url": "https://www.e-stat.go.jp/stat-search/files?layout=dataset&toukei=00600260"
     },
     {
       "id": "jp-construction-orders-survey",
@@ -1141,6 +1165,14 @@
       "category": "climate",
       "identifier": "10.5281/zenodo.17778992",
       "access_url": "https://doi.org/10.5281/zenodo.17778992"
+    },
+    {
+      "id": "malibu3d",
+      "title": "MALiBU3D",
+      "publisher": "Louis Geist et al.",
+      "category": "geoai",
+      "identifier": "LouisGeist/MALiBU3D",
+      "access_url": "https://huggingface.co/datasets/LouisGeist/MALiBU3D"
     },
     {
       "id": "map-access-city",
@@ -1599,6 +1631,14 @@
       "access_url": "https://doi.org/10.5281/zenodo.18280747"
     },
     {
+      "id": "surf-us-urban-surface-cover",
+      "title": "SURF: A sub-meter urban surface-cover dataset and reusable segmentation model for 50 U.S. cities",
+      "publisher": "Jingyan Huang et al.",
+      "category": "urban",
+      "identifier": "10.5281/zenodo.21745105",
+      "access_url": "https://doi.org/10.5281/zenodo.21745105"
+    },
+    {
       "id": "sysu-twsa",
       "title": "SYSU TWSA v1.0 global terrestrial water storage anomalies",
       "publisher": "Yuhao Xiong ほか",
@@ -1679,6 +1719,14 @@
       "access_url": "https://doi.org/10.5281/zenodo.15827789"
     },
     {
+      "id": "uk-ons-monthly-death-registrations",
+      "title": "Deaths registered monthly in England and Wales",
+      "publisher": "Office for National Statistics (ONS)",
+      "category": "health",
+      "identifier": null,
+      "access_url": "https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/datasets/monthlyfiguresondeathsregisteredbyareaofusualresidence/2026"
+    },
+    {
       "id": "uk-ons-weekly-death-registrations",
       "title": "Deaths registered weekly in England and Wales, provisional",
       "publisher": "Office for National Statistics (ONS)",
@@ -1717,6 +1765,14 @@
       "category": "administrative",
       "identifier": "TIGER/2026/States",
       "access_url": "https://developers.google.com/earth-engine/datasets/catalog/TIGER_2026_States"
+    },
+    {
+      "id": "us-tiger-tracts-2026",
+      "title": "TIGER: US Census Tracts 2026",
+      "publisher": "United States Census Bureau",
+      "category": "administrative",
+      "identifier": "TIGER/2026/TRACT",
+      "access_url": "https://developers.google.com/earth-engine/datasets/catalog/TIGER_2026_TRACT"
     },
     {
       "id": "usda-solus100",
@@ -1789,6 +1845,14 @@
       "category": "health",
       "identifier": null,
       "access_url": "https://www.who.int/data/global-health-estimates"
+    },
+    {
+      "id": "who-score-health-data-2025",
+      "title": "SCORE Assessment Country Summary, 2025",
+      "publisher": "World Health Organization",
+      "category": "health",
+      "identifier": null,
+      "access_url": "https://www.who.int/data/data-collection-tools/score/2025/summaries"
     },
     {
       "id": "who-world-health-2026",
@@ -1880,6 +1944,7 @@
     "fao-gaul-2025-l2--2026-09-23--catalog_added",
     "forest-disturbance-regimes--2026-08-18--research_publication",
     "fr-little-ice-age-glacier-inventory--2026-12-14--research_publication",
+    "french-research-fleet-gnss-iwv--2026-12-17--research_publication",
     "gedi-l2a-vector-v3--2026-12-10--catalog_added",
     "gedi-l2b-vector-v3--2026-12-10--catalog_added",
     "gee-lhscat--2026-12-10--catalog_added",
@@ -1910,6 +1975,7 @@
     "gsi-historic-terrain--2026-05-28--data_update",
     "gsi-historic-terrain--2026-07-16--data_update",
     "gsi-historic-terrain--2026-09-08--format_update",
+    "gsi-kumamoto-earthquake-2026--2026-10-16--new_dataset",
     "gsi-municipal-hazard-link-index--2026-11-27--data_update",
     "gsi-slope-quartermesh--2026-09-11--new_dataset",
     "gsi-tohoku-gnss-aseismic--2026-09-02--new_dataset",
@@ -1951,6 +2017,7 @@
     "jp-building-starts--2026-12-10--access_update",
     "jp-cancer-stat--2026-04-01--data_update",
     "jp-community-health--2026-03-17--data_update",
+    "jp-construction-activity--2026-12-17--data_update",
     "jp-construction-orders-survey--2026-12-10--data_update",
     "jp-consumer-price-index--2026-11-20--data_update",
     "jp-consumer-price-index--2026-11-27--data_update",
@@ -2008,6 +2075,7 @@
     "lhsif--2026-01-05--research_publication",
     "lsa-saf-endvi--2026-10-15--format_update",
     "lst-gapless-daily-1km--2026-09-04--research_publication",
+    "malibu3d--2026-12-11--research_publication",
     "map-access-city--2026-02-03--catalog_added",
     "map-access-health--2026-02-03--catalog_added",
     "miyagi-bed-function-report--2026-04-20--data_update",
@@ -2077,6 +2145,7 @@
     "spei-base-211--2026-06-24--catalog_added",
     "srec-sea-surface-salinity-v1--2026-12-16--research_publication",
     "sstci-daily--2026-11-03--research_publication",
+    "surf-us-urban-surface-cover--2026-12-16--research_publication",
     "sysu-twsa--2026-07-03--research_publication",
     "tallo-v1--2026-09-09--catalog_added",
     "tibetan-plateau-aerosol-lidar-2021-2024--2026-12-02--research_publication",
@@ -2087,12 +2156,14 @@
     "tplakes-multivariable--2026-12-15--research_publication",
     "tsukuba-roadkill--2026-10-05--research_announcement",
     "twstore--2026-03-09--research_publication",
+    "uk-ons-monthly-death-registrations--2026-12-17--data_update",
     "uk-ons-weekly-death-registrations--2026-12-09--data_update",
     "uk-ons-weekly-death-registrations--2026-12-16--data_update",
     "us-agricultural-liming--2026-11-24--research_publication",
     "us-census-idb--2026-11-05--data_update",
     "us-tiger-counties-2026--2026-12-10--catalog_added",
     "us-tiger-states-2026--2026-12-10--catalog_added",
+    "us-tiger-tracts-2026--2026-12-15--catalog_added",
     "usda-solus100--2026-03-31--catalog_added",
     "usfs-tcc-v2025-6--2026-06-16--catalog_added",
     "viirs-albedo-1km--2026-08-25--catalog_added",
@@ -2102,6 +2173,7 @@
     "wb-pip--2026-09-22--data_update",
     "wb-wdi--2026-10-08--data_update",
     "who-global-health-estimates-2023--2026-10-02--data_update",
+    "who-score-health-data-2025--2026-12-17--research_announcement",
     "who-world-health-2026--2026-05-13--research_announcement",
     "who-world-malaria-2026-annexes--2026-12-09--new_version",
     "worldpop-r2025a-100m--2026-10-27--catalog_added",
@@ -2126,6 +2198,7 @@
     "daily-2026-12-15",
     "daily-2026-12-16",
     "daily-2026-12-17",
+    "daily-2026-12-18",
     "initialize-2026-11-26"
   ]
 }

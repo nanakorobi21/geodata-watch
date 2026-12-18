@@ -2449,6 +2449,354 @@
         ],
         "caution": "観測情報に基づく再構成値。格子間隔と実効解像度を区別し、沿岸での適用性を確認する。"
       }
+    },
+    {
+      "id": "malibu3d",
+      "title": "MALiBU3D",
+      "category": "geoai",
+      "publisher": "Louis Geist et al.",
+      "provider": "LouisGeist / Hugging Face",
+      "region": "France",
+      "spatial_coverage": "フランス本土の都市・農地・森林・山地など約2,213 km²",
+      "resolution": "航空レーザー点群。平均約27点/m²",
+      "temporal_coverage": "2021〜2025年の点群。航空写真の撮影年はタイル別に確認",
+      "format": "ZIP内にNumPy配列と一部のGeoPackage。タイル一覧はCSV・Parquet",
+      "access_status": "public",
+      "license": "etalab-2.0",
+      "tags": [
+        "航空レーザー測量",
+        "三次元点群",
+        "森林被覆",
+        "道路網",
+        "モデル検証"
+      ],
+      "summary_ja": "フランス本土約2,213 km²の航空レーザー点群に、土地被覆、森林被覆、自然生息環境、道路網、地表からの高さのラベルを付けたベンチマーク。",
+      "use_ja": "樹木や建物の立体構造を推定する手法を比較し、街区ごとの緑陰や建物密度を測るモデルの検証に使える。",
+      "access_url": "https://huggingface.co/datasets/LouisGeist/MALiBU3D",
+      "source_id": "malibu3d-project",
+      "identifier": "LouisGeist/MALiBU3D",
+      "first_seen_at": "2026-12-18T09:28:33+09:00",
+      "last_verified_at": "2026-12-18T09:28:33+09:00",
+      "status": "active",
+      "ja": {
+        "title": "MALiBU3D フランスのラベル付き航空レーザー点群",
+        "coverage": "フランス本土の都市・農地・森林・山地など約2,213 km²",
+        "resolution": "航空レーザー点群。平均約27点/m²",
+        "period": "2021〜2025年の点群。航空写真の撮影年はタイル別に確認",
+        "format": "ZIP内にNumPy配列と一部のGeoPackage。タイル一覧はCSV・Parquet",
+        "tags": [
+          "航空レーザー測量",
+          "三次元点群",
+          "森林被覆",
+          "道路網",
+          "モデル検証"
+        ],
+        "caution": "対象は選定地域。地表からの高さや生息環境のラベルがないタイルもあるため、利用前にタイル一覧を確認する。"
+      }
+    },
+    {
+      "id": "jp-construction-activity",
+      "title": "建設総合統計",
+      "category": "socioeconomic",
+      "publisher": "国土交通省",
+      "provider": "国土交通省／e-Stat",
+      "region": "Japan",
+      "spatial_coverage": "日本全国。地域別・都道府県別の集計を含む",
+      "resolution": "都道府県などの集計表・月次",
+      "temporal_coverage": "月次系列。今回の公表分は2026年10月",
+      "format": "Excel・e-Statデータベース。概要はPDF",
+      "access_status": "public",
+      "license": "e-Stat利用規約（出典を記載）",
+      "tags": [
+        "建設工事",
+        "都道府県",
+        "地域経済",
+        "月次統計"
+      ],
+      "summary_ja": "着工・受注時の工事費を工事の進捗に応じて配分し、月ごとの建設工事出来高を地域や工事の種類別に推計する。",
+      "use_ja": "建設活動の増減を地域単位で比較し、騒音や大気観測の時系列を解釈する補助指標にできる。",
+      "access_url": "https://www.e-stat.go.jp/stat-search/files?layout=dataset&toukei=00600260",
+      "source_id": "mlit",
+      "identifier": "e-Stat:00600260",
+      "first_seen_at": "2026-12-18T09:28:33+09:00",
+      "last_verified_at": "2026-12-18T09:28:33+09:00",
+      "status": "active",
+      "ja": {
+        "title": "建設総合統計 地域別の建設工事出来高",
+        "coverage": "日本全国。地域別・都道府県別の集計を含む",
+        "resolution": "都道府県などの集計表・月次",
+        "period": "月次系列。今回の公表分は2026年10月",
+        "format": "Excel・e-Statデータベース。概要はPDF",
+        "tags": [
+          "建設工事",
+          "都道府県",
+          "地域経済",
+          "月次統計"
+        ],
+        "caution": "工事場所ごとの実測値ではなく進捗をもとにした推計値。過去値が遡及改定される。"
+      }
+    },
+    {
+      "id": "french-research-fleet-gnss-iwv",
+      "title": "Integrated Water Vapor contents from GNSS observations collected onboard research vessels of the French Oceanographic Fleet",
+      "category": "climate",
+      "publisher": "Aurélie Panetier and Pierre Bosser",
+      "provider": "AERIS",
+      "region": "Global ocean cruise tracks",
+      "spatial_coverage": "世界の沿岸・外洋のうち、フランスの海洋観測船8隻が航行した範囲",
+      "resolution": "航路上の観測点。配布データの時間間隔は配布先で確認",
+      "temporal_coverage": "2015〜2024年",
+      "format": "配布先で確認",
+      "access_status": "unknown",
+      "license": "要確認",
+      "tags": [
+        "可降水量",
+        "海洋観測",
+        "衛星測位",
+        "気象再解析"
+      ],
+      "summary_ja": "フランス海洋観測船8隻の衛星測位観測から、沿岸・外洋の航路上で大気柱全体の水蒸気量を推定したデータ。",
+      "use_ja": "沿岸部で使う気象再解析の水蒸気量を、陸上観測の少ない海上区間と照合するために使える。",
+      "access_url": "https://doi.org/10.25326/876",
+      "source_id": "essd",
+      "identifier": "10.25326/876",
+      "first_seen_at": "2026-12-18T09:28:33+09:00",
+      "last_verified_at": "2026-12-18T09:28:33+09:00",
+      "status": "active",
+      "ja": {
+        "title": "フランス海洋観測船の航路別可降水量",
+        "coverage": "世界の沿岸・外洋のうち、フランスの海洋観測船8隻が航行した範囲",
+        "resolution": "航路上の観測点。配布データの時間間隔は配布先で確認",
+        "period": "2015〜2024年",
+        "format": "配布先で確認",
+        "tags": [
+          "可降水量",
+          "海洋観測",
+          "衛星測位",
+          "気象再解析"
+        ],
+        "caution": "航路や航海日程によって観測の偏りと欠測がある。原著のデータDOIを確認し、配布ページの直接取得と利用条件の確認は未了。"
+      }
+    },
+    {
+      "id": "gsi-kumamoto-earthquake-2026",
+      "title": "令和8年（2026年）熊本地震に伴う地殻変動：GNSS・SAR・震源断層モデル",
+      "category": "hazards",
+      "publisher": "国土地理院",
+      "provider": "国土地理院 地理地殻活動研究センター 地殻変動研究室",
+      "region": "Kumamoto, Japan",
+      "spatial_coverage": "2026年熊本地震の観測・解析対象域",
+      "resolution": "GNSSの測点・SARの格子・断層モデル。格子間隔は配布先で確認",
+      "temporal_coverage": "2026年熊本地震の前後。観測の詳細日付は配布先で確認",
+      "format": "GeoTIFF・ASCII",
+      "access_status": "public",
+      "license": "国土地理院コンテンツ利用規約（公共データ利用規約 第1.0版。出典等の条件あり）",
+      "tags": [
+        "熊本",
+        "地震",
+        "地殻変動",
+        "衛星レーダー",
+        "衛星測位"
+      ],
+      "summary_ja": "2026年熊本地震に伴う地殻変動のGNSS・SAR解析値と、観測をもとに作成した震源断層モデルの数値データ。",
+      "use_ja": "地震後の避難・受診動向の地域差を検討する際、地殻変動の空間分布を地震関連の背景指標として重ねられる。",
+      "access_url": "https://research-opendata.gsi.go.jp/tech_data/2026-008-C/2026-008-C-lp.html",
+      "source_id": "gsi-research",
+      "identifier": "10.57499/RESEARCH_2026_008",
+      "first_seen_at": "2026-12-18T09:28:33+09:00",
+      "last_verified_at": "2026-12-18T09:28:33+09:00",
+      "status": "active",
+      "ja": {
+        "title": "2026年熊本地震の地殻変動と震源断層モデル",
+        "coverage": "2026年熊本地震の観測・解析対象域",
+        "resolution": "GNSSの測点・SARの格子・断層モデル。格子間隔は配布先で確認",
+        "period": "2026年熊本地震の前後。観測の詳細日付は配布先で確認",
+        "format": "GeoTIFF・ASCII",
+        "tags": [
+          "熊本",
+          "地震",
+          "地殻変動",
+          "衛星レーダー",
+          "衛星測位"
+        ],
+        "caution": "地殻変動量と揺れの強さは異なる。被害や健康指標との比較には、震度等の資料も照合する。"
+      }
+    },
+    {
+      "id": "surf-us-urban-surface-cover",
+      "title": "SURF: A sub-meter urban surface-cover dataset and reusable segmentation model for 50 U.S. cities",
+      "category": "urban",
+      "publisher": "Jingyan Huang et al.",
+      "provider": "Jingyan Huang et al. / Zenodo",
+      "region": "United States",
+      "spatial_coverage": "米国の人口上位50都市",
+      "resolution": "サブメートル級の分類画像。100 m格子の面積割合集計も収録",
+      "temporal_coverage": "原画像は2022〜2024年",
+      "format": "分類PNG・集計CSV・地理参照用のタイル目録を圧縮配布",
+      "access_status": "unknown",
+      "license": "要確認",
+      "tags": [
+        "都市環境",
+        "樹冠",
+        "不透水面",
+        "航空写真",
+        "暑熱"
+      ],
+      "summary_ja": "米国の人口上位50都市について、航空写真から建物、道路などの不透水面、駐車場、樹冠、草地、水面を分類したデータ。",
+      "use_ja": "居住地区ごとの樹冠率と不透水面率を集計し、暑熱や雨水流出の地域差を調べる説明変数に使える。",
+      "access_url": "https://doi.org/10.5281/zenodo.21745105",
+      "source_id": "scientific-data",
+      "identifier": "10.5281/zenodo.21745105",
+      "first_seen_at": "2026-12-18T09:28:33+09:00",
+      "last_verified_at": "2026-12-18T09:28:33+09:00",
+      "status": "active",
+      "ja": {
+        "title": "SURF 米国50都市のサブメートル地表被覆",
+        "coverage": "米国の人口上位50都市",
+        "resolution": "サブメートル級の分類画像。100 m格子の面積割合集計も収録",
+        "period": "原画像は2022〜2024年",
+        "format": "分類PNG・集計CSV・地理参照用のタイル目録を圧縮配布",
+        "tags": [
+          "都市環境",
+          "樹冠",
+          "不透水面",
+          "航空写真",
+          "暑熱"
+        ],
+        "caution": "分類は画像からのモデル推定。原著のデータDOIを確認し、Zenodo配布ページの直接取得とデータの利用条件の確認は未了。"
+      }
+    },
+    {
+      "id": "who-score-health-data-2025",
+      "title": "SCORE Assessment Country Summary, 2025",
+      "category": "health",
+      "publisher": "World Health Organization",
+      "provider": "World Health Organization",
+      "region": "Global",
+      "spatial_coverage": "評価対象は世界145か国。国・地域別の要約を提供",
+      "resolution": "国・地域単位",
+      "temporal_coverage": "2025年評価。基礎情報は2018〜2024年",
+      "format": "公開ダッシュボード・国別要約のダウンロード",
+      "access_status": "public",
+      "license": "要確認（WHOの刊行物は原則 CC BY-NC-SA 3.0 IGO。国別資料・ダッシュボードの個別条件は要確認）",
+      "tags": [
+        "保健情報システム",
+        "死亡登録",
+        "国際比較",
+        "公的統計",
+        "データ品質"
+      ],
+      "summary_ja": "出生・死亡・死因の登録能力、保健分野の調査や監視、データ利用など、保健情報システムの整備状況を国・地域別にまとめた評価。",
+      "use_ja": "死亡統計などを国際比較するときに、登録体制やヘルスデータの利用可能性の違いを解釈する補助資料にできる。",
+      "access_url": "https://www.who.int/data/data-collection-tools/score/2025/summaries",
+      "source_id": "who",
+      "identifier": null,
+      "first_seen_at": "2026-12-18T09:28:33+09:00",
+      "last_verified_at": "2026-12-18T09:28:33+09:00",
+      "status": "active",
+      "ja": {
+        "title": "WHO SCORE 2025 国・地域別の保健情報システム評価",
+        "coverage": "評価対象は世界145か国。国・地域別の要約を提供",
+        "resolution": "国・地域単位",
+        "period": "2025年評価。基礎情報は2018〜2024年",
+        "format": "公開ダッシュボード・国別要約のダウンロード",
+        "tags": [
+          "保健情報システム",
+          "死亡登録",
+          "国際比較",
+          "公的統計",
+          "データ品質"
+        ],
+        "caution": "登録や情報活用の体制を評価した指標。死亡率の国際比較では、別途、死亡統計と登録の完全性を確認する。"
+      }
+    },
+    {
+      "id": "uk-ons-monthly-death-registrations",
+      "title": "Deaths registered monthly in England and Wales",
+      "category": "health",
+      "publisher": "Office for National Statistics (ONS)",
+      "provider": "Office for National Statistics (ONS)",
+      "region": "England and Wales",
+      "spatial_coverage": "イングランドとウェールズ",
+      "resolution": "地域・郡・地方自治体・ロンドンの区などの月次集計",
+      "temporal_coverage": "リンク先は2026年版。過去年版は系列ページから参照",
+      "format": "表計算ファイル（XLSX）",
+      "access_status": "public",
+      "license": "Open Government Licence（ONS利用規約。出典表示などの条件あり）",
+      "tags": [
+        "死亡登録",
+        "月次統計",
+        "居住地",
+        "自治体",
+        "英国"
+      ],
+      "summary_ja": "イングランドとウェールズの月別死亡登録件数を、通常の居住地に基づき、地域や地方自治体などの単位で集計する。",
+      "use_ja": "自治体別人口を分母に、死亡登録の季節変動や広域の気象・大気汚染指標との時間的な対応を調べられる。",
+      "access_url": "https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/datasets/monthlyfiguresondeathsregisteredbyareaofusualresidence/2026",
+      "source_id": "uk-ons",
+      "identifier": null,
+      "first_seen_at": "2026-12-18T09:28:33+09:00",
+      "last_verified_at": "2026-12-18T09:28:33+09:00",
+      "status": "active",
+      "ja": {
+        "title": "イングランド・ウェールズの居住地別月次死亡登録",
+        "coverage": "イングランドとウェールズ",
+        "resolution": "地域・郡・地方自治体・ロンドンの区などの月次集計",
+        "period": "リンク先は2026年版。過去年版は系列ページから参照",
+        "format": "表計算ファイル（XLSX）",
+        "tags": [
+          "死亡登録",
+          "月次統計",
+          "居住地",
+          "自治体",
+          "英国"
+        ],
+        "caution": "登録月は死亡発生月とずれることがある。直近の数字は再集計されるため、使用した版を記録する。"
+      }
+    },
+    {
+      "id": "us-tiger-tracts-2026",
+      "title": "TIGER: US Census Tracts 2026",
+      "category": "administrative",
+      "publisher": "United States Census Bureau",
+      "provider": "United States Census Bureau / Google Earth Engine",
+      "region": "United States",
+      "spatial_coverage": "米国、ワシントンD.C.、プエルトリコおよび島嶼地域",
+      "resolution": "国勢調査区ポリゴン。都市部ではおおむね近隣地区に相当",
+      "temporal_coverage": "2026年版",
+      "format": "Earth Engineのベクトルデータ（FeatureCollection）",
+      "access_status": "registration",
+      "license": "U.S. Census Bureau Terms of Service（Earth Engine経由では同サービスの条件も適用）",
+      "tags": [
+        "国勢調査区",
+        "地理識別子",
+        "境界データ",
+        "米国",
+        "地域集計"
+      ],
+      "summary_ja": "米国国勢調査の小地域区画を表す2026年版ポリゴン。GEOIDと陸域・水域面積などの属性を持つ。",
+      "use_ja": "小地域コードで人口や社会経済指標を結合し、衛星由来の緑地や気温を対応する区画に集計できる。",
+      "access_url": "https://developers.google.com/earth-engine/datasets/catalog/TIGER_2026_TRACT",
+      "source_id": "gee",
+      "identifier": "TIGER/2026/TRACT",
+      "first_seen_at": "2026-12-18T09:28:33+09:00",
+      "last_verified_at": "2026-12-18T09:28:33+09:00",
+      "status": "active",
+      "ja": {
+        "title": "米国国勢調査の小地域境界 TIGER 2026",
+        "coverage": "米国、ワシントンD.C.、プエルトリコおよび島嶼地域",
+        "resolution": "国勢調査区ポリゴン。都市部ではおおむね近隣地区に相当",
+        "period": "2026年版",
+        "format": "Earth Engineのベクトルデータ（FeatureCollection）",
+        "tags": [
+          "国勢調査区",
+          "地理識別子",
+          "境界データ",
+          "米国",
+          "地域集計"
+        ],
+        "caution": "コネティカット州では郡相当区分の変更がGEOIDの結合に影響する。比較年の境界とコードを照合する。"
+      }
     }
   ],
   "events": [
@@ -3655,6 +4003,143 @@
           "kind": "catalog"
         }
       ]
+    },
+    {
+      "id": "malibu3d--2026-12-11--research_publication",
+      "dataset_id": "malibu3d",
+      "date": "2026-12-11",
+      "date_basis": "paper_publication",
+      "type": "research_publication",
+      "evidence_kind": "research_paper",
+      "title": "MALiBU3Dのプレプリントを公開",
+      "summary_ja": "航空レーザー点群の学習用データと評価法を報告。12月17日の専門ニュースを手がかりに原著と配布入口を確認した。",
+      "evidence_url": "https://arxiv.org/abs/2612.18889",
+      "observed_at": "2026-12-18T09:28:33+09:00",
+      "mode": "live",
+      "context_links": [
+        {
+          "label": "GeoInformaticsの紹介記事（12月17日）",
+          "url": "https://www.geoinformatics.com/malibu3d-offers-59-5-billion-labelled-aerial-lidar-points/",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "id": "jp-construction-activity--2026-12-17--data_update",
+      "dataset_id": "jp-construction-activity",
+      "date": "2026-12-17",
+      "date_basis": "official_posting",
+      "type": "data_update",
+      "evidence_kind": "official_statistics",
+      "title": "建設総合統計 2026年10月分を公表",
+      "summary_ja": "国土交通省が2026年10月分を公表。e-Statに時系列、地域別、公共工事の集計表が掲載された。",
+      "evidence_url": "https://www.mlit.go.jp/report/press/joho04_hh_001409.html",
+      "observed_at": "2026-12-18T09:28:33+09:00",
+      "mode": "live",
+      "context_links": [
+        {
+          "label": "e-Statの配布表一覧",
+          "url": "https://www.e-stat.go.jp/stat-search/files?layout=dataset&toukei=00600260",
+          "kind": "catalog"
+        }
+      ]
+    },
+    {
+      "id": "french-research-fleet-gnss-iwv--2026-12-17--research_publication",
+      "dataset_id": "french-research-fleet-gnss-iwv",
+      "date": "2026-12-17",
+      "date_basis": "paper_publication",
+      "type": "research_publication",
+      "evidence_kind": "research_paper",
+      "title": "フランス海洋観測船の可降水量データ論文を公開",
+      "summary_ja": "Earth System Science Dataが2015〜2024年の航路上の可降水量データを記述した論文を掲載。原著に記載されたAERISのデータDOIを登録した。",
+      "evidence_url": "https://essd.copernicus.org/articles/18/9691/2026/",
+      "observed_at": "2026-12-18T09:28:33+09:00",
+      "mode": "live"
+    },
+    {
+      "id": "gsi-kumamoto-earthquake-2026--2026-10-16--new_dataset",
+      "dataset_id": "gsi-kumamoto-earthquake-2026",
+      "date": "2026-10-16",
+      "date_basis": "official_release",
+      "type": "new_dataset",
+      "evidence_kind": "official_research_data",
+      "title": "熊本地震の地殻変動・震源断層モデル v1.0を公開",
+      "summary_ja": "国土地理院の公開日を採用。観測・モデルのファイル選択ページを確認した。",
+      "evidence_url": "https://research-opendata.gsi.go.jp/tech_data/2026-008-C/2026-008-C-lp.html",
+      "observed_at": "2026-12-18T09:28:33+09:00",
+      "mode": "live",
+      "context_links": [
+        {
+          "label": "Geospectの公開・更新情報",
+          "url": "https://geospect.jp/updates/",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "id": "surf-us-urban-surface-cover--2026-12-16--research_publication",
+      "dataset_id": "surf-us-urban-surface-cover",
+      "date": "2026-12-16",
+      "date_basis": "paper_publication",
+      "type": "research_publication",
+      "evidence_kind": "research_paper",
+      "title": "米国50都市の地表被覆データSURFの論文を公開",
+      "summary_ja": "Scientific Dataの査読済み早期公開版に記載された配布DOIとデータ構成を確認した。",
+      "evidence_url": "https://www.nature.com/articles/s41597-026-09044-8",
+      "observed_at": "2026-12-18T09:28:33+09:00",
+      "mode": "live"
+    },
+    {
+      "id": "who-score-health-data-2025--2026-12-17--research_announcement",
+      "dataset_id": "who-score-health-data-2025",
+      "date": "2026-12-17",
+      "date_basis": "announcement",
+      "type": "research_announcement",
+      "evidence_kind": "press_release",
+      "title": "WHOがSCORE 2025の評価結果を報道発表",
+      "summary_ja": "145か国を対象とする保健情報システム評価を発表。国別資料ページを確認した。報告書ページには2026年9月18日と記載されている。",
+      "evidence_url": "https://www.who.int/naoero/news/detail-global/17-12-2026-who-global-assessment-reveals-stronger-health-information-systems",
+      "observed_at": "2026-12-18T09:28:33+09:00",
+      "mode": "live",
+      "context_links": [
+        {
+          "label": "WHO SCORE 2025 資料一覧",
+          "url": "https://www.who.int/data/data-collection-tools/score/2025/documents",
+          "kind": "catalog"
+        },
+        {
+          "label": "国・地域別ダッシュボード",
+          "url": "https://www.who.int/data/data-collection-tools/score/2025/dashboard",
+          "kind": "catalog"
+        }
+      ]
+    },
+    {
+      "id": "uk-ons-monthly-death-registrations--2026-12-17--data_update",
+      "dataset_id": "uk-ons-monthly-death-registrations",
+      "date": "2026-12-17",
+      "date_basis": "official_posting",
+      "type": "data_update",
+      "evidence_kind": "official_statistics",
+      "title": "英国ONSの居住地別月次死亡登録 2026年版を更新",
+      "summary_ja": "イングランドとウェールズの2026年版に、12月17日付の定例更新が掲載された。",
+      "evidence_url": "https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/datasets/monthlyfiguresondeathsregisteredbyareaofusualresidence/2026",
+      "observed_at": "2026-12-18T09:28:33+09:00",
+      "mode": "live"
+    },
+    {
+      "id": "us-tiger-tracts-2026--2026-12-15--catalog_added",
+      "dataset_id": "us-tiger-tracts-2026",
+      "date": "2026-12-15",
+      "date_basis": "catalog_entry",
+      "type": "catalog_added",
+      "evidence_kind": "release_notes",
+      "title": "Earth Engineに米国国勢調査区の2026年版を追加",
+      "summary_ja": "Earth Engineのリリースノートに掲載されたカタログ追加日を記録した。",
+      "evidence_url": "https://developers.google.com/earth-engine/docs/data-catalog/release-notes#december_15_2026",
+      "observed_at": "2026-12-18T09:28:33+09:00",
+      "mode": "live"
     }
   ],
   "sources": [
@@ -3715,6 +4200,21 @@
       ],
       "status": "checked",
       "last_checked_at": "2026-12-16T09:21:09+09:00"
+    },
+    {
+      "id": "malibu3d-project",
+      "name": "MALiBU3D project",
+      "name_ja": "MALiBU3D 研究プロジェクト",
+      "scope": "France",
+      "url": "https://louisgeist.github.io/malibu/",
+      "kind": "Research project and public data",
+      "topics": [
+        "geoai",
+        "imagery",
+        "vegetation"
+      ],
+      "status": "checked",
+      "last_checked_at": "2026-12-18T09:28:33+09:00"
     }
   ],
   "runs": [
@@ -3993,6 +4493,39 @@
       "new_datasets": 4,
       "new_events": 5,
       "note_ja": "12/10〜12/17を重点に調査し、6月の未登録統計も遡及確認。地球観測・環境、社会・人口、集計健康・医療の3軸、現行15カテゴリーの登録件数を確認。GEE、Copernicus、NASA、国土地理院、宮城県・仙台市、統計局・e-Stat、国交省、厚労省、WHO、英国ONS、Scientific Data・ESSD、東北大学の発表とGeoInformatics・Geospectを探索。宮城・仙台の人口統計と厚労省の直近月報は既登録範囲。水害統計と市区町村統計はe-Statの配布入口を照合し、ONSの12/16更新は既存系列に追記。ClimITとSRECは著者記載のデータDOIを確認したがDryadとScience Data Bankの配布ページを直接取得できなかった。ClimITの利用条件は要確認、SRECのCC BY-NC 4.0はプレプリント記載。チリ地質・鉱業情報のIDE収載は提供機関の発表を確認したが、個別レイヤーの条件を精査できず保留。NASA MODIS陸域製品V7は追加対象の配布入口未確認。Copernicusのポータル保守告知はデータ更新に含めなかった。原データ取得なし。"
+    },
+    {
+      "id": "daily-2026-12-18",
+      "day": "2026-12-18",
+      "observed_at": "2026-12-18T09:28:33+09:00",
+      "mode": "live",
+      "status": "completed_partial",
+      "window_start": "2026-12-11",
+      "window_end": "2026-12-18",
+      "sources_checked": [
+        "cdse",
+        "essd",
+        "estat",
+        "gee",
+        "geoinformatics",
+        "geospect",
+        "gsi-research",
+        "malibu3d-project",
+        "mhlw",
+        "miyagi",
+        "mlit",
+        "nasa",
+        "oecd",
+        "scientific-data",
+        "sendai",
+        "statjp",
+        "uk-ons",
+        "un",
+        "who"
+      ],
+      "new_datasets": 8,
+      "new_events": 8,
+      "note_ja": "12/11〜12/18を重点に調査し、10月の国内災害データと9月のWHO報告書も遡及確認。地球観測・環境、社会・人口・社会経済、集計健康・死亡・医療の3軸と全15カテゴリーの現行件数を確認。宮城県・仙台市、国土地理院、国交省、総務省・e-Stat、厚労省、WHO、英国ONS、Eurostat、OECD、国連、Earth Engine、NASA、Copernicus、Scientific Data・ESSD、東北大学の研究発表、GeoInformatics・Geospectを探索。宮城・仙台の人口・保健統計と厚労省の直近月報は登録済み分を除外。全国CPIの11月分は確認時の結果ページに未掲載。国勢調査の人口移動集計は本日14時の公表予定。Eurostat死因統計は更新日の表示に相違があり保留。G空間情報センターの都市計画修正版は個別配布ページを取得できず保留。SURFと船舶可降水量は論文本文でデータDOIを確認したが、ZenodoとAERISの配布ページは直接取得できず利用条件は要確認。WHOは9月の報告書と12月の発表を区別し、米国国勢調査区はEarth Engineへの追加として記録。原データ取得なし。"
     }
   ]
 }
