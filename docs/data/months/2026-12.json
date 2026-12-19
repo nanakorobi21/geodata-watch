@@ -3061,6 +3061,314 @@
         ],
         "caution": "登録制度の対象人口や報告対象年は国によって異なる。死因分類の版と登録のカバー率を照合する。"
       }
+    },
+    {
+      "id": "gsi-municipal-area-survey",
+      "title": "全国都道府県市区町村別面積調",
+      "category": "administrative",
+      "publisher": "国土地理院",
+      "provider": "国土地理院",
+      "region": "Japan",
+      "spatial_coverage": "日本全国",
+      "resolution": "都道府県・市区町村単位。面積は平方キロメートル",
+      "temporal_coverage": "2026年10月1日時点の結果を公表。過去分のCSVは2014年以降",
+      "format": "報告書はPDF、過去の面積値にCSVあり",
+      "access_status": "public",
+      "license": "国土地理院技術資料の利用条件を参照。利用時は出典を表示",
+      "tags": [
+        "行政区域",
+        "自治体面積",
+        "人口密度",
+        "国土地理院",
+        "分母"
+      ],
+      "summary_ja": "電子国土基本図の行政界と海岸線から、都道府県・市区町村別の面積を算出して公表する。",
+      "use_ja": "人口や医療施設の集計を自治体面積で割り、人口密度や施設密度を求める際の分母にできる。",
+      "access_url": "https://www.gsi.go.jp/KOKUJYOHO/MENCHO-title.htm",
+      "source_id": "gsi",
+      "identifier": null,
+      "first_seen_at": "2026-12-20T08:41:52+09:00",
+      "last_verified_at": "2026-12-20T08:41:52+09:00",
+      "status": "active",
+      "ja": {
+        "title": "全国の都道府県・市区町村別面積",
+        "coverage": "日本全国",
+        "resolution": "都道府県・市区町村単位。面積は平方キロメートル",
+        "period": "2026年10月1日時点の結果を公表。過去分のCSVは2014年以降",
+        "format": "報告書はPDF、過去の面積値にCSVあり",
+        "tags": [
+          "行政区域",
+          "自治体面積",
+          "人口密度",
+          "国土地理院",
+          "分母"
+        ],
+        "caution": "境界未定地域の参考値や海岸線の測定方法を確認する。2026年10月分には東北の一時的浸水域の算出方法変更が反映された。"
+      }
+    },
+    {
+      "id": "jp-rail-transport-statistics",
+      "title": "鉄道輸送統計調査",
+      "category": "urban",
+      "publisher": "国土交通省",
+      "provider": "国土交通省 / e-Stat",
+      "region": "Japan",
+      "spatial_coverage": "日本の鉄道・軌道・索道",
+      "resolution": "月次。事業者区分など、集計単位は表によって異なる",
+      "temporal_coverage": "月次系列。今回の月報は2026年8月分",
+      "format": "統計表はExcel・e-Statデータベース、報告書はPDF",
+      "access_status": "public",
+      "license": "e-Stat利用規約。国土交通省は月報の統計数値を転載する場合に出典表示を指定",
+      "tags": [
+        "鉄道",
+        "公共交通",
+        "旅客輸送",
+        "貨物輸送",
+        "月次統計"
+      ],
+      "summary_ja": "鉄道・軌道・索道の輸送実績を調べ、旅客・貨物の数量、営業キロ、旅客人キロなどを公表する。",
+      "use_ja": "公共交通利用の月ごとの変化を把握し、地域の移動や受診需要の変化を解釈する補助資料にできる。",
+      "access_url": "https://www.e-stat.go.jp/stat-search/files?layout=dataset&toukei=00600350",
+      "source_id": "mlit",
+      "identifier": "e-Stat:00600350",
+      "first_seen_at": "2026-12-20T08:41:52+09:00",
+      "last_verified_at": "2026-12-20T08:41:52+09:00",
+      "status": "active",
+      "ja": {
+        "title": "鉄道輸送統計 旅客・貨物の月次集計",
+        "coverage": "日本の鉄道・軌道・索道",
+        "resolution": "月次。事業者区分など、集計単位は表によって異なる",
+        "period": "月次系列。今回の月報は2026年8月分",
+        "format": "統計表はExcel・e-Statデータベース、報告書はPDF",
+        "tags": [
+          "鉄道",
+          "公共交通",
+          "旅客輸送",
+          "貨物輸送",
+          "月次統計"
+        ],
+        "caution": "輸送実績の集計であり、利用者の居住地や駅別のアクセス条件は別資料で確認する。"
+      }
+    },
+    {
+      "id": "miyagi-vital-statistics-final",
+      "title": "人口動態統計（確定数）の概況（宮城県版）",
+      "category": "health",
+      "publisher": "宮城県",
+      "provider": "宮城県保健福祉総務課",
+      "region": "Miyagi, Japan",
+      "spatial_coverage": "宮城県全体、県内の広域圏・市区町村",
+      "resolution": "年次の地域別集計。死因や性別の区分は統計表ごとに確認",
+      "temporal_coverage": "年次資料。今回確認した確定表は2024年分",
+      "format": "集計表はExcel、解説はPDF",
+      "access_status": "public",
+      "license": "個別表の再利用条件は要確認（宮城県公式サイト利用案内）",
+      "tags": [
+        "宮城県",
+        "死亡",
+        "出生",
+        "人口動態",
+        "市区町村"
+      ],
+      "summary_ja": "宮城県の出生、死亡、婚姻、離婚などについて、確定数と率の年次推移、広域圏・市区町村別表、県全体の死因別集計を掲載する。",
+      "use_ja": "市区町村別の死亡や出生を地域の人口構成と照合し、県内の地域差を比較する際の基礎資料にできる。",
+      "access_url": "https://www.pref.miyagi.jp/life/jinkodoutai/index.html",
+      "source_id": "miyagi",
+      "identifier": null,
+      "first_seen_at": "2026-12-20T08:41:52+09:00",
+      "last_verified_at": "2026-12-20T08:41:52+09:00",
+      "status": "active",
+      "ja": {
+        "title": "宮城県の人口動態統計確定表",
+        "coverage": "宮城県全体、県内の広域圏・市区町村",
+        "resolution": "年次の地域別集計。死因や性別の区分は統計表ごとに確認",
+        "period": "年次資料。今回確認した確定表は2024年分",
+        "format": "集計表はExcel、解説はPDF",
+        "tags": [
+          "宮城県",
+          "死亡",
+          "出生",
+          "人口動態",
+          "市区町村"
+        ],
+        "caution": "粗死亡率は年齢構成の影響を受ける。率や死因別の比較では、分母・単位と各表の集計区分をそろえる。"
+      }
+    },
+    {
+      "id": "jp-disability-employment-report",
+      "title": "障害者雇用状況報告の集計結果",
+      "category": "socioeconomic",
+      "publisher": "厚生労働省",
+      "provider": "厚生労働省・都道府県労働局",
+      "region": "Japan",
+      "spatial_coverage": "全国。宮城県などの地域分は各労働局が公表",
+      "resolution": "年次。全国・労働局単位と企業・機関区分",
+      "temporal_coverage": "各年6月1日現在。今回の公表分は2026年",
+      "format": "公表資料と集計表はPDF",
+      "access_status": "public",
+      "license": "厚生労働省の公共データ利用規約（第1.0版）。別記のある資料は提供先の条件を参照",
+      "tags": [
+        "障害者雇用",
+        "宮城県",
+        "労働統計",
+        "社会参加",
+        "実雇用率"
+      ],
+      "summary_ja": "雇用義務のある事業主などの報告をもとに、民間企業・公的機関での障害者雇用数と実雇用率などを集計する。",
+      "use_ja": "宮城県などの地域別公表資料を用い、障害者の雇用環境と地域の就労支援の状況を比較できる。",
+      "access_url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000079194_00005.html",
+      "source_id": "mhlw",
+      "identifier": null,
+      "first_seen_at": "2026-12-20T08:41:52+09:00",
+      "last_verified_at": "2026-12-20T08:41:52+09:00",
+      "status": "active",
+      "ja": {
+        "title": "障害者雇用状況の年次集計 全国・労働局別",
+        "coverage": "全国。宮城県などの地域分は各労働局が公表",
+        "resolution": "年次。全国・労働局単位と企業・機関区分",
+        "period": "各年6月1日現在。今回の公表分は2026年",
+        "format": "公表資料と集計表はPDF",
+        "tags": [
+          "障害者雇用",
+          "宮城県",
+          "労働統計",
+          "社会参加",
+          "実雇用率"
+        ],
+        "caution": "実雇用率は法令の換算ルールに基づく。調査対象企業や法定雇用率の変更に注意して年次比較する。"
+      }
+    },
+    {
+      "id": "uk-flow15-river-discharge",
+      "title": "Sub-hourly river flow data observations from 1369 river gauges in the UK, 1948-2023 (UK-Flow15)",
+      "category": "water",
+      "publisher": "F. Fileni et al.",
+      "provider": "NERC EDS Environmental Information Data Centre",
+      "region": "United Kingdom",
+      "spatial_coverage": "英国の河川観測所1,369地点",
+      "resolution": "河川観測所単位・15分間隔",
+      "temporal_coverage": "1948〜2023年。地点ごとに異なる",
+      "format": "流量表はCSV、図はPNG",
+      "access_status": "public",
+      "license": "Open Government Licence（EIDCの利用条件に従い出典を表示）",
+      "tags": [
+        "河川流量",
+        "英国",
+        "洪水",
+        "観測所",
+        "品質管理"
+      ],
+      "summary_ja": "英国各地の河川流量について、観測機関ごとの時系列を共通形式に整理し、品質情報とともに提供する。",
+      "use_ja": "短時間の流量増加を捉え、洪水の発生前後を区切って生活圏の被災や公衆衛生指標を調べる際の背景情報にできる。",
+      "access_url": "https://doi.org/10.5285/211710ac-f01b-4b52-807f-373babb1c368",
+      "source_id": "uk-eidc",
+      "identifier": "10.5285/211710ac-f01b-4b52-807f-373babb1c368",
+      "first_seen_at": "2026-12-20T08:41:52+09:00",
+      "last_verified_at": "2026-12-20T08:41:52+09:00",
+      "status": "active",
+      "ja": {
+        "title": "UK-Flow15 英国の15分間隔河川流量",
+        "coverage": "英国の河川観測所1,369地点",
+        "resolution": "河川観測所単位・15分間隔",
+        "period": "1948〜2023年。地点ごとに異なる",
+        "format": "流量表はCSV、図はPNG",
+        "tags": [
+          "河川流量",
+          "英国",
+          "洪水",
+          "観測所",
+          "品質管理"
+        ],
+        "caution": "観測期間や欠測の程度は地点ごとに異なる。解析に使う期間は付属の品質情報とともに確認する。"
+      }
+    },
+    {
+      "id": "isimip3a-station-river-discharge",
+      "title": "ISIMIP3a bias-adjusted simulated historical and counterfactual river discharge at global observation network",
+      "category": "water",
+      "publisher": "Dánnell Quesada-Chacón et al.",
+      "provider": "ISIMIP Repository",
+      "region": "Global",
+      "spatial_coverage": "世界のGRDC河川観測網に対応する525地点",
+      "resolution": "観測所ID単位・日次",
+      "temporal_coverage": "1901〜2019年",
+      "format": "流量時系列はNetCDF",
+      "access_status": "unknown",
+      "license": "要確認（論文に記載されたデータDOIを確認。配布ページは直接取得できず）",
+      "tags": [
+        "河川流量",
+        "水文モデル",
+        "気候条件",
+        "洪水",
+        "渇水"
+      ],
+      "summary_ja": "世界の河川観測地点を対象に、実際の気候に基づくシミュレーションと反実仮想の気候条件を使ったシミュレーションの日別流量をまとめる。",
+      "use_ja": "流域の洪水・渇水条件を複数のモデル間で比較し、水関連の曝露評価がシナリオの選択にどれほど左右されるかを調べられる。",
+      "access_url": "https://doi.org/10.48364/ISIMIP.479424",
+      "source_id": "scientific-data",
+      "identifier": "10.48364/ISIMIP.479424",
+      "first_seen_at": "2026-12-20T08:41:52+09:00",
+      "last_verified_at": "2026-12-20T08:41:52+09:00",
+      "status": "active",
+      "ja": {
+        "title": "ISIMIP3a 全球観測地点の日別河川流量シミュレーション",
+        "coverage": "世界のGRDC河川観測網に対応する525地点",
+        "resolution": "観測所ID単位・日次",
+        "period": "1901〜2019年",
+        "format": "流量時系列はNetCDF",
+        "tags": [
+          "河川流量",
+          "水文モデル",
+          "気候条件",
+          "洪水",
+          "渇水"
+        ],
+        "caution": "モデルによる流量で、観測流量と区別する。補正の有無と使用した気候シナリオをそろえて比較する。"
+      }
+    },
+    {
+      "id": "us-tiger-tracts-2020-dhc",
+      "title": "TIGER: US Census Tracts 2020 DHC",
+      "category": "population",
+      "publisher": "United States Census Bureau",
+      "provider": "United States Census Bureau / Google Earth Engine",
+      "region": "United States",
+      "spatial_coverage": "米国50州、ワシントンD.C.、プエルトリコ、米領の島嶼地域",
+      "resolution": "国勢調査区ポリゴン",
+      "temporal_coverage": "2020年国勢調査",
+      "format": "Earth Engineのベクトルデータ（FeatureCollection）",
+      "access_status": "registration",
+      "license": "U.S. Census Bureau Terms of Service。Earth Engine経由では同サービスの利用条件も適用",
+      "tags": [
+        "国勢調査",
+        "人口構成",
+        "住宅",
+        "地域コード",
+        "米国"
+      ],
+      "summary_ja": "米国の2020年国勢調査の人口・住宅属性集計を、11桁の地域コードで同年の国勢調査区ポリゴンに結合した。",
+      "use_ja": "人口構成や住宅属性の地域集計を、緑地、大気汚染、暑熱などの地理データと同じ区画で照合できる。",
+      "access_url": "https://developers.google.com/earth-engine/datasets/catalog/TIGER_2020_Tracts_DHC",
+      "source_id": "gee",
+      "identifier": "TIGER/2020/Tracts_DHC",
+      "first_seen_at": "2026-12-20T08:41:52+09:00",
+      "last_verified_at": "2026-12-20T08:41:52+09:00",
+      "status": "active",
+      "ja": {
+        "title": "米国2020年国勢調査区の人口・住宅属性 DHC",
+        "coverage": "米国50州、ワシントンD.C.、プエルトリコ、米領の島嶼地域",
+        "resolution": "国勢調査区ポリゴン",
+        "period": "2020年国勢調査",
+        "format": "Earth Engineのベクトルデータ（FeatureCollection）",
+        "tags": [
+          "国勢調査",
+          "人口構成",
+          "住宅",
+          "地域コード",
+          "米国"
+        ],
+        "caution": "島嶼地域では提供されない属性がある。別年の境界に結合する場合は地域コードと境界の対応を確認する。"
+      }
     }
   ],
   "events": [
@@ -4585,6 +4893,132 @@
           "kind": "news"
         }
       ]
+    },
+    {
+      "id": "gsi-municipal-area-survey--2026-12-18--data_update",
+      "dataset_id": "gsi-municipal-area-survey",
+      "date": "2026-12-18",
+      "date_basis": "official_posting",
+      "type": "data_update",
+      "evidence_kind": "official_statistics",
+      "title": "全国面積調の2026年10月1日時点の結果を公表",
+      "summary_ja": "国土地理院が都道府県・市区町村別の面積を公表。東北の一時的浸水域に適用する算出方法が変わった。",
+      "evidence_url": "https://www.gsi.go.jp/KOKUJYOHO/MENCHO-title.htm",
+      "observed_at": "2026-12-20T08:41:52+09:00",
+      "mode": "live",
+      "context_links": [
+        {
+          "label": "過去の面積調とCSV配布案内",
+          "url": "https://www.gsi.go.jp/KOKUJYOHO/OLD-MENCHO-title.htm",
+          "kind": "catalog"
+        }
+      ]
+    },
+    {
+      "id": "jp-rail-transport-statistics--2026-12-18--data_update",
+      "dataset_id": "jp-rail-transport-statistics",
+      "date": "2026-12-18",
+      "date_basis": "official_posting",
+      "type": "data_update",
+      "evidence_kind": "official_statistics",
+      "title": "鉄道輸送統計月報の2026年8月分を公表",
+      "summary_ja": "国土交通省の月報と、e-Statの旅客・貨物統計表の公開日を照合した。",
+      "evidence_url": "https://www.mlit.go.jp/report/press/joho05_hh_000931.html",
+      "observed_at": "2026-12-20T08:41:52+09:00",
+      "mode": "live",
+      "context_links": [
+        {
+          "label": "e-Stat 鉄道輸送統計調査",
+          "url": "https://www.e-stat.go.jp/stat-search/files?layout=dataset&toukei=00600350",
+          "kind": "catalog"
+        }
+      ]
+    },
+    {
+      "id": "miyagi-vital-statistics-final--2026-01-09--data_update",
+      "dataset_id": "miyagi-vital-statistics-final",
+      "date": "2026-01-09",
+      "date_basis": "official_posting",
+      "type": "data_update",
+      "evidence_kind": "official_statistics",
+      "title": "宮城県の2024年人口動態統計確定表を公開",
+      "summary_ja": "宮城県版の掲載日を確認。広域圏・市区町村別の実数と率、県全体の死因別の表を確認した。",
+      "evidence_url": "https://www.pref.miyagi.jp/soshiki/hohusom/2025doutai.html",
+      "observed_at": "2026-12-20T08:41:52+09:00",
+      "mode": "live"
+    },
+    {
+      "id": "jp-disability-employment-report--2026-12-18--data_update",
+      "dataset_id": "jp-disability-employment-report",
+      "date": "2026-12-18",
+      "date_basis": "official_posting",
+      "type": "data_update",
+      "evidence_kind": "official_statistics",
+      "title": "2026年の障害者雇用状況集計を公表",
+      "summary_ja": "全国結果と、同じ調査時点に基づく宮城労働局の県内集計の公開を確認した。",
+      "evidence_url": "https://www.mhlw.go.jp/stf/newpage_78061.html",
+      "observed_at": "2026-12-20T08:41:52+09:00",
+      "mode": "live",
+      "context_links": [
+        {
+          "label": "宮城労働局の公表資料",
+          "url": "https://jsite.mhlw.go.jp/miyagi-roudoukyoku/1/180/houdou/pressShougai61_20261218.html",
+          "kind": "catalog"
+        }
+      ]
+    },
+    {
+      "id": "uk-flow15-river-discharge--2026-12-18--research_publication",
+      "dataset_id": "uk-flow15-river-discharge",
+      "date": "2026-12-18",
+      "date_basis": "paper_publication",
+      "type": "research_publication",
+      "evidence_kind": "research_paper",
+      "title": "UK-Flow15のデータ論文を掲載",
+      "summary_ja": "Earth System Science Dataの論文掲載日を採用。EIDCでのデータ公開日は2025年10月22日と別に確認した。",
+      "evidence_url": "https://essd.copernicus.org/articles/18/9741/2026/",
+      "observed_at": "2026-12-20T08:41:52+09:00",
+      "mode": "live",
+      "context_links": [
+        {
+          "label": "EIDCの配布ページ",
+          "url": "https://catalogue.ceh.ac.uk/documents/211710ac-f01b-4b52-807f-373babb1c368",
+          "kind": "catalog"
+        }
+      ]
+    },
+    {
+      "id": "isimip3a-station-river-discharge--2026-12-18--research_publication",
+      "dataset_id": "isimip3a-station-river-discharge",
+      "date": "2026-12-18",
+      "date_basis": "paper_publication",
+      "type": "research_publication",
+      "evidence_kind": "research_paper",
+      "title": "ISIMIP3aの日別河川流量データ論文を掲載",
+      "summary_ja": "Scientific Dataに掲載。原著のData RecordsとData availabilityから配布DOIと収録内容を確認した。",
+      "evidence_url": "https://www.nature.com/articles/s41597-026-08913-6",
+      "observed_at": "2026-12-20T08:41:52+09:00",
+      "mode": "live"
+    },
+    {
+      "id": "us-tiger-tracts-2020-dhc--2026-12-15--catalog_added",
+      "dataset_id": "us-tiger-tracts-2020-dhc",
+      "date": "2026-12-15",
+      "date_basis": "catalog_entry",
+      "type": "catalog_added",
+      "evidence_kind": "release_notes",
+      "title": "Earth Engineに米国2020年国勢調査の人口・住宅属性を追加",
+      "summary_ja": "2020年の国勢調査区境界と人口・住宅集計を結合した層がEarth Engineに追加された。",
+      "evidence_url": "https://developers.google.com/earth-engine/docs/data-catalog/release-notes#december_15_2026",
+      "observed_at": "2026-12-20T08:41:52+09:00",
+      "mode": "live",
+      "context_links": [
+        {
+          "label": "Earth Engineの収録項目",
+          "url": "https://developers.google.com/earth-engine/datasets/catalog/TIGER_2020_Tracts_DHC",
+          "kind": "catalog"
+        }
+      ]
     }
   ],
   "sources": [
@@ -4660,6 +5094,21 @@
       ],
       "status": "checked",
       "last_checked_at": "2026-12-18T09:28:33+09:00"
+    },
+    {
+      "id": "uk-eidc",
+      "name": "Environmental Information Data Centre (EIDC)",
+      "name_ja": "英国環境情報データセンター（EIDC）",
+      "scope": "United Kingdom / Global",
+      "url": "https://eidc.ac.uk/",
+      "kind": "Official research data repository",
+      "topics": [
+        "water",
+        "ecology",
+        "climate"
+      ],
+      "status": "checked",
+      "last_checked_at": "2026-12-20T08:41:52+09:00"
     }
   ],
   "runs": [
@@ -5004,6 +5453,39 @@
       "new_datasets": 6,
       "new_events": 9,
       "note_ja": "12/12〜12/19を重点に、2月のWHO死因統計、11月の東北沖GNSS、12/3の河川土砂プレプリントも遡及確認。地球観測・環境、社会経済・人口、集計健康・死亡・医療の3軸および全15カテゴリーの現行登録件数を確認。宮城県・仙台市、国土地理院、総務省・e-Stat、厚労省、国交省、WHO・英国ONS、Earth Engine・NASA・NSIDC・Copernicus、Scientific Data・ESSD、Zenodo・Mendeley Data・NLM、東北大学のプレスリリース、GeoInformatics・Geospectを探索。国勢調査の人口移動集計とCPIは公表済みの統計表を確認し既存系列に追記。仙台市のCPIは県の概要ページと新着表示の更新情報がそろわず、市別表はe-Statの入口を採用。チェリー川湿地は原著記載のZenodo DOIを確認したが配布ページ・利用条件を直接確認できず。全球河川土砂は原著・配布元の検索取得メタデータ・NLMの記録を照合し、Zenodo本文の直接再取得は不可。NASA MODIS陸域V7の個別製品は提供版を確認できず保留。英国の超過死亡推計手法は適用予定の公表として確認し、既存データの更新には計上しなかった。原データ取得なし。"
+    },
+    {
+      "id": "daily-2026-12-20",
+      "day": "2026-12-20",
+      "observed_at": "2026-12-20T08:41:52+09:00",
+      "mode": "live",
+      "status": "completed_partial",
+      "window_start": "2026-12-13",
+      "window_end": "2026-12-20",
+      "sources_checked": [
+        "cdse",
+        "essd",
+        "estat",
+        "gee",
+        "geoinformatics",
+        "geospect",
+        "gsi",
+        "jaxa",
+        "mhlw",
+        "miyagi",
+        "mlit",
+        "nasa",
+        "scientific-data",
+        "sendai",
+        "statjp",
+        "uk-eidc",
+        "uk-ons",
+        "who",
+        "zenodo"
+      ],
+      "new_datasets": 7,
+      "new_events": 7,
+      "note_ja": "12/13〜12/20を重点に、1月掲載の宮城県人口動態確定表も遡及確認。地球観測・環境、社会・人口・社会経済、集計健康・死亡・医療の3軸と全15カテゴリーの登録件数を確認。宮城県・仙台市、宮城労働局、国土地理院、総務省・e-Stat、厚労省、国交省、WHO・英国ONS、GEE、NASA・JAXA・Copernicus、Scientific Data・ESSD、EIDC・Zenodo、東北大学の研究発表、GeoInformatics・Geospectを探索。人口移動小地域集計は公表予定、CPIは12/19記録済み。面積調は最新概要と過去CSVの入口を分けて確認。UK-Flow15は論文掲載日とEIDC公開日を区別。ISIMIPは原著のデータDOIと仕様を確認したが配布ページを直接取得できず、利用条件は要確認。PASTUSは原著が指す配布版を照合しきれず保留。Copernicusの衛星運用通知とGeoServerのソフトウェア更新はデータ更新として扱わず、NASA MODIS陸域V7は個別提供版の確認ができず保留。原データ取得なし。"
     }
   ]
 }
