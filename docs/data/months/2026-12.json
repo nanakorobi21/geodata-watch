@@ -3369,6 +3369,272 @@
         ],
         "caution": "島嶼地域では提供されない属性がある。別年の境界に結合する場合は地域コードと境界の対応を確認する。"
       }
+    },
+    {
+      "id": "miyagi-agricultural-water-status",
+      "title": "宮城県内の農業用水の状況",
+      "category": "water",
+      "publisher": "宮城県",
+      "provider": "宮城県農村振興課",
+      "region": "Japan / Miyagi",
+      "spatial_coverage": "宮城県内の主要ダム・ため池と仙台観測所",
+      "resolution": "貯水は主要施設とその集計、降水・降雪は観測所の月別値",
+      "temporal_coverage": "複数年の調査時点別資料。今回確認分は2026年12月1日時点",
+      "format": "公式の概要ページとPDF資料",
+      "access_status": "public",
+      "license": "要確認（宮城県公式サイト・個別資料の利用条件を確認）",
+      "tags": [
+        "農業用水",
+        "貯水率",
+        "ダム",
+        "渇水",
+        "宮城県"
+      ],
+      "summary_ja": "宮城県内の主なダムとため池の貯水状況を、仙台観測所の降水・降雪情報とともに確認できる。",
+      "use_ja": "降水不足や農業用水の逼迫が生じた時期を特定し、地域の渇水や水関連の曝露を検討する際の背景資料に使える。",
+      "access_url": "https://www.pref.miyagi.jp/soshiki/nosonshin/yousui.html",
+      "source_id": "miyagi",
+      "identifier": null,
+      "first_seen_at": "2026-12-21T09:10:53+09:00",
+      "last_verified_at": "2026-12-21T09:10:53+09:00",
+      "status": "active",
+      "ja": {
+        "title": "宮城県の農業用水・貯水状況",
+        "coverage": "宮城県内の主要ダム・ため池と仙台観測所",
+        "resolution": "貯水は主要施設とその集計、降水・降雪は観測所の月別値",
+        "period": "複数年の調査時点別資料。今回確認分は2026年12月1日時点",
+        "format": "公式の概要ページとPDF資料",
+        "tags": [
+          "農業用水",
+          "貯水率",
+          "ダム",
+          "渇水",
+          "宮城県"
+        ],
+        "caution": "主要施設に対象が限られ、貯水率は水道の供給量や水質を示す指標ではない。"
+      }
+    },
+    {
+      "id": "miyagi-hospital-clinic-directory",
+      "title": "宮城県内の医療機関（病院・診療所）名簿",
+      "category": "health",
+      "publisher": "宮城県",
+      "provider": "宮城県",
+      "region": "Japan / Miyagi",
+      "spatial_coverage": "宮城県全域",
+      "resolution": "医療機関単位",
+      "temporal_coverage": "今回確認分は2026年10月1日現在",
+      "format": "施設種別ごとのExcel名簿",
+      "access_status": "public",
+      "license": "要確認（宮城県公式サイト・個別資料の利用条件を確認）",
+      "tags": [
+        "医療機関",
+        "病院",
+        "診療所",
+        "歯科",
+        "医療アクセス",
+        "宮城県"
+      ],
+      "summary_ja": "県内の病院と、医科・歯科の診療所を、施設の種類別に掲載する宮城県の名簿。",
+      "use_ja": "医療機関の地域分布を把握し、人口分布や移動時間と組み合わせて、医療へのアクセスを評価する際の入口にできる。",
+      "access_url": "https://www.pref.miyagi.jp/soshiki/iryou/iryoukikanmeibo.html",
+      "source_id": "miyagi",
+      "identifier": null,
+      "first_seen_at": "2026-12-21T09:10:53+09:00",
+      "last_verified_at": "2026-12-21T09:10:53+09:00",
+      "status": "active",
+      "ja": {
+        "title": "宮城県の病院・医科診療所・歯科診療所名簿",
+        "coverage": "宮城県全域",
+        "resolution": "医療機関単位",
+        "period": "今回確認分は2026年10月1日現在",
+        "format": "施設種別ごとのExcel名簿",
+        "tags": [
+          "医療機関",
+          "病院",
+          "診療所",
+          "歯科",
+          "医療アクセス",
+          "宮城県"
+        ],
+        "caution": "休止中の施設も含む。診療を受けられる施設として数える場合は稼働を確認する。"
+      }
+    },
+    {
+      "id": "jp-public-health-administration-services",
+      "title": "衛生行政報告例",
+      "category": "health",
+      "publisher": "厚生労働省",
+      "provider": "政府統計の総合窓口（e-Stat）",
+      "region": "Japan",
+      "spatial_coverage": "全国。表により都道府県、指定都市、中核市を掲載",
+      "resolution": "主に都道府県単位。指定都市・中核市は表により再掲",
+      "temporal_coverage": "年度報。今回確認分は2025年度",
+      "format": "統計表のCSV",
+      "access_status": "public",
+      "license": "e-Stat利用規約（出典を表示。個別の利用条件がある場合はそちらを確認）",
+      "tags": [
+        "衛生行政",
+        "公衆衛生",
+        "医療資源",
+        "助産所",
+        "都道府県"
+      ],
+      "summary_ja": "助産所や薬局の数、医療法に基づく立入検査、食品衛生に関わる活動などを年度単位で集計する。",
+      "use_ja": "人口当たりの助産所や薬局の分布を比較し、地域の医療資源の差を集計健康指標と照合できる。",
+      "access_url": "https://www.e-stat.go.jp/stat-search/files?data=1&layout=dataset&metadata=1&page=1&sort=year_month+desc&toukei=00450027&tstat=000001031469",
+      "source_id": "mhlw",
+      "identifier": "e-Stat:00450027",
+      "first_seen_at": "2026-12-21T09:10:53+09:00",
+      "last_verified_at": "2026-12-21T09:10:53+09:00",
+      "status": "active",
+      "ja": {
+        "title": "衛生行政報告例 医療・生活衛生の地域別集計",
+        "coverage": "全国。表により都道府県、指定都市、中核市を掲載",
+        "resolution": "主に都道府県単位。指定都市・中核市は表により再掲",
+        "period": "年度報。今回確認分は2025年度",
+        "format": "統計表のCSV",
+        "tags": [
+          "衛生行政",
+          "公衆衛生",
+          "医療資源",
+          "助産所",
+          "都道府県"
+        ],
+        "caution": "対象地域は表によって異なる。再掲された指定都市・中核市の数値を都道府県の計に足すと二重集計になる。"
+      }
+    },
+    {
+      "id": "us-tiger-block-groups-2026",
+      "title": "TIGER: US Census Block Groups (BG) 2026",
+      "category": "administrative",
+      "publisher": "United States Census Bureau",
+      "provider": "United States Census Bureau / Google Earth Engine",
+      "region": "United States",
+      "spatial_coverage": "米国50州、ワシントンD.C.、プエルトリコ、米領の島嶼地域",
+      "resolution": "国勢調査ブロックグループの境界ポリゴン",
+      "temporal_coverage": "境界の2026年版",
+      "format": "Earth Engineのベクトルデータ（FeatureCollection）",
+      "access_status": "registration",
+      "license": "U.S. Census Bureau Terms of Service。Earth Engine経由では登録と同サービスの利用条件を確認",
+      "tags": [
+        "国勢調査",
+        "小地域境界",
+        "地域コード",
+        "人口統計",
+        "米国"
+      ],
+      "summary_ja": "米国勢調査のブロックグループ境界242,748区画と、地域識別子・陸地面積などの属性を収録する。",
+      "use_ja": "地理コードを介して小地域の人口統計を結合し、暑熱や緑地への曝露を同じ小地域単位で集計するための境界として使える。",
+      "access_url": "https://developers.google.com/earth-engine/datasets/catalog/TIGER_2026_BG",
+      "source_id": "gee",
+      "identifier": "TIGER/2026/BG",
+      "first_seen_at": "2026-12-21T09:10:53+09:00",
+      "last_verified_at": "2026-12-21T09:10:53+09:00",
+      "status": "active",
+      "ja": {
+        "title": "米国国勢調査ブロックグループ境界 2026年版",
+        "coverage": "米国50州、ワシントンD.C.、プエルトリコ、米領の島嶼地域",
+        "resolution": "国勢調査ブロックグループの境界ポリゴン",
+        "period": "境界の2026年版",
+        "format": "Earth Engineのベクトルデータ（FeatureCollection）",
+        "tags": [
+          "国勢調査",
+          "小地域境界",
+          "地域コード",
+          "人口統計",
+          "米国"
+        ],
+        "caution": "コネティカット州では郡に相当する区画とコードが変更されており、2020年の境界や別製品と結合する際に対応関係を確認する。"
+      }
+    },
+    {
+      "id": "jp-general-survey-working-conditions",
+      "title": "就労条件総合調査",
+      "category": "socioeconomic",
+      "publisher": "厚生労働省",
+      "provider": "政府統計の総合窓口（e-Stat）",
+      "region": "Japan",
+      "spatial_coverage": "全国の常用労働者30人以上の民営企業を対象とした標本調査",
+      "resolution": "全国集計。企業規模、産業、労働組合の有無などで内訳を掲載",
+      "temporal_coverage": "今回確認分は2026年1月調査。設問ごとの対象期間は配布先で確認",
+      "format": "公表原表はCSV、結果概要はPDF",
+      "access_status": "public",
+      "license": "e-Stat利用規約（出典を表示。個別の利用条件がある場合はそちらを確認）",
+      "tags": [
+        "労働時間",
+        "休暇",
+        "労働費用",
+        "産業",
+        "社会経済"
+      ],
+      "summary_ja": "民営企業の労働時間制度、休日や休暇、賃金制度、労働費用について、産業や企業規模別の集計を提供する。",
+      "use_ja": "地域別の産業構成を用いる職業関連曝露の研究で、業種別の働き方について全国比較の背景資料にできる。",
+      "access_url": "https://www.e-stat.go.jp/statistics/00450099",
+      "source_id": "mhlw",
+      "identifier": "e-Stat:00450099",
+      "first_seen_at": "2026-12-21T09:10:53+09:00",
+      "last_verified_at": "2026-12-21T09:10:53+09:00",
+      "status": "active",
+      "ja": {
+        "title": "就労条件総合調査 労働時間・休暇・労働費用",
+        "coverage": "全国の常用労働者30人以上の民営企業を対象とした標本調査",
+        "resolution": "全国集計。企業規模、産業、労働組合の有無などで内訳を掲載",
+        "period": "今回確認分は2026年1月調査。設問ごとの対象期間は配布先で確認",
+        "format": "公表原表はCSV、結果概要はPDF",
+        "tags": [
+          "労働時間",
+          "休暇",
+          "労働費用",
+          "産業",
+          "社会経済"
+        ],
+        "caution": "確認した原表に地域別内訳はなく、小規模事業者や地域ごとの就労条件を評価するには別の統計が必要。"
+      }
+    },
+    {
+      "id": "calember-meh-global-active-fire",
+      "title": "Calember MEH: a MODIS-equivalent global active-fire record from VIIRS, 2000–2026",
+      "category": "hazards",
+      "publisher": "Sidant Chaturbedi, Sandesh Singh, and Basu Dev Ghimire",
+      "provider": "Zenodo",
+      "region": "Global",
+      "spatial_coverage": "全球",
+      "resolution": "平均約253平方キロメートルの六角形格子、月別。0.5度格子版も記載",
+      "temporal_coverage": "2000年11月〜2026年7月。2026年10月までの暫定値も記載",
+      "format": "プレプリントは集計表のCSVと0.5度格子版のNetCDFを記載。配布先で確認",
+      "access_status": "unknown",
+      "license": "要確認（プレプリントはデータをCC BY 4.0と記載。配布ページを直接確認できず）",
+      "tags": [
+        "火災検知",
+        "山火事",
+        "衛星観測",
+        "煙曝露",
+        "不確実性"
+      ],
+      "summary_ja": "衛星による火災検知点数をMODIS相当の尺度にそろえた月別全球データで、推定値の不確実性も提供するとされる。",
+      "use_ja": "森林火災が多かった時期と地域を比較し、風向や大気質の観測を併用した煙曝露解析の候補期間を選べる。",
+      "access_url": "https://doi.org/10.5281/zenodo.24548447",
+      "source_id": "essd",
+      "identifier": "10.5281/zenodo.24548447",
+      "first_seen_at": "2026-12-21T09:10:53+09:00",
+      "last_verified_at": "2026-12-21T09:10:53+09:00",
+      "status": "active",
+      "ja": {
+        "title": "Calember MEH 全球の月別火災検知点数",
+        "coverage": "全球",
+        "resolution": "平均約253平方キロメートルの六角形格子、月別。0.5度格子版も記載",
+        "period": "2000年11月〜2026年7月。2026年10月までの暫定値も記載",
+        "format": "プレプリントは集計表のCSVと0.5度格子版のNetCDFを記載。配布先で確認",
+        "tags": [
+          "火災検知",
+          "山火事",
+          "衛星観測",
+          "煙曝露",
+          "不確実性"
+        ],
+        "caution": "2020年以降はVIIRSからMODIS相当値に換算した推計で、検知点数は焼失面積や煙の濃度を示さない。配布ページ未確認。"
+      }
     }
   ],
   "events": [
@@ -5019,6 +5285,96 @@
           "kind": "catalog"
         }
       ]
+    },
+    {
+      "id": "miyagi-agricultural-water-status--2026-12-02--data_update",
+      "dataset_id": "miyagi-agricultural-water-status",
+      "date": "2026-12-02",
+      "date_basis": "official_posting",
+      "type": "data_update",
+      "evidence_kind": "official_statistics",
+      "title": "宮城県の農業用水・貯水状況（2026年12月1日現在）",
+      "summary_ja": "宮城県が主要ダム17か所と主要ため池9か所の貯水状況などを掲載した。観測時点は12月1日。",
+      "evidence_url": "https://www.pref.miyagi.jp/soshiki/nosonshin/yousui08-1201.html",
+      "observed_at": "2026-12-21T09:10:53+09:00",
+      "mode": "live"
+    },
+    {
+      "id": "miyagi-hospital-clinic-directory--2026-12-03--data_update",
+      "dataset_id": "miyagi-hospital-clinic-directory",
+      "date": "2026-12-03",
+      "date_basis": "official_posting",
+      "type": "data_update",
+      "evidence_kind": "catalog",
+      "title": "宮城県が2026年10月時点の医療機関名簿を掲載",
+      "summary_ja": "2026年10月1日時点の病院、医科診療所、歯科診療所の県全域名簿を県の公式ページで確認した。",
+      "evidence_url": "https://www.pref.miyagi.jp/soshiki/iryou/iryoukikanmeibo.html",
+      "observed_at": "2026-12-21T09:10:53+09:00",
+      "mode": "live"
+    },
+    {
+      "id": "jp-public-health-administration-services--2026-10-27--data_update",
+      "dataset_id": "jp-public-health-administration-services",
+      "date": "2026-10-27",
+      "date_basis": "official_posting",
+      "type": "data_update",
+      "evidence_kind": "official_statistics",
+      "title": "2025年度衛生行政報告例の統計表公開",
+      "summary_ja": "e-Statで2025年度の衛生行政報告例の年度報と、医療・薬事等のCSV表の公開日を確認した。",
+      "evidence_url": "https://www.e-stat.go.jp/stat-search/files?data=1&layout=dataset&metadata=1&page=1&sort=year_month+desc&toukei=00450027&tstat=000001031469",
+      "observed_at": "2026-12-21T09:10:53+09:00",
+      "mode": "live"
+    },
+    {
+      "id": "us-tiger-block-groups-2026--2026-12-15--catalog_added",
+      "dataset_id": "us-tiger-block-groups-2026",
+      "date": "2026-12-15",
+      "date_basis": "catalog_entry",
+      "type": "catalog_added",
+      "evidence_kind": "release_notes",
+      "title": "Earth Engineに米国2026年版ブロックグループ境界が追加",
+      "summary_ja": "Earth Engineの公式リリースノートで、米国国勢調査局の境界製品がカタログに追加されたことを確認した。",
+      "evidence_url": "https://developers.google.com/earth-engine/docs/data-catalog/release-notes#december_15_2026",
+      "observed_at": "2026-12-21T09:10:53+09:00",
+      "mode": "live"
+    },
+    {
+      "id": "jp-general-survey-working-conditions--2026-12-18--data_update",
+      "dataset_id": "jp-general-survey-working-conditions",
+      "date": "2026-12-18",
+      "date_basis": "official_posting",
+      "type": "data_update",
+      "evidence_kind": "official_statistics",
+      "title": "2026年就労条件総合調査の原表公開",
+      "summary_ja": "2026年1月調査の結果が公表され、e-Statに企業規模や産業等で区分した集計表が掲載された。",
+      "evidence_url": "https://www.e-stat.go.jp/index.php/stat-search/files?bunya_l=03&cycle=0&layout=datalist&page=1&tclass1=000001251697&tclass2=000001251702&tclass3val=0&toukei=00450099&tstat=000001014004",
+      "context_links": [
+        {
+          "label": "厚生労働省の結果概要",
+          "url": "https://www.mhlw.go.jp/toukei/itiran/roudou/jikan/syurou/26/index.html",
+          "kind": "catalog"
+        },
+        {
+          "label": "厚生労働省の報道発表",
+          "url": "https://www.mhlw.go.jp/toukei/itiran/roudou/jikan/syurou/26/dl/houdou.pdf",
+          "kind": "press_release"
+        }
+      ],
+      "observed_at": "2026-12-21T09:10:53+09:00",
+      "mode": "live"
+    },
+    {
+      "id": "calember-meh-global-active-fire--2026-12-15--research_publication",
+      "dataset_id": "calember-meh-global-active-fire",
+      "date": "2026-12-15",
+      "date_basis": "paper_publication",
+      "type": "research_publication",
+      "evidence_kind": "research_paper",
+      "title": "Calember MEHのデータ記述プレプリント公開",
+      "summary_ja": "ESSD Discussionsでプレプリントの公開日と、Data availability欄のデータDOIを確認した。Zenodoの配布ページは直接取得できなかった。",
+      "evidence_url": "https://essd.copernicus.org/preprints/essd-2026-1011/",
+      "observed_at": "2026-12-21T09:10:53+09:00",
+      "mode": "live"
     }
   ],
   "sources": [
@@ -5486,6 +5842,39 @@
       "new_datasets": 7,
       "new_events": 7,
       "note_ja": "12/13〜12/20を重点に、1月掲載の宮城県人口動態確定表も遡及確認。地球観測・環境、社会・人口・社会経済、集計健康・死亡・医療の3軸と全15カテゴリーの登録件数を確認。宮城県・仙台市、宮城労働局、国土地理院、総務省・e-Stat、厚労省、国交省、WHO・英国ONS、GEE、NASA・JAXA・Copernicus、Scientific Data・ESSD、EIDC・Zenodo、東北大学の研究発表、GeoInformatics・Geospectを探索。人口移動小地域集計は公表予定、CPIは12/19記録済み。面積調は最新概要と過去CSVの入口を分けて確認。UK-Flow15は論文掲載日とEIDC公開日を区別。ISIMIPは原著のデータDOIと仕様を確認したが配布ページを直接取得できず、利用条件は要確認。PASTUSは原著が指す配布版を照合しきれず保留。Copernicusの衛星運用通知とGeoServerのソフトウェア更新はデータ更新として扱わず、NASA MODIS陸域V7は個別提供版の確認ができず保留。原データ取得なし。"
+    },
+    {
+      "id": "daily-2026-12-21",
+      "day": "2026-12-21",
+      "observed_at": "2026-12-21T09:10:53+09:00",
+      "mode": "live",
+      "status": "completed_partial",
+      "window_start": "2026-12-14",
+      "window_end": "2026-12-21",
+      "sources_checked": [
+        "cdse",
+        "essd",
+        "estat",
+        "gee",
+        "geoinformatics",
+        "geospect",
+        "gsi",
+        "gsi-research",
+        "maff-tohoku",
+        "mhlw",
+        "miyagi",
+        "mlit",
+        "nasa",
+        "scientific-data",
+        "sendai",
+        "statjp",
+        "uk-ons",
+        "who",
+        "zenodo"
+      ],
+      "new_datasets": 6,
+      "new_events": 6,
+      "note_ja": "12/14〜12/21を重点に、1月を起点とする履歴の未登録情報を遡及探索し、宮城県の12月掲載資料と10月公開の衛生行政統計を確認。地球観測・環境（衛星、火災・水文、標高・画像等）、社会・人口（小地域境界、就労条件・物価等）、集計健康・死亡・医療（衛生行政、施設、死亡統計等）の3軸と15カテゴリーの登録状況を確認。東北の行政・大学発表、公式カタログ、GEEの追加情報、Scientific Data・ESSDのデータ論文、学術リポジトリ、GeoInformatics・Geospectを探索。仙台CPIと国土地理院の歴史オルソ画像形式更新は既存イベントと照合して除外。サービス産業動態統計は12/21の公表予定まで確認したが該当月の実公表を確認できず保留。Calember MEHは原著の配布DOIを確認したがZenodoを直接取得できず、利用条件は要確認。PASTUSは原著が参照する配布版の確認ができず保留。原データ取得なし。"
     }
   ]
 }
