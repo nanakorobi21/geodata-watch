@@ -3905,6 +3905,226 @@
         ],
         "caution": "推定結果は砂床と礫床の大まかな区別に向く。観測の乏しい区間では適用可能性の指標を参照し、水質の実測値とは区別する。"
       }
+    },
+    {
+      "id": "miyagi-school-student-health-issues",
+      "title": "宮城県児童生徒の健康課題統計調査",
+      "category": "health",
+      "publisher": "宮城県",
+      "provider": "宮城県教育委員会",
+      "region": "Japan / Miyagi",
+      "access_url": "https://www.pref.miyagi.jp/soshiki/hotai/kadaitoukei.html",
+      "source_id": "miyagi",
+      "identifier": null,
+      "access_status": "public",
+      "license": "要確認（宮城県公式サイトおよび配布資料の利用条件を参照）",
+      "spatial_coverage": "宮城県内の調査対象校。対象校の範囲は報告書で確認",
+      "resolution": "教育事務所別・校種別の集計",
+      "temporal_coverage": "年度別。今回確認分は2025年度",
+      "format": "全体版と教育事務所別・校種別などの分割PDF",
+      "tags": [
+        "宮城県",
+        "学校保健",
+        "児童生徒",
+        "教育事務所",
+        "健康統計"
+      ],
+      "summary_ja": "宮城県内の児童生徒の健康課題に関する報告書。教育事務所別と校種別の集計資料が公開されている。",
+      "use_ja": "同じ教育事務所の範囲に生活環境指標を集約し、校種構成を考慮した地域比較の基礎資料にできる。",
+      "first_seen_at": "2026-12-23T08:53:22+09:00",
+      "last_verified_at": "2026-12-23T08:53:22+09:00",
+      "status": "active",
+      "ja": {
+        "title": "宮城県の児童生徒の健康課題 教育事務所別集計",
+        "coverage": "宮城県内の調査対象校。対象校の範囲は報告書で確認",
+        "resolution": "教育事務所別・校種別の集計",
+        "period": "年度別。今回確認分は2025年度",
+        "format": "全体版と教育事務所別・校種別などの分割PDF",
+        "tags": [
+          "宮城県",
+          "学校保健",
+          "児童生徒",
+          "教育事務所",
+          "健康統計"
+        ],
+        "caution": "教育事務所の管轄と市町村境界は対応を確認する。地域間比較では校種と集計対象をそろえる。"
+      }
+    },
+    {
+      "id": "jp-survey-labour-economy-trends",
+      "title": "労働経済動向調査",
+      "category": "socioeconomic",
+      "publisher": "厚生労働省",
+      "provider": "厚生労働省・政府統計の総合窓口（e-Stat）",
+      "region": "Japan",
+      "access_url": "https://www.mhlw.go.jp/toukei/list/43-1.html",
+      "source_id": "mhlw",
+      "identifier": "e-Stat:00450072",
+      "access_status": "public",
+      "license": "e-Stat利用規約。出典を表示し、資料ごとの利用条件を確認",
+      "spatial_coverage": "日本全国の対象産業。常用労働者30人以上を雇用する民営事業所",
+      "resolution": "全国集計。業種や事業所規模などで区分",
+      "temporal_coverage": "年4回。今回確認分は2026年11月調査",
+      "format": "概要PDF・集計表。表ごとの形式は配布先で確認",
+      "tags": [
+        "雇用",
+        "労働時間",
+        "人手不足",
+        "産業",
+        "社会経済"
+      ],
+      "summary_ja": "事業所の雇用や労働時間の動向、人員の過不足とその対応を産業別などに集計する。",
+      "use_ja": "地域別の職業構成や雇用統計を調べる際に、同じ時期の業種別の全国動向を比較の背景として使える。",
+      "first_seen_at": "2026-12-23T08:53:22+09:00",
+      "last_verified_at": "2026-12-23T08:53:22+09:00",
+      "status": "active",
+      "ja": {
+        "title": "労働経済動向調査 雇用・人手不足の四半期集計",
+        "coverage": "日本全国の対象産業。常用労働者30人以上を雇用する民営事業所",
+        "resolution": "全国集計。業種や事業所規模などで区分",
+        "period": "年4回。今回確認分は2026年11月調査",
+        "format": "概要PDF・集計表。表ごとの形式は配布先で確認",
+        "tags": [
+          "雇用",
+          "労働時間",
+          "人手不足",
+          "産業",
+          "社会経済"
+        ],
+        "caution": "確認した表は全国集計で、対象業種や規模に制限がある。市町村別の労働環境には地域統計が必要。"
+      }
+    },
+    {
+      "id": "agbref-global-forest-biomass-reference",
+      "title": "Agbref – global reference dataset for above-ground biomass (agb)",
+      "category": "vegetation",
+      "publisher": "A. Araza and R. A. Flores",
+      "provider": "Zenodo",
+      "region": "Global",
+      "access_url": "https://doi.org/10.5281/zenodo.20793072",
+      "source_id": "scientific-data",
+      "identifier": "10.5281/zenodo.20793072",
+      "access_status": "unknown",
+      "license": "要確認（論文のデータDOIは確認。Zenodo配布ページは直接取得できず）",
+      "spatial_coverage": "複数大陸の森林調査地点を集約した参照データ。全球の代表性を示す補助地図付き",
+      "resolution": "集約格子は500メートル・1キロメートル・10キロメートル・25キロメートル",
+      "temporal_coverage": "推定の基準年は2005年、2010年、2015年、2020年",
+      "format": "参照値はCSV、代表性の補助レイヤーはGeoTIFF（論文記載）",
+      "tags": [
+        "森林",
+        "地上部バイオマス",
+        "衛星データ検証",
+        "不確実性",
+        "植生"
+      ],
+      "summary_ja": "森林調査等の観測を複数の格子サイズと基準年にそろえ、推定の不確実性と品質情報を添えた検証用データ。",
+      "use_ja": "森林の構造を表す衛星指標を地域の緑地環境研究に使う前に、推定精度や観測の代表性を点検できる。",
+      "first_seen_at": "2026-12-23T08:53:22+09:00",
+      "last_verified_at": "2026-12-23T08:53:22+09:00",
+      "status": "active",
+      "ja": {
+        "title": "AGBref 全球の森林地上部バイオマス検証用データ",
+        "coverage": "複数大陸の森林調査地点を集約した参照データ。全球の代表性を示す補助地図付き",
+        "resolution": "集約格子は500メートル・1キロメートル・10キロメートル・25キロメートル",
+        "period": "推定の基準年は2005年、2010年、2015年、2020年",
+        "format": "参照値はCSV、代表性の補助レイヤーはGeoTIFF（論文記載）",
+        "tags": [
+          "森林",
+          "地上部バイオマス",
+          "衛星データ検証",
+          "不確実性",
+          "植生"
+        ],
+        "caution": "参照値は観測地点を集約した格子に限られる。地域による代表性の偏りと各格子の品質情報を確認する。"
+      }
+    },
+    {
+      "id": "ouranos-orrc-north-america-v1",
+      "title": "Ouranos Reconstruction – RDPS-CaPA (ORRC) v1.0 / Reconstruction Ouranos – RDPS‑CAPA (RORC) v1.0",
+      "category": "climate",
+      "publisher": "Asli Bese, Travis Logan, Nicolas Gasset, Milena Dimitrijevic, and Dikraa Khedhaouiria",
+      "provider": "Zenodo / Ouranos",
+      "region": "North America",
+      "access_url": "https://doi.org/10.5281/zenodo.21381479",
+      "source_id": "essd",
+      "identifier": "10.5281/zenodo.21381479",
+      "access_status": "unknown",
+      "license": "要確認（プレプリント記載のデータDOIを確認。配布ページを直接取得できず）",
+      "spatial_coverage": "カナダ地表再解析CaSRと同じ北米領域",
+      "resolution": "10キロメートル格子、毎時・日別",
+      "temporal_coverage": "2015年以降。直近の収録日は配布先で確認",
+      "format": "格子時系列。配布ファイル形式は配布先で確認",
+      "tags": [
+        "北米",
+        "気温",
+        "降水",
+        "気象再構成",
+        "気候"
+      ],
+      "summary_ja": "北米の地表付近の気象変数を、予報と降水解析から再構成し、既存のカナダ地表再解析を直近まで補う。",
+      "use_ja": "暑熱や強い降水が生じた時期を、同一格子の地域比較や集計健康指標との照合に使える。",
+      "first_seen_at": "2026-12-23T08:53:22+09:00",
+      "last_verified_at": "2026-12-23T08:53:22+09:00",
+      "status": "active",
+      "ja": {
+        "title": "ORRC v1.0 北米10キロ格子の地表付近気象再構成",
+        "coverage": "カナダ地表再解析CaSRと同じ北米領域",
+        "resolution": "10キロメートル格子、毎時・日別",
+        "period": "2015年以降。直近の収録日は配布先で確認",
+        "format": "格子時系列。配布ファイル形式は配布先で確認",
+        "tags": [
+          "北米",
+          "気温",
+          "降水",
+          "気象再構成",
+          "気候"
+        ],
+        "caution": "観測そのものではなく気象モデル等を用いた再構成。長期系列に接続する場合は重複期間で変数ごとの一貫性を確認する。"
+      }
+    },
+    {
+      "id": "global-flood-susceptibility-map-v1",
+      "title": "Global Flood Susceptibility Map (GFSM v1)",
+      "category": "hazards",
+      "publisher": "Mirza Waleed",
+      "provider": "Zenodo",
+      "region": "Global",
+      "access_url": "https://doi.org/10.5281/zenodo.20568218",
+      "source_id": "scientific-data",
+      "identifier": "10.5281/zenodo.20568218",
+      "access_status": "unknown",
+      "license": "著者の配布案内では特記のない限りCC BY 4.0。Zenodo配布ページの本文は直接取得できず、個別条件は要確認",
+      "spatial_coverage": "概ね北緯80度から南緯60度の陸域。一部に欠測",
+      "resolution": "30メートル格子。相対的な発生しやすさを5段階で表示",
+      "temporal_coverage": "固定の推定地図。入力の参照時期は資料ごとに異なる",
+      "format": "タイル別GeoTIFF（論文記載）",
+      "tags": [
+        "洪水",
+        "災害曝露",
+        "地形",
+        "土地利用",
+        "全球モデル"
+      ],
+      "summary_ja": "地形、水文、気象などのデータを統合し、洪水の発生しやすさを共通の5段階で推定した地図。",
+      "use_ja": "洪水の影響を受けやすい地域を広域で絞り込み、人口分布との重なりを比較する一次スクリーニングに使える。",
+      "first_seen_at": "2026-12-23T08:53:22+09:00",
+      "last_verified_at": "2026-12-23T08:53:22+09:00",
+      "status": "active",
+      "ja": {
+        "title": "GFSM v1 全球30メートル格子の洪水発生しやすさ",
+        "coverage": "概ね北緯80度から南緯60度の陸域。一部に欠測",
+        "resolution": "30メートル格子。相対的な発生しやすさを5段階で表示",
+        "period": "固定の推定地図。入力の参照時期は資料ごとに異なる",
+        "format": "タイル別GeoTIFF（論文記載）",
+        "tags": [
+          "洪水",
+          "災害曝露",
+          "地形",
+          "土地利用",
+          "全球モデル"
+        ],
+        "caution": "相対的な発生しやすさのモデル。洪水時の浸水深や再現期間を示さないため、現地の公式浸水想定も照合する。"
+      }
     }
   ],
   "events": [
@@ -5737,6 +5957,130 @@
       "evidence_url": "https://www.pref.miyagi.jp/soshiki/iryou/r7byousyousenndai.html",
       "observed_at": "2026-12-22T09:24:40+09:00",
       "mode": "live"
+    },
+    {
+      "id": "miyagi-school-student-health-issues--2026-06-15--data_update",
+      "dataset_id": "miyagi-school-student-health-issues",
+      "date": "2026-06-15",
+      "date_basis": "official_posting",
+      "type": "data_update",
+      "evidence_kind": "official_statistics",
+      "title": "宮城県が2025年度児童生徒の健康課題統計を掲載",
+      "summary_ja": "県が教育事務所別・校種別の集計を含む2025年度の報告書を掲載した。",
+      "evidence_url": "https://www.pref.miyagi.jp/soshiki/hotai/kadaitoukei.html",
+      "observed_at": "2026-12-23T08:53:22+09:00",
+      "mode": "live"
+    },
+    {
+      "id": "jp-survey-labour-economy-trends--2026-12-22--data_update",
+      "dataset_id": "jp-survey-labour-economy-trends",
+      "date": "2026-12-22",
+      "date_basis": "official_posting",
+      "type": "data_update",
+      "evidence_kind": "official_statistics",
+      "title": "労働経済動向調査 2026年11月結果公表",
+      "summary_ja": "厚生労働省が11月調査の雇用と労働者の過不足等の集計を公表した。",
+      "evidence_url": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=2&statInfId=000040549296",
+      "observed_at": "2026-12-23T08:53:22+09:00",
+      "mode": "live",
+      "context_links": [
+        {
+          "label": "e-Statの統計表",
+          "url": "https://www.e-stat.go.jp/stat-search/files?layout=dataset&stat_infid=000040549297&toukei=00450072",
+          "kind": "catalog"
+        }
+      ]
+    },
+    {
+      "id": "agbref-global-forest-biomass-reference--2026-12-19--research_publication",
+      "dataset_id": "agbref-global-forest-biomass-reference",
+      "date": "2026-12-19",
+      "date_basis": "paper_publication",
+      "type": "research_publication",
+      "evidence_kind": "research_paper",
+      "title": "森林バイオマス参照データAGBrefの論文公開",
+      "summary_ja": "Scientific Dataの掲載日とデータDOIを確認した。Zenodoの配布ページは直接確認できなかった。",
+      "evidence_url": "https://www.nature.com/articles/s41597-026-08381-y",
+      "observed_at": "2026-12-23T08:53:22+09:00",
+      "mode": "live",
+      "context_links": [
+        {
+          "label": "GeoInformaticsの報道",
+          "url": "https://www.geoinformatics.com/agbref-open-reference-dataset-to-test-global-forest-biomass-maps/",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "id": "ouranos-orrc-north-america-v1--2026-12-18--research_publication",
+      "dataset_id": "ouranos-orrc-north-america-v1",
+      "date": "2026-12-18",
+      "date_basis": "paper_publication",
+      "type": "research_publication",
+      "evidence_kind": "research_paper",
+      "title": "北米の気象再構成ORRC v1.0のプレプリント公開",
+      "summary_ja": "公開討論の開始日とデータDOIを確認した。配布ページの直接確認はできなかった。",
+      "evidence_url": "https://essd.copernicus.org/preprints/essd-2026-899/",
+      "observed_at": "2026-12-23T08:53:22+09:00",
+      "mode": "live"
+    },
+    {
+      "id": "global-flood-susceptibility-map-v1--2026-09-23--research_publication",
+      "dataset_id": "global-flood-susceptibility-map-v1",
+      "date": "2026-09-23",
+      "date_basis": "paper_publication",
+      "type": "research_publication",
+      "evidence_kind": "research_paper",
+      "title": "全球30メートル洪水感受性マップGFSM v1の論文公開",
+      "summary_ja": "著者の公開案内で論文掲載日と現行の配布用DOIを照合した。大学の発表は10月21日。",
+      "evidence_url": "https://www.nature.com/articles/s41597-026-08338-1",
+      "observed_at": "2026-12-23T08:53:22+09:00",
+      "mode": "live",
+      "context_links": [
+        {
+          "label": "著者の配布・引用案内",
+          "url": "https://github.com/waleedgeo/GFSM/blob/main/docs/data_citation.md",
+          "kind": "catalog"
+        },
+        {
+          "label": "香港中文大学の研究発表",
+          "url": "https://www.cpr.cuhk.edu.hk/en/press/cuhk-led-team-develops-worlds-first-30-metre-resolution-global-flood-susceptibility-map-to-better-manage-extreme-rainfall/",
+          "kind": "press_release"
+        }
+      ]
+    },
+    {
+      "id": "jp-pop-estimates--2026-12-21--data_update",
+      "dataset_id": "jp-pop-estimates",
+      "date": "2026-12-21",
+      "date_basis": "official_posting",
+      "type": "data_update",
+      "evidence_kind": "official_statistics",
+      "title": "人口推計2026年12月概算値・7月確定値を公表",
+      "summary_ja": "総務省統計局が全国の2026年12月1日現在の概算値と7月1日現在の確定値を公表した。",
+      "evidence_url": "https://www.stat.go.jp/data/jinsui/pdf/202612.pdf",
+      "observed_at": "2026-12-23T08:53:22+09:00",
+      "mode": "live"
+    },
+    {
+      "id": "japan-vital-flash--2026-12-22--data_update",
+      "dataset_id": "japan-vital-flash",
+      "date": "2026-12-22",
+      "date_basis": "official_posting",
+      "type": "data_update",
+      "evidence_kind": "official_statistics",
+      "title": "人口動態統計速報 2026年10月分を公表",
+      "summary_ja": "厚生労働省が出生・死亡等の10月分速報を公表した。概数や確定数と区別する。",
+      "evidence_url": "https://www.mhlw.go.jp/toukei/saikin/hw/jinkou/geppo/s2026/dl/202610.pdf#page=2",
+      "observed_at": "2026-12-23T08:53:22+09:00",
+      "mode": "live",
+      "context_links": [
+        {
+          "label": "e-Statの配布情報",
+          "url": "https://www.e-stat.go.jp/stat-search/files?collect_area=000&layout=dataset&stat_infid=000040549816&toukei=00450011&tstat=000001028897",
+          "kind": "catalog"
+        }
+      ]
     }
   ],
   "sources": [
@@ -6268,6 +6612,35 @@
       "new_datasets": 6,
       "new_events": 6,
       "note_ja": "12/15〜12/22を重点に、2026年1月を起点とする既存履歴の未登録資料も遡及探索。地球観測・環境、社会・人口、集計健康・死亡・医療の3軸と全15カテゴリーの件数を確認。宮城県・仙台市の大気・人口・健康・医療、総務省・e-Statの社会経済、厚労省・WHO・英国ONS、国土地理院・NASA・Copernicus・Earth Engine、Scientific Data・ESSD・Zenodo、東北大学・MIT Lincoln Laboratoryの発表、GeoInformatics・Geospectを探索。サービス産業動態統計は前回の公表予定から公式結果と統計表を確認。仙台の推計人口と英国の月別死亡統計、SURFは重複除外。宮城県の大気は公開ページを確認したが公表日が不明なため参考登録のみ。河床粒径はプレプリントでデータDOIを確認したがZenodoを直接取得できず利用条件は要確認。ブラジルIBGEの潮位観測は既存の配布入口と機能追加予定を確認したが、公式の実施報告と新機能を直接再確認できず保留。Sentinel-1Dの短時間の欠測通知はデータ公開イベントから除外。原データ取得なし。"
+    },
+    {
+      "id": "daily-2026-12-23",
+      "day": "2026-12-23",
+      "observed_at": "2026-12-23T08:53:22+09:00",
+      "mode": "live",
+      "status": "completed_partial",
+      "window_start": "2026-12-16",
+      "window_end": "2026-12-23",
+      "sources_checked": [
+        "cdse",
+        "essd",
+        "estat",
+        "gee",
+        "geoinformatics",
+        "geospect",
+        "gsi",
+        "mhlw",
+        "miyagi",
+        "scientific-data",
+        "sendai",
+        "statjp",
+        "uk-ons",
+        "who",
+        "zenodo"
+      ],
+      "new_datasets": 5,
+      "new_events": 7,
+      "note_ja": "12/16〜12/23を重点に、2026年1月以降の未登録資料として宮城県の6月資料と9月の洪水モデル論文も遡及確認。地球観測・環境、社会・人口、集計健康・死亡・医療の3軸と全15カテゴリーの件数を確認。宮城県・仙台市、総務省・e-Stat、厚労省、英国ONS・WHO、国土地理院・Earth Engine・Copernicus、Scientific Data・ESSD、Zenodo、東北大学・香港中文大学の発表、GeoInformatics・Geospectを探索。NASA Earthdataのニュース本文は取得できなかった。宮城県の月次推計・仙台市人口・サービス産業動態統計の既掲載分を照合。英国ONSの死亡週報は次回の公表前。AGBref・ORRC・GFSMのデータ入口を論文・著者案内で確認したがZenodo本文の直接取得は不可。GFSMの利用条件は著者案内で確認し、個別の配布条件は要確認。国土地理院の有償地図製品の一部更新は今回登録外。原データ取得なし。"
     }
   ]
 }
