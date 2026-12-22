@@ -3635,6 +3635,276 @@
         ],
         "caution": "2020年以降はVIIRSからMODIS相当値に換算した推計で、検知点数は焼失面積や煙の濃度を示さない。配布ページ未確認。"
       }
+    },
+    {
+      "id": "miyagi-health-indicators",
+      "title": "データからみたみやぎの健康",
+      "category": "health",
+      "publisher": "宮城県",
+      "provider": "宮城県",
+      "region": "Japan / Miyagi",
+      "spatial_coverage": "宮城県。指標によって市町村・圏域、県全体、全国を掲載",
+      "resolution": "市町村・圏域などの集計単位。指標により異なる",
+      "temporal_coverage": "令和7年度版。指標ごとの集計年は配布先で確認",
+      "format": "指標別のExcel集計表、PDFデータ集",
+      "access_status": "public",
+      "license": "要確認（宮城県公式サイトの著作権案内と個別資料の利用条件を確認）",
+      "tags": [
+        "宮城県",
+        "市町村",
+        "健康寿命",
+        "死亡率",
+        "標準化死亡比",
+        "特定健診"
+      ],
+      "summary_ja": "市町村や圏域の平均寿命、主な死因の死亡指標、特定健診の実施状況などを、指標別の集計表として提供する。",
+      "use_ja": "市町村や圏域の健康指標を、同じ地域単位・期間に集約した人口構成や環境指標と照合できる。",
+      "access_url": "https://www.pref.miyagi.jp/life/miyaginokenko/index.html",
+      "source_id": "miyagi",
+      "identifier": null,
+      "first_seen_at": "2026-12-22T09:24:40+09:00",
+      "last_verified_at": "2026-12-22T09:24:40+09:00",
+      "status": "active",
+      "ja": {
+        "title": "宮城県の市町村別健康指標（データからみたみやぎの健康）",
+        "coverage": "宮城県。指標によって市町村・圏域、県全体、全国を掲載",
+        "resolution": "市町村・圏域などの集計単位。指標により異なる",
+        "period": "令和7年度版。指標ごとの集計年は配布先で確認",
+        "format": "指標別のExcel集計表、PDFデータ集",
+        "tags": [
+          "宮城県",
+          "市町村",
+          "健康寿命",
+          "死亡率",
+          "標準化死亡比",
+          "特定健診"
+        ],
+        "caution": "粗死亡率、年齢調整死亡率、標準化死亡比では指標の意味が異なる。比較前に対象期間と分母を確認する。"
+      }
+    },
+    {
+      "id": "miyagi-pollution-report-ambient-air-2025",
+      "title": "令和7年度宮城県公害資料（大気環境編）",
+      "category": "air",
+      "publisher": "宮城県",
+      "provider": "宮城県環境対策課",
+      "region": "Japan / Miyagi",
+      "spatial_coverage": "宮城県内の一般環境大気測定局・自動車排出ガス測定局など",
+      "resolution": "測定局単位の年間値と物質別の経年集計",
+      "temporal_coverage": "2025年度の年間値と経年変化。掲載日は配布先で確認",
+      "format": "測定局配置図と物質別のPDF集計表",
+      "access_status": "public",
+      "license": "要確認（宮城県公式サイトの著作権案内と個別資料の利用条件を確認）",
+      "tags": [
+        "宮城県",
+        "大気汚染",
+        "微小粒子状物質",
+        "窒素酸化物",
+        "光化学オキシダント"
+      ],
+      "summary_ja": "県内の測定局の配置、PM2.5や窒素酸化物などの年間値・経年変化と、環境基準の達成状況をまとめる。",
+      "use_ja": "測定局周辺の長期大気曝露の比較や、推計濃度データを観測値と照合する際の参考にできる。",
+      "access_url": "https://www.pref.miyagi.jp/soshiki/kankyo-t/r7_kougaishiryou_taiki.html",
+      "source_id": "miyagi",
+      "identifier": null,
+      "first_seen_at": "2026-12-22T09:24:40+09:00",
+      "last_verified_at": "2026-12-22T09:24:40+09:00",
+      "status": "reference",
+      "ja": {
+        "title": "宮城県の大気測定局別集計 2025年度",
+        "coverage": "宮城県内の一般環境大気測定局・自動車排出ガス測定局など",
+        "resolution": "測定局単位の年間値と物質別の経年集計",
+        "period": "2025年度の年間値と経年変化。掲載日は配布先で確認",
+        "format": "測定局配置図と物質別のPDF集計表",
+        "tags": [
+          "宮城県",
+          "大気汚染",
+          "微小粒子状物質",
+          "窒素酸化物",
+          "光化学オキシダント"
+        ],
+        "caution": "局ごとの立地・測定物質の違いに注意する。測定局の年間値を市町村全域の濃度として扱うには別途検討が必要。"
+      }
+    },
+    {
+      "id": "jp-monthly-business-survey-services",
+      "title": "サービス産業動態統計調査",
+      "category": "socioeconomic",
+      "publisher": "総務省統計局",
+      "provider": "政府統計の総合窓口（e-Stat）",
+      "region": "Japan",
+      "spatial_coverage": "日本全国の調査対象サービス産業",
+      "resolution": "全国集計。産業分類別の内訳",
+      "temporal_coverage": "2025年1月以降の月次。今回確認分は2026年10月速報・7月確報",
+      "format": "e-StatのExcel統計表とデータベース表",
+      "access_status": "public",
+      "license": "e-Stat利用規約。引用時は出典「サービス産業動態統計調査結果」（総務省統計局）を表示",
+      "tags": [
+        "サービス産業",
+        "売上高",
+        "従業者数",
+        "月次統計",
+        "社会経済"
+      ],
+      "summary_ja": "運輸、情報通信、医療・福祉などのサービス産業について、産業分類別の売上・従業者数を月ごとに公表する。",
+      "use_ja": "地域のサービス産業や医療・福祉の経済動向を分析するときに、全国動向との比較に使える。",
+      "access_url": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00200546&tstat=000001217540",
+      "source_id": "statjp",
+      "identifier": "e-Stat:00200546",
+      "first_seen_at": "2026-12-22T09:24:40+09:00",
+      "last_verified_at": "2026-12-22T09:24:40+09:00",
+      "status": "active",
+      "ja": {
+        "title": "サービス産業動態統計調査 月次売上・従業者数",
+        "coverage": "日本全国の調査対象サービス産業",
+        "resolution": "全国集計。産業分類別の内訳",
+        "period": "2025年1月以降の月次。今回確認分は2026年10月速報・7月確報",
+        "format": "e-StatのExcel統計表とデータベース表",
+        "tags": [
+          "サービス産業",
+          "売上高",
+          "従業者数",
+          "月次統計",
+          "社会経済"
+        ],
+        "caution": "速報・確報を区別する。確認した全国集計から都道府県や市町村の値は得られない。"
+      }
+    },
+    {
+      "id": "us-tiger-tabulation-blocks-2026",
+      "title": "TIGER: US Census Tabulation Blocks 2026",
+      "category": "population",
+      "publisher": "United States Census Bureau",
+      "provider": "United States Census Bureau / Google Earth Engine",
+      "region": "United States",
+      "spatial_coverage": "米国50州、ワシントンD.C.、プエルトリコ、米領の島嶼地域",
+      "resolution": "国勢調査集計ブロックの境界ポリゴン",
+      "temporal_coverage": "境界製品は2026年版。区画と人口・住宅数は2020年国勢調査",
+      "format": "Earth Engineのベクトルデータ（FeatureCollection）",
+      "access_status": "registration",
+      "license": "U.S. Census Bureauの利用条件。Earth Engine経由では登録とサービス利用条件を確認",
+      "tags": [
+        "米国",
+        "国勢調査",
+        "街区",
+        "人口",
+        "住宅",
+        "小地域境界"
+      ],
+      "summary_ja": "2020年国勢調査の集計ブロック境界に、同年の人口と住宅数を付した米国勢調査局の2026年版データ。",
+      "use_ja": "暑熱や緑地の高解像度レイヤーを集約し、2020年の居住人口で重み付けした曝露指標の検討に使える。",
+      "access_url": "https://developers.google.com/earth-engine/datasets/catalog/TIGER_2026_TABBLOCK20",
+      "source_id": "gee",
+      "identifier": "TIGER/2026/TABBLOCK20",
+      "first_seen_at": "2026-12-22T09:24:40+09:00",
+      "last_verified_at": "2026-12-22T09:24:40+09:00",
+      "status": "active",
+      "ja": {
+        "title": "米国2020年国勢調査の街区別人口・住宅数（TIGER 2026年版）",
+        "coverage": "米国50州、ワシントンD.C.、プエルトリコ、米領の島嶼地域",
+        "resolution": "国勢調査集計ブロックの境界ポリゴン",
+        "period": "境界製品は2026年版。区画と人口・住宅数は2020年国勢調査",
+        "format": "Earth Engineのベクトルデータ（FeatureCollection）",
+        "tags": [
+          "米国",
+          "国勢調査",
+          "街区",
+          "人口",
+          "住宅",
+          "小地域境界"
+        ],
+        "caution": "コネティカット州には2020年の旧郡区分が残る。計画地域を用いる2026年版の郡・調査区とはコード対応を確認する。"
+      }
+    },
+    {
+      "id": "arpa-i-insights-aerial-lidar",
+      "title": "ARPA-I INSIGHTS Dataset",
+      "category": "imagery",
+      "publisher": "MIT Lincoln Laboratory",
+      "provider": "Registry of Open Data on AWS",
+      "region": "United States / Denver and Salt Lake City",
+      "spatial_coverage": "米国デンバーとソルトレークシティの都市圏・周辺道路沿線",
+      "resolution": "約85点／平方メートルの航空LiDAR点群。密度は地点によって異なる",
+      "temporal_coverage": "2025年6月に観測",
+      "format": "点群はCOPC LAZ・LAS、検索索引はSTACとGeoParquet",
+      "access_status": "public",
+      "license": "CC BY 4.0（AWSの配布カタログに記載）",
+      "tags": [
+        "航空レーザー測量",
+        "点群",
+        "街路",
+        "都市構造",
+        "三次元地形"
+      ],
+      "summary_ja": "デンバーとソルトレークシティの都市構造を記録した航空LiDAR点群。道路面などを分類した注釈付きサブセットもある。",
+      "use_ja": "街路の断面や周辺の構造物の高さを求め、歩行環境や暑熱曝露を比較するための地形・都市形状データに使える。",
+      "access_url": "https://registry.opendata.aws/arpa-i-insights/",
+      "source_id": "aws-open-data",
+      "identifier": "arpa-i-insights",
+      "first_seen_at": "2026-12-22T09:24:40+09:00",
+      "last_verified_at": "2026-12-22T09:24:40+09:00",
+      "status": "active",
+      "ja": {
+        "title": "INSIGHTS デンバー・ソルトレークシティの航空LiDAR点群",
+        "coverage": "米国デンバーとソルトレークシティの都市圏・周辺道路沿線",
+        "resolution": "約85点／平方メートルの航空LiDAR点群。密度は地点によって異なる",
+        "period": "2025年6月に観測",
+        "format": "点群はCOPC LAZ・LAS、検索索引はSTACとGeoParquet",
+        "tags": [
+          "航空レーザー測量",
+          "点群",
+          "街路",
+          "都市構造",
+          "三次元地形"
+        ],
+        "caution": "対象都市圏と沿線に限られる。高密度であっても絶対位置精度とは異なるため、他の地図と結合する際は仕様書で誤差を確認する。"
+      }
+    },
+    {
+      "id": "global-riverbed-grain-size-d50",
+      "title": "A global riverbed median grain-size (D50) map for 8.5 million reaches",
+      "category": "water",
+      "publisher": "Lingbo Li and Hong-Yi Li",
+      "provider": "Zenodo",
+      "region": "Global",
+      "spatial_coverage": "HydroRIVERSの全球約848万河川区間。観測値の資料は39か国",
+      "resolution": "HydroRIVERSの河川区間単位",
+      "temporal_coverage": "河川区間ごとの推定値。元の観測時期は資料によって異なる",
+      "format": "河川区間IDをキーとする推定値表。拡張子は配布先で確認",
+      "access_status": "unknown",
+      "license": "要確認（原著はCC BY 4.0と記載。Zenodo配布ページは直接確認できず、河川形状はHydroSHEDSの別条件）",
+      "tags": [
+        "河川",
+        "河床堆積物",
+        "粒径",
+        "土砂輸送",
+        "水文",
+        "機械学習"
+      ],
+      "summary_ja": "世界の河川区間について、河床にある堆積物の中央粒径を推定し、観測資料とモデルの適用可能性の指標をまとめる。",
+      "use_ja": "出水時の底質移動や濁りの仮説を立てる際に流域条件を整理し、水質観測の地点選定に使える。",
+      "access_url": "https://doi.org/10.5281/zenodo.24457951",
+      "source_id": "essd",
+      "identifier": "10.5281/zenodo.24457951",
+      "first_seen_at": "2026-12-22T09:24:40+09:00",
+      "last_verified_at": "2026-12-22T09:24:40+09:00",
+      "status": "active",
+      "ja": {
+        "title": "全球河川区間別の河床堆積物中央粒径 D50",
+        "coverage": "HydroRIVERSの全球約848万河川区間。観測値の資料は39か国",
+        "resolution": "HydroRIVERSの河川区間単位",
+        "period": "河川区間ごとの推定値。元の観測時期は資料によって異なる",
+        "format": "河川区間IDをキーとする推定値表。拡張子は配布先で確認",
+        "tags": [
+          "河川",
+          "河床堆積物",
+          "粒径",
+          "土砂輸送",
+          "水文",
+          "機械学習"
+        ],
+        "caution": "推定結果は砂床と礫床の大まかな区別に向く。観測の乏しい区間では適用可能性の指標を参照し、水質の実測値とは区別する。"
+      }
     }
   ],
   "events": [
@@ -5375,6 +5645,98 @@
       "evidence_url": "https://essd.copernicus.org/preprints/essd-2026-1011/",
       "observed_at": "2026-12-21T09:10:53+09:00",
       "mode": "live"
+    },
+    {
+      "id": "miyagi-health-indicators--2026-12-03--data_update",
+      "dataset_id": "miyagi-health-indicators",
+      "date": "2026-12-03",
+      "type": "data_update",
+      "date_basis": "official_posting",
+      "evidence_kind": "official_statistics",
+      "title": "令和7年度版「データからみたみやぎの健康」掲載",
+      "summary_ja": "宮城県が、市町村・圏域別の健康指標を含むPDF資料と指標別Excel表を掲載した。",
+      "evidence_url": "https://www.pref.miyagi.jp/soshiki/kensui/r7datakaramitamiyagi.html",
+      "observed_at": "2026-12-22T09:24:40+09:00",
+      "mode": "live"
+    },
+    {
+      "id": "jp-monthly-business-survey-services--2026-12-21--data_update",
+      "dataset_id": "jp-monthly-business-survey-services",
+      "date": "2026-12-21",
+      "type": "data_update",
+      "date_basis": "official_posting",
+      "evidence_kind": "official_statistics",
+      "title": "サービス産業動態統計調査 2026年10月速報・7月確報",
+      "summary_ja": "総務省統計局の公表ページとe-Statの統計表で、10月速報と7月確報の公表を確認した。",
+      "evidence_url": "https://www.stat.go.jp/data/mbss/index.htm",
+      "context_links": [
+        {
+          "label": "e-Statの統計表",
+          "url": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00200546&tstat=000001217540",
+          "kind": "catalog"
+        }
+      ],
+      "observed_at": "2026-12-22T09:24:40+09:00",
+      "mode": "live"
+    },
+    {
+      "id": "us-tiger-tabulation-blocks-2026--2026-12-15--catalog_added",
+      "dataset_id": "us-tiger-tabulation-blocks-2026",
+      "date": "2026-12-15",
+      "type": "catalog_added",
+      "date_basis": "catalog_entry",
+      "evidence_kind": "release_notes",
+      "title": "Earth Engineに米国国勢調査集計ブロックの2026年版が追加",
+      "summary_ja": "2020年国勢調査のブロック境界・人口・住宅数を掲載した製品がEarth Engineに追加された。",
+      "evidence_url": "https://developers.google.com/earth-engine/docs/data-catalog/release-notes#december_15_2026",
+      "observed_at": "2026-12-22T09:24:40+09:00",
+      "mode": "live"
+    },
+    {
+      "id": "arpa-i-insights-aerial-lidar--2026-12-18--research_announcement",
+      "dataset_id": "arpa-i-insights-aerial-lidar",
+      "date": "2026-12-18",
+      "type": "research_announcement",
+      "date_basis": "announcement",
+      "evidence_kind": "press_release",
+      "title": "MIT Lincoln LaboratoryがINSIGHTS航空LiDARの公開を報告",
+      "summary_ja": "研究機関の発表とAWS配布カタログを確認した。発表には12月中旬の公開とあり、正確な初回配布日は未確認。",
+      "evidence_url": "https://www.ll.mit.edu/news/lidar-maps-cities-colorado-and-utah-unprecedented-detail",
+      "context_links": [
+        {
+          "label": "GeoInformaticsの報道",
+          "url": "https://www.geoinformatics.com/us-opens-140-billion-point-lidar-dataset-for-road-digital-twins/",
+          "kind": "news"
+        }
+      ],
+      "observed_at": "2026-12-22T09:24:40+09:00",
+      "mode": "live"
+    },
+    {
+      "id": "global-riverbed-grain-size-d50--2026-12-16--research_publication",
+      "dataset_id": "global-riverbed-grain-size-d50",
+      "date": "2026-12-16",
+      "type": "research_publication",
+      "date_basis": "paper_publication",
+      "evidence_kind": "research_paper",
+      "title": "全球の河床堆積物中央粒径データを記述したプレプリント公開",
+      "summary_ja": "ESSD Discussionsでプレプリントの公開日とデータDOIを確認した。元データの初回公開日は確認していない。",
+      "evidence_url": "https://essd.copernicus.org/preprints/essd-2026-1015/",
+      "observed_at": "2026-12-22T09:24:40+09:00",
+      "mode": "live"
+    },
+    {
+      "id": "miyagi-bed-function-report--2026-12-15--data_update",
+      "dataset_id": "miyagi-bed-function-report",
+      "date": "2026-12-15",
+      "type": "data_update",
+      "date_basis": "official_posting",
+      "evidence_kind": "official_statistics",
+      "title": "仙台医療圏の2025年度病床機能報告を掲載",
+      "summary_ja": "宮城県が仙台医療圏の病院・有床診療所の医療機能別病床状況をExcelとPDFで掲載した。",
+      "evidence_url": "https://www.pref.miyagi.jp/soshiki/iryou/r7byousyousenndai.html",
+      "observed_at": "2026-12-22T09:24:40+09:00",
+      "mode": "live"
     }
   ],
   "sources": [
@@ -5875,6 +6237,37 @@
       "new_datasets": 6,
       "new_events": 6,
       "note_ja": "12/14〜12/21を重点に、1月を起点とする履歴の未登録情報を遡及探索し、宮城県の12月掲載資料と10月公開の衛生行政統計を確認。地球観測・環境（衛星、火災・水文、標高・画像等）、社会・人口（小地域境界、就労条件・物価等）、集計健康・死亡・医療（衛生行政、施設、死亡統計等）の3軸と15カテゴリーの登録状況を確認。東北の行政・大学発表、公式カタログ、GEEの追加情報、Scientific Data・ESSDのデータ論文、学術リポジトリ、GeoInformatics・Geospectを探索。仙台CPIと国土地理院の歴史オルソ画像形式更新は既存イベントと照合して除外。サービス産業動態統計は12/21の公表予定まで確認したが該当月の実公表を確認できず保留。Calember MEHは原著の配布DOIを確認したがZenodoを直接取得できず、利用条件は要確認。PASTUSは原著が参照する配布版の確認ができず保留。原データ取得なし。"
+    },
+    {
+      "id": "daily-2026-12-22",
+      "day": "2026-12-22",
+      "observed_at": "2026-12-22T09:24:40+09:00",
+      "mode": "live",
+      "status": "completed_partial",
+      "window_start": "2026-12-15",
+      "window_end": "2026-12-22",
+      "sources_checked": [
+        "aws-open-data",
+        "cdse",
+        "essd",
+        "estat",
+        "gee",
+        "geoinformatics",
+        "geospect",
+        "gsi",
+        "mhlw",
+        "miyagi",
+        "nasa",
+        "scientific-data",
+        "sendai",
+        "statjp",
+        "uk-ons",
+        "who",
+        "zenodo"
+      ],
+      "new_datasets": 6,
+      "new_events": 6,
+      "note_ja": "12/15〜12/22を重点に、2026年1月を起点とする既存履歴の未登録資料も遡及探索。地球観測・環境、社会・人口、集計健康・死亡・医療の3軸と全15カテゴリーの件数を確認。宮城県・仙台市の大気・人口・健康・医療、総務省・e-Statの社会経済、厚労省・WHO・英国ONS、国土地理院・NASA・Copernicus・Earth Engine、Scientific Data・ESSD・Zenodo、東北大学・MIT Lincoln Laboratoryの発表、GeoInformatics・Geospectを探索。サービス産業動態統計は前回の公表予定から公式結果と統計表を確認。仙台の推計人口と英国の月別死亡統計、SURFは重複除外。宮城県の大気は公開ページを確認したが公表日が不明なため参考登録のみ。河床粒径はプレプリントでデータDOIを確認したがZenodoを直接取得できず利用条件は要確認。ブラジルIBGEの潮位観測は既存の配布入口と機能追加予定を確認したが、公式の実施報告と新機能を直接再確認できず保留。Sentinel-1Dの短時間の欠測通知はデータ公開イベントから除外。原データ取得なし。"
     }
   ]
 }
