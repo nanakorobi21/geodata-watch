@@ -4,7 +4,7 @@
     "2026-11",
     "2026-12"
   ],
-  "updated_at": "2026-12-23T08:53:22+09:00",
+  "updated_at": "2026-12-24T09:23:00+09:00",
   "datasets": [
     {
       "id": "agbref-global-forest-biomass-reference",
@@ -183,6 +183,14 @@
       "access_url": "https://documentation.dataspace.copernicus.eu/APIs/SentinelHub/Data/clms/bio-geophysical-parameters/water-bodies/water-extent/clms_wsi_water-cover-duration_europe_utm_10m_yearly_v1.html"
     },
     {
+      "id": "clwc-375-china-lake-water-clarity",
+      "title": "CLWC-375: a national-scale lake water clarity dataset in China derived from VIIRS 375 m observations (2012–2025)",
+      "publisher": "Tianzi Chen et al.",
+      "category": "water",
+      "identifier": "10.57760/sciencedb.31441",
+      "access_url": "https://doi.org/10.57760/sciencedb.31441"
+    },
+    {
       "id": "cnps-met",
       "title": "CNPS-Met 25 km daily China weather and extremes",
       "publisher": "Feimin Zhang ほか",
@@ -253,6 +261,14 @@
       "category": "ecology",
       "identifier": "CSIRO/BHI/v4",
       "access_url": "https://developers.google.com/earth-engine/datasets/catalog/CSIRO_BHI_v4"
+    },
+    {
+      "id": "damask-south-korea-catchments",
+      "title": "DAMASK: Discharge and water quAlity responses to Meteorological forcing and Anthropogenic stressors in South Korea",
+      "publisher": "Hyoungseok Kang et al.",
+      "category": "water",
+      "identifier": "10.5281/zenodo.22907102",
+      "access_url": "https://doi.org/10.5281/zenodo.22907102"
     },
     {
       "id": "dayu-gcp",
@@ -1407,6 +1423,14 @@
       "access_url": "https://www.pref.miyagi.jp/soshiki/hotai/kadaitoukei.html"
     },
     {
+      "id": "miyagi-shellfish-toxin-monitoring",
+      "title": "宮城県貝毒検査結果",
+      "publisher": "宮城県",
+      "category": "water",
+      "identifier": null,
+      "access_url": "https://www.pref.miyagi.jp/soshiki/suikisei/kaidoku.html"
+    },
+    {
       "id": "miyagi-vital-statistics-final",
       "title": "人口動態統計（確定数）の概況（宮城県版）",
       "publisher": "宮城県",
@@ -1735,6 +1759,14 @@
       "access_url": "https://data.city.sendai.jp/dataset/suirui_jinko"
     },
     {
+      "id": "sendai-regional-economic-trends",
+      "title": "仙台市地域経済動向調査",
+      "publisher": "仙台市・仙台商工会議所",
+      "category": "socioeconomic",
+      "identifier": null,
+      "access_url": "https://www.city.sendai.jp/kezai-chose/kurashi/machi/kezaikoyo/kezai/hokoku.html"
+    },
+    {
       "id": "sendai-resident-register-monthly",
       "title": "仙台市 住民基本台帳人口（月次）",
       "publisher": "仙台市",
@@ -1837,6 +1869,14 @@
       "category": "urban",
       "identifier": "10.5281/zenodo.21745105",
       "access_url": "https://doi.org/10.5281/zenodo.21745105"
+    },
+    {
+      "id": "sweddie-soil-warming-v1",
+      "title": "Global deep soil warming experiment soil temperature and moisture data from the Soil Warming to Depth Data Integration Effort",
+      "publisher": "Jeffrey Beem-Miller et al.",
+      "category": "soil",
+      "identifier": "10.5281/zenodo.18237778",
+      "access_url": "https://doi.org/10.5281/zenodo.18237778"
     },
     {
       "id": "sysu-twsa",
@@ -2158,6 +2198,7 @@
     "clms-ssm-global-1km-v2--2026-12-07--new_version",
     "clms-swi-global-1km-v3--2026-12-07--new_version",
     "clms-wcd-europe-10m-v1--2026-12-09--access_update",
+    "clwc-375-china-lake-water-clarity--2026-12-22--research_publication",
     "cnps-met--2026-06-02--research_publication",
     "coastal-rrs-china-us--2026-10-13--research_publication",
     "copernicus-dem--2026-07-14--catalog_added",
@@ -2168,6 +2209,7 @@
     "crisp-third-pole-precipitation--2026-12-01--research_publication",
     "cropsight-us--2026-05-08--research_publication",
     "csiro-bhi-v4--2026-09-23--catalog_added",
+    "damask-south-korea-catchments--2026-12-22--research_publication",
     "dayu-gcp--2026-03-10--research_publication",
     "deforestation-consumption-emissions--2026-11-17--research_publication",
     "dep-intertidal--2026-09-30--catalog_added",
@@ -2244,6 +2286,7 @@
     "japan-kaigo-benefits--2026-09-30--data_update",
     "japan-kaigo-benefits--2026-10-30--data_update",
     "japan-kaigo-benefits--2026-12-08--data_update",
+    "japan-kaigo-benefits--2026-12-23--data_update",
     "japan-longterm-care-status--2026-08-27--data_update",
     "japan-longterm-care-status--2026-10-09--data_update",
     "japan-longterm-care-status--2026-11-10--data_update",
@@ -2354,6 +2397,7 @@
     "miyagi-resident-register--2026-10-30--data_update",
     "miyagi-resident-register--2026-11-30--data_update",
     "miyagi-school-student-health-issues--2026-06-15--data_update",
+    "miyagi-shellfish-toxin-monitoring--2026-12-22--data_update",
     "miyagi-vital-statistics-final--2026-01-09--data_update",
     "mlawind--2026-11-02--research_publication",
     "naip-chm--2026-06-05--research_publication",
@@ -2401,6 +2445,7 @@
     "sendai-pop-dynamics--2026-10-06--correction",
     "sendai-pop-dynamics--2026-11-09--data_update",
     "sendai-pop-dynamics--2026-12-04--data_update",
+    "sendai-regional-economic-trends--2026-11-30--data_update",
     "sendai-resident-register-monthly--2026-12-04--data_update",
     "sendai-stat-yearbook--2026-03-26--data_update",
     "sendai-statistical-bulletin--2026-10-30--data_update",
@@ -2416,6 +2461,7 @@
     "srec-sea-surface-salinity-v1--2026-12-16--research_publication",
     "sstci-daily--2026-11-03--research_publication",
     "surf-us-urban-surface-cover--2026-12-16--research_publication",
+    "sweddie-soil-warming-v1--2026-12-02--research_publication",
     "sysu-twsa--2026-07-03--research_publication",
     "tallo-v1--2026-09-09--catalog_added",
     "tibetan-plateau-aerosol-lidar-2021-2024--2026-12-02--research_publication",
@@ -2479,6 +2525,7 @@
     "daily-2026-12-21",
     "daily-2026-12-22",
     "daily-2026-12-23",
+    "daily-2026-12-24",
     "initialize-2026-11-26"
   ]
 }

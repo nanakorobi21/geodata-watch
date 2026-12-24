@@ -4125,6 +4125,230 @@
         ],
         "caution": "相対的な発生しやすさのモデル。洪水時の浸水深や再現期間を示さないため、現地の公式浸水想定も照合する。"
       }
+    },
+    {
+      "id": "miyagi-shellfish-toxin-monitoring",
+      "title": "宮城県貝毒検査結果",
+      "category": "water",
+      "publisher": "宮城県",
+      "provider": "宮城県公式ウェブサイト",
+      "region": "日本・宮城県",
+      "access_url": "https://www.pref.miyagi.jp/soshiki/suikisei/kaidoku.html",
+      "source_id": "miyagi",
+      "identifier": null,
+      "access_status": "public",
+      "license": "要確認",
+      "spatial_coverage": "宮城県沿岸の検査対象海域",
+      "resolution": "採取地点・検査対象種別",
+      "temporal_coverage": "令和8年度。2026年12月22日掲載時点で、まひ性は12月22日判明分まで、下痢性は12月15日判明分まで",
+      "format": "PDFの検査結果表",
+      "tags": [
+        "宮城県",
+        "貝毒",
+        "沿岸",
+        "水産物",
+        "食品安全"
+      ],
+      "summary_ja": "宮城県が、カキやホタテガイなどのまひ性・下痢性貝毒の検査結果を公表している。",
+      "use_ja": "沿岸域で検査結果の季節性や海域差を整理し、水温などの環境指標と照合できる。",
+      "status": "active",
+      "ja": {
+        "title": "宮城県の貝毒検査結果",
+        "coverage": "宮城県沿岸の検査対象海域",
+        "resolution": "採取地点・検査対象種別",
+        "period": "令和8年度。2026年12月22日掲載時点で、まひ性は12月22日判明分まで、下痢性は12月15日判明分まで",
+        "format": "PDFの検査結果表",
+        "tags": [
+          "宮城県",
+          "貝毒",
+          "沿岸",
+          "水産物",
+          "食品安全"
+        ],
+        "caution": "検査対象は採取した検体と対象種に限られる。未検査の地点や期間を安全とみなさず、出荷規制情報も確認する。"
+      },
+      "first_seen_at": "2026-12-24T09:23:00+09:00",
+      "last_verified_at": "2026-12-24T09:23:00+09:00"
+    },
+    {
+      "id": "sendai-regional-economic-trends",
+      "title": "仙台市地域経済動向調査",
+      "category": "socioeconomic",
+      "publisher": "仙台市・仙台商工会議所",
+      "provider": "仙台市公式ウェブサイト",
+      "region": "日本・宮城県仙台市",
+      "access_url": "https://www.city.sendai.jp/kezai-chose/kurashi/machi/kezaikoyo/kezai/hokoku.html",
+      "source_id": "sendai",
+      "identifier": null,
+      "access_status": "public",
+      "license": "要確認",
+      "spatial_coverage": "宮城県仙台市",
+      "resolution": "市全体および業種別の調査回答集計",
+      "temporal_coverage": "四半期ごとの調査。今回確認した第111回は2026年7月〜9月期",
+      "format": "PDFの調査報告書",
+      "tags": [
+        "仙台市",
+        "景況",
+        "業況判断指数",
+        "社会経済",
+        "四半期"
+      ],
+      "summary_ja": "市内事業所の業況と先行きの回答を、全業種と業種別の業況判断指数などにまとめた四半期調査。",
+      "use_ja": "仙台市の健康・医療指標を時系列で比較する際に、市全体の景況変化を背景情報として使える。",
+      "status": "active",
+      "ja": {
+        "title": "仙台市の業種別景況・地域経済調査",
+        "coverage": "宮城県仙台市",
+        "resolution": "市全体および業種別の調査回答集計",
+        "period": "四半期ごとの調査。今回確認した第111回は2026年7月〜9月期",
+        "format": "PDFの調査報告書",
+        "tags": [
+          "仙台市",
+          "景況",
+          "業況判断指数",
+          "社会経済",
+          "四半期"
+        ],
+        "caution": "業況判断指数は事業所の回答割合から算出される。住民所得や区ごとの経済状況を直接示す指標としては使えない。"
+      },
+      "first_seen_at": "2026-12-24T09:23:00+09:00",
+      "last_verified_at": "2026-12-24T09:23:00+09:00"
+    },
+    {
+      "id": "damask-south-korea-catchments",
+      "title": "DAMASK: Discharge and water quAlity responses to Meteorological forcing and Anthropogenic stressors in South Korea",
+      "category": "water",
+      "publisher": "Hyoungseok Kang et al.",
+      "provider": "Zenodo",
+      "region": "South Korea",
+      "access_url": "https://doi.org/10.5281/zenodo.22907102",
+      "source_id": "essd",
+      "identifier": "10.5281/zenodo.22907102",
+      "access_status": "restricted",
+      "license": "メタデータは公開。Zenodoのファイルは閲覧制限中。利用許諾は要確認",
+      "spatial_coverage": "韓国の287流域",
+      "resolution": "流域単位。流域面積の中央値は387平方キロメートル",
+      "temporal_coverage": "2014〜2024年",
+      "format": "ファイル形式は配布先で確認",
+      "tags": [
+        "韓国",
+        "河川流量",
+        "水質",
+        "流域",
+        "水温",
+        "栄養塩"
+      ],
+      "summary_ja": "河川流量と水温、pH、全有機炭素、全窒素、全リンを流域ごとにまとめ、気象や汚染源などの情報も整理した研究データ。",
+      "use_ja": "水質変動を降雨や流域特性と照合し、水環境の地域差を調べるための候補となる。",
+      "status": "active",
+      "ja": {
+        "title": "DAMASK 韓国287流域の河川流量・水質",
+        "coverage": "韓国の287流域",
+        "resolution": "流域単位。流域面積の中央値は387平方キロメートル",
+        "period": "2014〜2024年",
+        "format": "ファイル形式は配布先で確認",
+        "tags": [
+          "韓国",
+          "河川流量",
+          "水質",
+          "流域",
+          "水温",
+          "栄養塩"
+        ],
+        "caution": "データファイルは査読中のため閲覧制限中。利用可能になった後も、流域や項目ごとの観測頻度と欠測を確認する。"
+      },
+      "first_seen_at": "2026-12-24T09:23:00+09:00",
+      "last_verified_at": "2026-12-24T09:23:00+09:00"
+    },
+    {
+      "id": "clwc-375-china-lake-water-clarity",
+      "title": "CLWC-375: a national-scale lake water clarity dataset in China derived from VIIRS 375 m observations (2012–2025)",
+      "category": "water",
+      "publisher": "Tianzi Chen et al.",
+      "provider": "ScienceDB",
+      "region": "China",
+      "access_url": "https://doi.org/10.57760/sciencedb.31441",
+      "source_id": "essd",
+      "identifier": "10.57760/sciencedb.31441",
+      "access_status": "unknown",
+      "license": "原著でデータDOIを確認。配布ページ本文と利用条件は要確認",
+      "spatial_coverage": "中国の767湖",
+      "resolution": "VIIRSの375メートル観測に基づく格子",
+      "temporal_coverage": "2012年2月〜2025年2月、月別",
+      "format": "形式は配布先で確認",
+      "tags": [
+        "中国",
+        "湖沼",
+        "透明度",
+        "衛星観測",
+        "水質",
+        "月別"
+      ],
+      "summary_ja": "衛星VIIRSの観測から湖沼の透明度を推定した月別データ。透明度はセッキー板が見える深さに相当する。",
+      "use_ja": "湖沼周辺の水環境を長期比較する際に、観測された透明度の変動を背景指標として参照できる。",
+      "status": "active",
+      "ja": {
+        "title": "CLWC-375 中国767湖の月別透明度",
+        "coverage": "中国の767湖",
+        "resolution": "VIIRSの375メートル観測に基づく格子",
+        "period": "2012年2月〜2025年2月、月別",
+        "format": "形式は配布先で確認",
+        "tags": [
+          "中国",
+          "湖沼",
+          "透明度",
+          "衛星観測",
+          "水質",
+          "月別"
+        ],
+        "caution": "透明度は衛星推定値で、透明度の高い湖では過小推定の傾向があり、一部に季節欠測がある。ScienceDBの配布ページ本文は今回取得できなかった。"
+      },
+      "first_seen_at": "2026-12-24T09:23:00+09:00",
+      "last_verified_at": "2026-12-24T09:23:00+09:00"
+    },
+    {
+      "id": "sweddie-soil-warming-v1",
+      "title": "Global deep soil warming experiment soil temperature and moisture data from the Soil Warming to Depth Data Integration Effort",
+      "category": "soil",
+      "publisher": "Jeffrey Beem-Miller et al.",
+      "provider": "Zenodo",
+      "region": "Global",
+      "access_url": "https://doi.org/10.5281/zenodo.18237778",
+      "source_id": "essd",
+      "identifier": "10.5281/zenodo.18237778",
+      "access_status": "public",
+      "license": "CC BY 4.0",
+      "spatial_coverage": "世界各地の23件の野外実験",
+      "resolution": "実験地点・実験区・観測深度別",
+      "temporal_coverage": "観測期間と間隔は実験ごとに異なる",
+      "format": "CSV表を収録したZIP",
+      "tags": [
+        "土壌水分",
+        "地温",
+        "加温実験",
+        "深度別",
+        "長期観測"
+      ],
+      "summary_ja": "森林、草地、ツンドラなどの野外加温実験について、地温と土壌水分の時系列を観測深度別にまとめたデータ。",
+      "use_ja": "暑熱・乾燥と土壌水分の関係を調べる際に、衛星や格子データで用いる土壌水分指標の解釈を補える。",
+      "status": "active",
+      "ja": {
+        "title": "SWEDDIE v1.0.0 世界23件の土壌加温実験",
+        "coverage": "世界各地の23件の野外実験",
+        "resolution": "実験地点・実験区・観測深度別",
+        "period": "観測期間と間隔は実験ごとに異なる",
+        "format": "CSV表を収録したZIP",
+        "tags": [
+          "土壌水分",
+          "地温",
+          "加温実験",
+          "深度別",
+          "長期観測"
+        ],
+        "caution": "加温の方法、深度、観測間隔は実験によって異なる。地点間で値を比較するときは実験条件をそろえる。"
+      },
+      "first_seen_at": "2026-12-24T09:23:00+09:00",
+      "last_verified_at": "2026-12-24T09:23:00+09:00"
     }
   ],
   "events": [
@@ -6081,6 +6305,112 @@
           "kind": "catalog"
         }
       ]
+    },
+    {
+      "id": "miyagi-shellfish-toxin-monitoring--2026-12-22--data_update",
+      "dataset_id": "miyagi-shellfish-toxin-monitoring",
+      "date": "2026-12-22",
+      "date_basis": "official_posting",
+      "type": "data_update",
+      "evidence_kind": "official_research_data",
+      "title": "宮城県のまひ性貝毒検査結果を更新",
+      "summary_ja": "宮城県が、12月22日に結果が判明した分までのまひ性貝毒検査を掲載した。下痢性の掲載分は12月15日判明分まで。",
+      "evidence_url": "https://www.pref.miyagi.jp/soshiki/suikisei/kaidoku.html",
+      "observed_at": "2026-12-24T09:23:00+09:00",
+      "mode": "live"
+    },
+    {
+      "id": "sendai-regional-economic-trends--2026-11-30--data_update",
+      "dataset_id": "sendai-regional-economic-trends",
+      "date": "2026-11-30",
+      "date_basis": "official_posting",
+      "type": "data_update",
+      "evidence_kind": "official_statistics",
+      "title": "仙台市地域経済動向調査 第111回の結果を公表",
+      "summary_ja": "仙台市が7月〜9月期の市内事業所の景況と次期見通しの集計結果を公表した。",
+      "evidence_url": "https://www.city.sendai.jp/kezai-chose/shise/koho/kisha/r8/r8_7_9.html",
+      "context_links": [
+        {
+          "label": "四半期別の調査報告書",
+          "url": "https://www.city.sendai.jp/kezai-chose/kurashi/machi/kezaikoyo/kezai/hokoku.html",
+          "kind": "catalog"
+        }
+      ],
+      "observed_at": "2026-12-24T09:23:00+09:00",
+      "mode": "live"
+    },
+    {
+      "id": "damask-south-korea-catchments--2026-12-22--research_publication",
+      "dataset_id": "damask-south-korea-catchments",
+      "date": "2026-12-22",
+      "date_basis": "paper_publication",
+      "type": "research_publication",
+      "evidence_kind": "research_paper",
+      "title": "韓国の流量・水質データ DAMASK のプレプリントを公開",
+      "summary_ja": "Earth System Science Dataの公開査読が始まった。Zenodoのメタデータは閲覧できるが、データファイルは制限中。",
+      "evidence_url": "https://essd.copernicus.org/preprints/essd-2026-775/",
+      "context_links": [
+        {
+          "label": "Zenodoのデータメタデータ",
+          "url": "https://doi.org/10.5281/zenodo.22907102",
+          "kind": "catalog"
+        }
+      ],
+      "observed_at": "2026-12-24T09:23:00+09:00",
+      "mode": "live"
+    },
+    {
+      "id": "clwc-375-china-lake-water-clarity--2026-12-22--research_publication",
+      "dataset_id": "clwc-375-china-lake-water-clarity",
+      "date": "2026-12-22",
+      "date_basis": "paper_publication",
+      "type": "research_publication",
+      "evidence_kind": "research_paper",
+      "title": "中国の湖沼透明度データ CLWC-375 の論文を公開",
+      "summary_ja": "VIIRSから推定した湖沼の月別透明度を記述した論文を公開。論文でScienceDBのデータDOIを確認し、配布ページ本文と利用条件は要確認とした。",
+      "evidence_url": "https://essd.copernicus.org/articles/18/9785/2026/",
+      "context_links": [
+        {
+          "label": "論文記載のScienceDBデータDOI",
+          "url": "https://doi.org/10.57760/sciencedb.31441",
+          "kind": "catalog"
+        }
+      ],
+      "observed_at": "2026-12-24T09:23:00+09:00",
+      "mode": "live"
+    },
+    {
+      "id": "sweddie-soil-warming-v1--2026-12-02--research_publication",
+      "dataset_id": "sweddie-soil-warming-v1",
+      "date": "2026-12-02",
+      "date_basis": "paper_publication",
+      "type": "research_publication",
+      "evidence_kind": "research_paper",
+      "title": "土壌加温実験データ SWEDDIE の論文を公開",
+      "summary_ja": "世界各地の野外加温実験を統合したデータを論文で報告した。Zenodoでv1.0.0の配布情報と利用条件を確認した。",
+      "evidence_url": "https://essd.copernicus.org/articles/18/9205/2026/essd-18-9205-2026.html",
+      "context_links": [
+        {
+          "label": "Zenodoのデータ配布",
+          "url": "https://doi.org/10.5281/zenodo.18237778",
+          "kind": "catalog"
+        }
+      ],
+      "observed_at": "2026-12-24T09:23:00+09:00",
+      "mode": "live"
+    },
+    {
+      "id": "japan-kaigo-benefits--2026-12-23--data_update",
+      "dataset_id": "japan-kaigo-benefits",
+      "date": "2026-12-23",
+      "date_basis": "official_posting",
+      "type": "data_update",
+      "evidence_kind": "official_statistics",
+      "title": "介護給付費等実態統計月報 2026年9月審査分を公表",
+      "summary_ja": "厚生労働省が介護サービスの受給者数や費用額等の集計を公表した。原審査分が対象で、過誤・再審査分と市町村による償還払いは含まれない。",
+      "evidence_url": "https://www.mhlw.go.jp/toukei/saikin/hw/kaigo/kyufu/2026/09.html",
+      "observed_at": "2026-12-24T09:23:00+09:00",
+      "mode": "live"
     }
   ],
   "sources": [
@@ -6641,6 +6971,35 @@
       "new_datasets": 5,
       "new_events": 7,
       "note_ja": "12/16〜12/23を重点に、2026年1月以降の未登録資料として宮城県の6月資料と9月の洪水モデル論文も遡及確認。地球観測・環境、社会・人口、集計健康・死亡・医療の3軸と全15カテゴリーの件数を確認。宮城県・仙台市、総務省・e-Stat、厚労省、英国ONS・WHO、国土地理院・Earth Engine・Copernicus、Scientific Data・ESSD、Zenodo、東北大学・香港中文大学の発表、GeoInformatics・Geospectを探索。NASA Earthdataのニュース本文は取得できなかった。宮城県の月次推計・仙台市人口・サービス産業動態統計の既掲載分を照合。英国ONSの死亡週報は次回の公表前。AGBref・ORRC・GFSMのデータ入口を論文・著者案内で確認したがZenodo本文の直接取得は不可。GFSMの利用条件は著者案内で確認し、個別の配布条件は要確認。国土地理院の有償地図製品の一部更新は今回登録外。原データ取得なし。"
+    },
+    {
+      "id": "daily-2026-12-24",
+      "day": "2026-12-24",
+      "observed_at": "2026-12-24T09:23:00+09:00",
+      "mode": "live",
+      "status": "completed_partial",
+      "window_start": "2026-12-17",
+      "window_end": "2026-12-24",
+      "sources_checked": [
+        "cdse",
+        "essd",
+        "estat",
+        "gee",
+        "geoinformatics",
+        "geospect",
+        "mhlw",
+        "miyagi",
+        "mlit",
+        "scientific-data",
+        "sendai",
+        "statjp",
+        "uk-ons",
+        "who",
+        "zenodo"
+      ],
+      "new_datasets": 5,
+      "new_events": 6,
+      "note_ja": "12月17日〜24日を重点に、2026年1月以降の未登録資料を遡及探索し、11月30日の仙台市の景況調査と12月2日の土壌加温データ論文を確認。地球観測・環境、社会・人口、集計健康・死亡・医療の3軸と全15カテゴリーを確認。宮城県・仙台市、総務省・e-Stat、厚労省、国交省、英国ONS・WHO、Earth Engine・Copernicus、Scientific Data・ESSD・Zenodo、東北大学の発表、GeoInformatics・Geospectを探索。既掲載の人口推計や鉄道輸送統計の更新は重複除外。DAMASKは公開査読段階でZenodoのデータファイルに閲覧制限あり。CLWC-375は原著記載のデータDOIを確認できたがScienceDB配布ページの本文を取得できず、利用条件は要確認。Scientific Dataの候補は本文・配布先を確認できず保留。米国の都市流域データはプレプリントに異なるデータDOIがあり、Zenodo本文を照合できなかったため保留。航空写真アトラスの報道は公式配布入口を確認できず保留。原データの取得なし。"
     }
   ]
 }
