@@ -4349,6 +4349,228 @@
       },
       "first_seen_at": "2026-12-24T09:23:00+09:00",
       "last_verified_at": "2026-12-24T09:23:00+09:00"
+    },
+    {
+      "id": "miyagi-matsushima-bay-water-quality",
+      "title": "松島湾水質調査結果",
+      "category": "water",
+      "publisher": "宮城県",
+      "provider": "宮城県公式ウェブサイト",
+      "region": "日本・宮城県松島湾",
+      "access_url": "https://www.pref.miyagi.jp/site/kankyo/suisitu-mt.html",
+      "source_id": "miyagi",
+      "identifier": null,
+      "access_status": "public",
+      "license": "県の掲載ページではデータ・図表の無断転載・複製を禁止。再利用時は提供元に確認",
+      "spatial_coverage": "宮城県の松島湾",
+      "resolution": "定点・測定層別。2026年度第5回は20定点",
+      "temporal_coverage": "年度ごとの観測。今回確認した第5回は2026年12月2日調査",
+      "format": "PDFの調査結果表と定点位置図",
+      "tags": [
+        "松島湾",
+        "宮城県",
+        "沿岸",
+        "水温",
+        "水質",
+        "栄養塩"
+      ],
+      "summary_ja": "定点の表層・底層などで観測した水温、塩分、溶存酸素、栄養塩等を掲載する。",
+      "use_ja": "沿岸海域の水環境を季節別に比較し、水温や栄養塩の変動を貝毒検査記録と同時期で照合できる。",
+      "status": "active",
+      "ja": {
+        "title": "宮城県・松島湾の定点水質調査",
+        "coverage": "宮城県の松島湾",
+        "resolution": "定点・測定層別。2026年度第5回は20定点",
+        "period": "年度ごとの観測。今回確認した第5回は2026年12月2日調査",
+        "format": "PDFの調査結果表と定点位置図",
+        "tags": [
+          "松島湾",
+          "宮城県",
+          "沿岸",
+          "水温",
+          "水質",
+          "栄養塩"
+        ],
+        "caution": "各回は調査日の観測値。降雨や潮汐で変動するため、連続観測値として扱わない。"
+      },
+      "first_seen_at": "2026-12-25T09:20:49+09:00",
+      "last_verified_at": "2026-12-25T09:20:49+09:00"
+    },
+    {
+      "id": "jp-economic-structure-establishments-prefecture",
+      "title": "経済構造実態調査 産業横断調査（事業所に関する集計）",
+      "category": "socioeconomic",
+      "publisher": "総務省・経済産業省",
+      "provider": "e-Stat",
+      "region": "日本",
+      "access_url": "https://www.e-stat.go.jp/stat-search/files?layout=dataset&stat_infid=000040536237&toukei_kind=6",
+      "source_id": "estat",
+      "identifier": "e-Stat:00200555:2025:000040536237",
+      "access_status": "public",
+      "license": "要確認",
+      "spatial_coverage": "全国・47都道府県",
+      "resolution": "都道府県・産業大分類別の集計",
+      "temporal_coverage": "2025年調査の四次集計。集計項目ごとの参照期間は配布先で確認",
+      "format": "Excel・e-Stat統計表",
+      "tags": [
+        "事業所",
+        "売上",
+        "産業構成",
+        "都道府県",
+        "社会経済"
+      ],
+      "summary_ja": "個人経営を含む事業所の数と売上・収入金額を、産業大分類別にまとめた公的統計。",
+      "use_ja": "県間で産業構成を比較し、地域の雇用環境や健康指標を分析するときの背景情報に使える。",
+      "status": "active",
+      "ja": {
+        "title": "経済構造実態調査の都道府県別事業所数・売上",
+        "coverage": "全国・47都道府県",
+        "resolution": "都道府県・産業大分類別の集計",
+        "period": "2025年調査の四次集計。集計項目ごとの参照期間は配布先で確認",
+        "format": "Excel・e-Stat統計表",
+        "tags": [
+          "事業所",
+          "売上",
+          "産業構成",
+          "都道府県",
+          "社会経済"
+        ],
+        "caution": "掲載先は2025年の四次集計の都道府県別表。事業所単位と企業単位は別集計なので、結合前に定義を確認する。"
+      },
+      "first_seen_at": "2026-12-25T09:20:49+09:00",
+      "last_verified_at": "2026-12-25T09:20:49+09:00"
+    },
+    {
+      "id": "rhine-duesseldorf-multibeam-bathymetry",
+      "title": "Multibeam bathymetry processed data (Kongsberg EM2040P MKII entire dataset) of SV DVOCEAN, Rhine River, Germany",
+      "category": "terrain",
+      "publisher": "Annika L. Walter et al.",
+      "provider": "PANGAEA",
+      "region": "Germany",
+      "access_url": "https://doi.org/10.1594/PANGAEA.997223",
+      "source_id": "scientific-data",
+      "identifier": "10.1594/PANGAEA.997223",
+      "access_status": "public",
+      "license": "CC BY 4.0",
+      "spatial_coverage": "ドイツ・デュッセルドルフ周辺のライン川7.5キロメートル区間",
+      "resolution": "河床地形は25センチメートル格子。後方散乱は20・25センチメートル格子",
+      "temporal_coverage": "主な測量期間は2024年7月24日〜31日",
+      "format": "格子・モザイクはXYZ・GeoTIFF形式",
+      "tags": [
+        "河床",
+        "ライン川",
+        "マルチビーム測深",
+        "後方散乱",
+        "地形"
+      ],
+      "summary_ja": "マルチビーム測深による河床地形と後方散乱を処理し、精度情報とともに公開したデータ。",
+      "use_ja": "水辺の地形や流況を評価する研究の基礎資料として、水位・水質観測と照合できる。",
+      "status": "active",
+      "ja": {
+        "title": "ライン川デュッセルドルフ周辺の河床地形・後方散乱",
+        "coverage": "ドイツ・デュッセルドルフ周辺のライン川7.5キロメートル区間",
+        "resolution": "河床地形は25センチメートル格子。後方散乱は20・25センチメートル格子",
+        "period": "主な測量期間は2024年7月24日〜31日",
+        "format": "格子・モザイクはXYZ・GeoTIFF形式",
+        "tags": [
+          "河床",
+          "ライン川",
+          "マルチビーム測深",
+          "後方散乱",
+          "地形"
+        ],
+        "caution": "一つの河川区間に限った測量。別時点の水位や浸水範囲を評価する場合は、同時期の水文資料が必要。"
+      },
+      "first_seen_at": "2026-12-25T09:20:49+09:00",
+      "last_verified_at": "2026-12-25T09:20:49+09:00"
+    },
+    {
+      "id": "us-tiger-roads-2026",
+      "title": "TIGER: US Census Roads 2026",
+      "category": "urban",
+      "publisher": "United States Census Bureau",
+      "provider": "Google Earth Engine",
+      "region": "United States",
+      "access_url": "https://developers.google.com/earth-engine/datasets/catalog/TIGER_2026_Roads",
+      "source_id": "gee",
+      "identifier": "TIGER/2026/Roads",
+      "access_status": "registration",
+      "license": "利用条件は米国国勢調査局およびEarth Engineの配布案内を確認。Earth Engineでの処理はアカウントが必要",
+      "spatial_coverage": "米国50州、ワシントンDC、プエルトリコ、島嶼地域",
+      "resolution": "道路区間の線ベクトル",
+      "temporal_coverage": "2026年版",
+      "format": "Earth Engineのベクトルコレクション",
+      "tags": [
+        "道路網",
+        "米国",
+        "交通",
+        "生活圏",
+        "到達性"
+      ],
+      "summary_ja": "米国国勢調査局の2026年版道路区間データ。道路の区間線と名称、道路の種別コードなどを含む。",
+      "use_ja": "住居周辺の道路密度や主要道路への距離を算出し、交通由来の曝露指標の候補として使える。",
+      "status": "active",
+      "ja": {
+        "title": "米国のTIGER道路区間 2026年版",
+        "coverage": "米国50州、ワシントンDC、プエルトリコ、島嶼地域",
+        "resolution": "道路区間の線ベクトル",
+        "period": "2026年版",
+        "format": "Earth Engineのベクトルコレクション",
+        "tags": [
+          "道路網",
+          "米国",
+          "交通",
+          "生活圏",
+          "到達性"
+        ],
+        "caution": "道路種別と線形を収録する。移動時間や通行規制を扱う場合は別途属性が必要。"
+      },
+      "first_seen_at": "2026-12-25T09:20:49+09:00",
+      "last_verified_at": "2026-12-25T09:20:49+09:00"
+    },
+    {
+      "id": "who-sti-country-profiles",
+      "title": "STI country profiles",
+      "category": "health",
+      "publisher": "World Health Organization (WHO)",
+      "provider": "WHO Data",
+      "region": "Global",
+      "access_url": "https://data.who.int/dashboards/sti",
+      "source_id": "who",
+      "identifier": null,
+      "access_status": "public",
+      "license": "配布先で確認",
+      "spatial_coverage": "WHOが公開する国別プロフィール",
+      "resolution": "国別の公表集計と推計",
+      "temporal_coverage": "指標・国・出典によって対象年が異なる",
+      "format": "公開ダッシュボード。個別の統計へのリンクあり",
+      "tags": [
+        "公衆衛生",
+        "国別集計",
+        "感染症統計",
+        "予防接種",
+        "保健政策"
+      ],
+      "summary_ja": "国別の公表集計や推計に基づき、性感染症の報告状況と予防関連指標を閲覧できるWHOのダッシュボード。",
+      "use_ja": "国別比較の前に、指標の定義、対象年、利用できる公表集計を確認する入口として使える。",
+      "status": "reference",
+      "ja": {
+        "title": "WHOの性感染症関連指標・国別集計",
+        "coverage": "WHOが公開する国別プロフィール",
+        "resolution": "国別の公表集計と推計",
+        "period": "指標・国・出典によって対象年が異なる",
+        "format": "公開ダッシュボード。個別の統計へのリンクあり",
+        "tags": [
+          "公衆衛生",
+          "国別集計",
+          "感染症統計",
+          "予防接種",
+          "保健政策"
+        ],
+        "caution": "報告件数は検査・報告体制の違いに影響される。国際比較の前に定義・対象年・出典を確認する。"
+      },
+      "first_seen_at": "2026-12-25T09:20:49+09:00",
+      "last_verified_at": "2026-12-25T09:20:49+09:00"
     }
   ],
   "events": [
@@ -6411,6 +6633,150 @@
       "evidence_url": "https://www.mhlw.go.jp/toukei/saikin/hw/kaigo/kyufu/2026/09.html",
       "observed_at": "2026-12-24T09:23:00+09:00",
       "mode": "live"
+    },
+    {
+      "id": "miyagi-matsushima-bay-water-quality--2026-12-07--data_update",
+      "dataset_id": "miyagi-matsushima-bay-water-quality",
+      "date": "2026-12-07",
+      "type": "data_update",
+      "date_basis": "official_posting",
+      "evidence_kind": "official_research_data",
+      "title": "松島湾水質調査 2026年度第5回の結果を掲載",
+      "summary_ja": "宮城県が12月2日に調査した20定点の水質結果を12月7日に掲載した。",
+      "evidence_url": "https://www.pref.miyagi.jp/site/kankyo/suisitu-mt.html",
+      "context_links": [
+        {
+          "label": "第5回の結果表・位置図",
+          "url": "https://www.pref.miyagi.jp/documents/2441/matsushima202612.pdf",
+          "kind": "catalog"
+        }
+      ],
+      "observed_at": "2026-12-25T09:20:49+09:00",
+      "mode": "live"
+    },
+    {
+      "id": "jp-economic-structure-establishments-prefecture--2026-12-23--data_update",
+      "dataset_id": "jp-economic-structure-establishments-prefecture",
+      "date": "2026-12-23",
+      "type": "data_update",
+      "date_basis": "official_posting",
+      "evidence_kind": "official_statistics",
+      "title": "2025年経済構造実態調査の四次集計を公表",
+      "summary_ja": "全国・都道府県別に産業大分類ごとの事業所数と売上・収入金額を掲載。個人経営を含む。",
+      "evidence_url": "https://www.stat.go.jp/data/kkj/kekka/",
+      "context_links": [
+        {
+          "label": "都道府県別統計表の配布",
+          "url": "https://www.e-stat.go.jp/stat-search/files?layout=dataset&stat_infid=000040536237&toukei_kind=6",
+          "kind": "catalog"
+        }
+      ],
+      "observed_at": "2026-12-25T09:20:49+09:00",
+      "mode": "live"
+    },
+    {
+      "id": "rhine-duesseldorf-multibeam-bathymetry--2026-10-13--new_dataset",
+      "dataset_id": "rhine-duesseldorf-multibeam-bathymetry",
+      "date": "2026-10-13",
+      "type": "new_dataset",
+      "date_basis": "official_release",
+      "evidence_kind": "official_research_data",
+      "title": "ライン川の処理済み河床地形・後方散乱を公開",
+      "summary_ja": "PANGAEAで、デュッセルドルフ周辺の測深データの処理済み製品を公開した。",
+      "evidence_url": "https://doi.pangaea.de/10.1594/PANGAEA.997223",
+      "observed_at": "2026-12-25T09:20:49+09:00",
+      "mode": "live"
+    },
+    {
+      "id": "rhine-duesseldorf-multibeam-bathymetry--2026-12-18--research_publication",
+      "dataset_id": "rhine-duesseldorf-multibeam-bathymetry",
+      "date": "2026-12-18",
+      "type": "research_publication",
+      "date_basis": "paper_publication",
+      "evidence_kind": "research_paper",
+      "title": "ライン川の測深・河床注釈データの論文を公開",
+      "summary_ja": "測深と後方散乱、河床の岩塊注釈などから構成されるデータの記述論文を公開した。処理済み地形は10月に公開済み。",
+      "evidence_url": "https://www.nature.com/articles/s41597-026-09152-5",
+      "context_links": [
+        {
+          "label": "処理済み地形のデータDOI",
+          "url": "https://doi.org/10.1594/PANGAEA.997223",
+          "kind": "catalog"
+        },
+        {
+          "label": "GeoInformaticsの関連記事",
+          "url": "https://www.geoinformatics.com/open-multibeam-dataset-maps-8650-boulders-on-the-rhine-riverbed/",
+          "kind": "news"
+        }
+      ],
+      "observed_at": "2026-12-25T09:20:49+09:00",
+      "mode": "live"
+    },
+    {
+      "id": "us-tiger-roads-2026--2026-12-15--catalog_added",
+      "dataset_id": "us-tiger-roads-2026",
+      "date": "2026-12-15",
+      "type": "catalog_added",
+      "date_basis": "catalog_entry",
+      "evidence_kind": "catalog",
+      "title": "TIGER 2026道路網をEarth Engineカタログに追加",
+      "summary_ja": "全米の道路区間を含む米国国勢調査局の2026年版がEarth Engineに収載された。",
+      "evidence_url": "https://developers.google.com/earth-engine/docs/data-catalog/release-notes",
+      "context_links": [
+        {
+          "label": "Earth Engineの道路データ",
+          "url": "https://developers.google.com/earth-engine/datasets/catalog/TIGER_2026_Roads",
+          "kind": "catalog"
+        }
+      ],
+      "observed_at": "2026-12-25T09:20:49+09:00",
+      "mode": "live"
+    },
+    {
+      "id": "overture-maps--2026-12-16--new_version",
+      "dataset_id": "overture-maps",
+      "date": "2026-12-16",
+      "type": "new_version",
+      "date_basis": "official_release",
+      "evidence_kind": "release_notes",
+      "title": "Overture Maps 2026-12-16.0を公開",
+      "summary_ja": "全テーマの境界矩形のフィールド順をGeoParquet 1.1に合わせ、施設・地点データも更新した。位置でフィールドを参照する処理は確認が必要。",
+      "evidence_url": "https://docs.overturemaps.org/blog/2026/12/16/release-notes/",
+      "context_links": [
+        {
+          "label": "GeoInformaticsの関連記事",
+          "url": "https://www.geoinformatics.com/overture-december-release-changes-bbox-order-and-adds-8-7-million-places/",
+          "kind": "news"
+        }
+      ],
+      "observed_at": "2026-12-25T09:20:49+09:00",
+      "mode": "live"
+    },
+    {
+      "id": "jp-employment-service-stat--2026-12-25--data_update",
+      "dataset_id": "jp-employment-service-stat",
+      "date": "2026-12-25",
+      "type": "data_update",
+      "date_basis": "official_posting",
+      "evidence_kind": "official_statistics",
+      "title": "一般職業紹介状況 2026年11月分を公表",
+      "summary_ja": "厚生労働省が有効求人倍率などを更新し、就業地別と受理地別の都道府県集計を掲載した。",
+      "evidence_url": "https://www.mhlw.go.jp/stf/newpage_78177.html",
+      "observed_at": "2026-12-25T09:20:49+09:00",
+      "mode": "live"
+    },
+    {
+      "id": "jp-consumer-price-index--2026-12-25--data_update",
+      "dataset_id": "jp-consumer-price-index",
+      "date": "2026-12-25",
+      "type": "data_update",
+      "date_basis": "official_posting",
+      "evidence_kind": "official_statistics",
+      "title": "東京都区部の消費者物価指数 2026年12月中旬速報を公表",
+      "summary_ja": "総務省統計局が2025年基準の東京都区部の速報値を公表した。全国の確報と区別して記録した。",
+      "evidence_url": "https://www.stat.go.jp/data/cpi/sokuhou/tsuki/index-t.html",
+      "observed_at": "2026-12-25T09:20:49+09:00",
+      "mode": "live"
     }
   ],
   "sources": [
@@ -7000,6 +7366,34 @@
       "new_datasets": 5,
       "new_events": 6,
       "note_ja": "12月17日〜24日を重点に、2026年1月以降の未登録資料を遡及探索し、11月30日の仙台市の景況調査と12月2日の土壌加温データ論文を確認。地球観測・環境、社会・人口、集計健康・死亡・医療の3軸と全15カテゴリーを確認。宮城県・仙台市、総務省・e-Stat、厚労省、国交省、英国ONS・WHO、Earth Engine・Copernicus、Scientific Data・ESSD・Zenodo、東北大学の発表、GeoInformatics・Geospectを探索。既掲載の人口推計や鉄道輸送統計の更新は重複除外。DAMASKは公開査読段階でZenodoのデータファイルに閲覧制限あり。CLWC-375は原著記載のデータDOIを確認できたがScienceDB配布ページの本文を取得できず、利用条件は要確認。Scientific Dataの候補は本文・配布先を確認できず保留。米国の都市流域データはプレプリントに異なるデータDOIがあり、Zenodo本文を照合できなかったため保留。航空写真アトラスの報道は公式配布入口を確認できず保留。原データの取得なし。"
+    },
+    {
+      "id": "daily-2026-12-25",
+      "day": "2026-12-25",
+      "observed_at": "2026-12-25T09:20:49+09:00",
+      "mode": "live",
+      "status": "completed_partial",
+      "window_start": "2026-12-18",
+      "window_end": "2026-12-25",
+      "sources_checked": [
+        "cdse",
+        "essd",
+        "estat",
+        "gee",
+        "geoinformatics",
+        "geospect",
+        "mhlw",
+        "miyagi",
+        "overture",
+        "scientific-data",
+        "sendai",
+        "statjp",
+        "uk-ons",
+        "who"
+      ],
+      "new_datasets": 5,
+      "new_events": 8,
+      "note_ja": "12月18日〜25日を重点に地球観測・環境、社会・人口、集計健康・死亡・医療の3軸を調査し、全15カテゴリーの登録件数を確認。宮城県・仙台市、総務省・e-Stat、厚労省、WHO・英国ONS、Earth Engine・Copernicus、Scientific Data・ESSDとPANGAEA、東北大学の発表、GeoInformatics・Geospectを確認。松島湾、TIGER道路網、Overture、ライン川の10月配布記録を遡及確認。ライン川はPANGAEAの配布日とScientific Dataの論文掲載日を分け、専門報道日は登録していない。WHOの性感染症国別集計はダッシュボードを確認し、一覧の更新日表示に相違があるため参考登録のみ。英国ONS週次死亡は次回公表前。全球地表熱フラックスとマル・メノールの統合観測は配布入口を確定できず保留。Copernicusの運用・サービス告知は個別データの公表とは区別。原データの取得なし。"
     }
   ]
 }

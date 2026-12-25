@@ -4,7 +4,7 @@
     "2026-11",
     "2026-12"
   ],
-  "updated_at": "2026-12-24T09:23:00+09:00",
+  "updated_at": "2026-12-25T09:20:49+09:00",
   "datasets": [
     {
       "id": "agbref-global-forest-biomass-reference",
@@ -935,6 +935,14 @@
       "access_url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000079194_00005.html"
     },
     {
+      "id": "jp-economic-structure-establishments-prefecture",
+      "title": "経済構造実態調査 産業横断調査（事業所に関する集計）",
+      "publisher": "総務省・経済産業省",
+      "category": "socioeconomic",
+      "identifier": "e-Stat:00200555:2025:000040536237",
+      "access_url": "https://www.e-stat.go.jp/stat-search/files?layout=dataset&stat_infid=000040536237&toukei_kind=6"
+    },
+    {
       "id": "jp-employment-service-stat",
       "title": "一般職業紹介状況（職業安定業務統計）",
       "publisher": "厚生労働省",
@@ -1391,6 +1399,14 @@
       "access_url": "https://www.pref.miyagi.jp/site/hokans/surveypdf-shuho.html"
     },
     {
+      "id": "miyagi-matsushima-bay-water-quality",
+      "title": "松島湾水質調査結果",
+      "publisher": "宮城県",
+      "category": "water",
+      "identifier": null,
+      "access_url": "https://www.pref.miyagi.jp/site/kankyo/suisitu-mt.html"
+    },
+    {
       "id": "miyagi-pollution-report-ambient-air-2025",
       "title": "令和7年度宮城県公害資料（大気環境編）",
       "publisher": "宮城県",
@@ -1735,6 +1751,14 @@
       "access_url": "https://doi.org/10.23728/b2share.bxamy-4zh85"
     },
     {
+      "id": "rhine-duesseldorf-multibeam-bathymetry",
+      "title": "Multibeam bathymetry processed data (Kongsberg EM2040P MKII entire dataset) of SV DVOCEAN, Rhine River, Germany",
+      "publisher": "Annika L. Walter et al.",
+      "category": "terrain",
+      "identifier": "10.1594/PANGAEA.997223",
+      "access_url": "https://doi.org/10.1594/PANGAEA.997223"
+    },
+    {
       "id": "sendai-chome-age",
       "title": "仙台市 町名別年齢別住民基本台帳人口",
       "publisher": "仙台市",
@@ -2015,6 +2039,14 @@
       "access_url": "https://developers.google.com/earth-engine/datasets/catalog/TIGER_2026_Counties"
     },
     {
+      "id": "us-tiger-roads-2026",
+      "title": "TIGER: US Census Roads 2026",
+      "publisher": "United States Census Bureau",
+      "category": "urban",
+      "identifier": "TIGER/2026/Roads",
+      "access_url": "https://developers.google.com/earth-engine/datasets/catalog/TIGER_2026_Roads"
+    },
+    {
       "id": "us-tiger-states-2026",
       "title": "TIGER: US Census States 2026",
       "publisher": "United States Census Bureau",
@@ -2133,6 +2165,14 @@
       "category": "health",
       "identifier": null,
       "access_url": "https://www.who.int/data/data-collection-tools/score/2025/summaries"
+    },
+    {
+      "id": "who-sti-country-profiles",
+      "title": "STI country profiles",
+      "publisher": "World Health Organization (WHO)",
+      "category": "health",
+      "identifier": null,
+      "access_url": "https://data.who.int/dashboards/sti"
     },
     {
       "id": "who-world-health-2026",
@@ -2318,10 +2358,13 @@
     "jp-consumer-price-index--2026-11-20--data_update",
     "jp-consumer-price-index--2026-11-27--data_update",
     "jp-consumer-price-index--2026-12-18--data_update",
+    "jp-consumer-price-index--2026-12-25--data_update",
     "jp-consumption-trend-index--2026-12-08--data_update",
     "jp-dental-medias--2026-11-27--data_update",
     "jp-disability-employment-report--2026-12-18--data_update",
+    "jp-economic-structure-establishments-prefecture--2026-12-23--data_update",
     "jp-employment-service-stat--2026-12-01--data_update",
+    "jp-employment-service-stat--2026-12-25--data_update",
     "jp-family-income-expenditure-monthly--2026-12-08--data_update",
     "jp-flood-damage-statistics--2026-12-16--data_update",
     "jp-flood-inundation-river--2026-10-16--data_update",
@@ -2392,6 +2435,7 @@
     "miyagi-hospital-clinic-directory--2026-12-03--data_update",
     "miyagi-industrial-production-index--2026-11-30--data_update",
     "miyagi-infectious-disease-weekly--2026-12-17--data_update",
+    "miyagi-matsushima-bay-water-quality--2026-12-07--data_update",
     "miyagi-pop-estimate--2026-10-30--data_update",
     "miyagi-pop-estimate--2026-11-30--data_update",
     "miyagi-resident-register--2026-10-30--data_update",
@@ -2436,10 +2480,13 @@
     "overture-maps--2026-09-23--new_version",
     "overture-maps--2026-10-21--new_version",
     "overture-maps--2026-11-18--new_version",
+    "overture-maps--2026-12-16--new_version",
     "ozrica--2026-04-20--research_publication",
     "parallelclim-westus--2026-11-26--research_publication",
     "plateau-models--2026-05-11--data_update",
     "potsdam-soil-moisture--2026-03-05--research_publication",
+    "rhine-duesseldorf-multibeam-bathymetry--2026-10-13--new_dataset",
+    "rhine-duesseldorf-multibeam-bathymetry--2026-12-18--research_publication",
     "sendai-chome-age--2026-10-14--data_update",
     "sendai-health-yearbook--2026-06-04--data_update",
     "sendai-pop-dynamics--2026-10-06--correction",
@@ -2480,6 +2527,7 @@
     "us-census-idb--2026-11-05--data_update",
     "us-tiger-block-groups-2026--2026-12-15--catalog_added",
     "us-tiger-counties-2026--2026-12-10--catalog_added",
+    "us-tiger-roads-2026--2026-12-15--catalog_added",
     "us-tiger-states-2026--2026-12-10--catalog_added",
     "us-tiger-tabulation-blocks-2026--2026-12-15--catalog_added",
     "us-tiger-tracts-2020-dhc--2026-12-15--catalog_added",
@@ -2526,6 +2574,7 @@
     "daily-2026-12-22",
     "daily-2026-12-23",
     "daily-2026-12-24",
+    "daily-2026-12-25",
     "initialize-2026-11-26"
   ]
 }
