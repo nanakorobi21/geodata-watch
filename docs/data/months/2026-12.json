@@ -4571,6 +4571,228 @@
       },
       "first_seen_at": "2026-12-25T09:20:49+09:00",
       "last_verified_at": "2026-12-25T09:20:49+09:00"
+    },
+    {
+      "id": "tohoku-municipal-rice-statistics-2026",
+      "title": "令和8年産水稲市町村別統計（東北各県）",
+      "category": "socioeconomic",
+      "publisher": "農林水産省 東北農政局",
+      "provider": "東北農政局",
+      "region": "日本・東北",
+      "access_url": "https://www.maff.go.jp/tohoku/stinfo/kekka/sakumotu/sakkyou_kome/index4.html",
+      "source_id": "maff-tohoku",
+      "identifier": null,
+      "access_status": "public",
+      "license": "要確認",
+      "spatial_coverage": "宮城県を含む東北6県",
+      "resolution": "市町村別集計",
+      "temporal_coverage": "2026年産",
+      "format": "都道府県別のExcel表",
+      "tags": [
+        "東北",
+        "宮城県",
+        "水稲",
+        "市町村",
+        "農業",
+        "収穫量"
+      ],
+      "summary_ja": "東北6県それぞれについて、市町村別の水稲の収穫量などをまとめた作物統計表。",
+      "use_ja": "農業地域の背景を市町村単位で記述し、気象や土地利用の広域指標と照合できる。",
+      "status": "active",
+      "ja": {
+        "title": "東北6県の市町村別水稲統計（2026年産）",
+        "coverage": "宮城県を含む東北6県",
+        "resolution": "市町村別集計",
+        "period": "2026年産",
+        "format": "都道府県別のExcel表",
+        "tags": [
+          "東北",
+          "宮城県",
+          "水稲",
+          "市町村",
+          "農業",
+          "収穫量"
+        ],
+        "caution": "市町村集計を圃場別の水稲分布として使うことはできない。項目の定義や集計方法は利用案内を確認する。"
+      },
+      "first_seen_at": "2026-12-26T09:14:14+09:00",
+      "last_verified_at": "2026-12-26T09:14:14+09:00"
+    },
+    {
+      "id": "jp-prefectural-agricultural-output-income",
+      "title": "生産農業所得統計（都道府県別）",
+      "category": "socioeconomic",
+      "publisher": "農林水産省",
+      "provider": "農林水産省・e-Stat",
+      "region": "日本",
+      "access_url": "https://www.maff.go.jp/j/tokei/kouhyou/nougyou_sansyutu/",
+      "source_id": "estat",
+      "identifier": "00500206",
+      "access_status": "public",
+      "license": "要確認",
+      "spatial_coverage": "宮城県を含む全国の都道府県",
+      "resolution": "都道府県別。農業産出額は品目別集計あり",
+      "temporal_coverage": "年次。今回確認した公表は2025年の速報",
+      "format": "PDFとe-StatのExcel統計表",
+      "tags": [
+        "産出額",
+        "農業所得",
+        "都道府県",
+        "地域経済",
+        "農業"
+      ],
+      "summary_ja": "米や野菜、畜産などの農業産出額と生産農業所得を都道府県別に示す年次統計。",
+      "use_ja": "都道府県間で農業の構成を比較し、農村の社会経済環境を表す指標の候補として使える。",
+      "status": "active",
+      "ja": {
+        "title": "都道府県別の農業産出額・生産農業所得",
+        "coverage": "宮城県を含む全国の都道府県",
+        "resolution": "都道府県別。農業産出額は品目別集計あり",
+        "period": "年次。今回確認した公表は2025年の速報",
+        "format": "PDFとe-StatのExcel統計表",
+        "tags": [
+          "産出額",
+          "農業所得",
+          "都道府県",
+          "地域経済",
+          "農業"
+        ],
+        "caution": "農業産出額は価格の変動にも影響される。生産農業所得を世帯の可処分所得として解釈しない。"
+      },
+      "first_seen_at": "2026-12-26T09:14:14+09:00",
+      "last_verified_at": "2026-12-26T09:14:14+09:00"
+    },
+    {
+      "id": "jp-longterm-care-service-facility-survey",
+      "title": "介護サービス施設・事業所調査",
+      "category": "health",
+      "publisher": "厚生労働省",
+      "provider": "e-Stat",
+      "region": "日本",
+      "access_url": "https://www.e-stat.go.jp/stat-search/files?tstat=000001029805",
+      "source_id": "mhlw",
+      "identifier": "00450042",
+      "access_status": "public",
+      "license": "要確認",
+      "spatial_coverage": "全国。都道府県別の公表表あり",
+      "resolution": "施設種類や都道府県別などの集計",
+      "temporal_coverage": "年次。今回確認した結果は2025年調査",
+      "format": "e-Statの統計表・厚労省のPDF概要",
+      "tags": [
+        "介護",
+        "施設",
+        "定員",
+        "介護人材",
+        "都道府県"
+      ],
+      "summary_ja": "介護サービスを提供する施設・事業所の数、定員、従事者数、利用状況を集計する。",
+      "use_ja": "人口構成と施設・従事者の分布を合わせて、都道府県別の介護供給を比較できる。",
+      "status": "active",
+      "ja": {
+        "title": "介護サービス施設・事業所の数、定員、従事者と利用状況",
+        "coverage": "全国。都道府県別の公表表あり",
+        "resolution": "施設種類や都道府県別などの集計",
+        "period": "年次。今回確認した結果は2025年調査",
+        "format": "e-Statの統計表・厚労省のPDF概要",
+        "tags": [
+          "介護",
+          "施設",
+          "定員",
+          "介護人材",
+          "都道府県"
+        ],
+        "caution": "表により集計対象や参照時点が異なる。施設や人員の数を住民の利用可能性に結びつける際は人口や地域間利用も確認する。"
+      },
+      "first_seen_at": "2026-12-26T09:14:14+09:00",
+      "last_verified_at": "2026-12-26T09:14:14+09:00"
+    },
+    {
+      "id": "noaa-viirs-global-area-coverage-v1",
+      "title": "Visible Infrared Imaging Radiometer Suite (VIIRS) Global Area Coverage (VGAC), Version 1",
+      "category": "imagery",
+      "publisher": "NOAA National Centers for Environmental Information",
+      "provider": "NOAA NCEI",
+      "region": "Global",
+      "access_url": "https://doi.org/10.25921/gsef-pg81",
+      "source_id": "noaa",
+      "identifier": "10.25921/gsef-pg81",
+      "access_status": "public",
+      "license": "NOAA NCEIの配布条件と指定の引用方法を参照",
+      "spatial_coverage": "全球の衛星観測軌道",
+      "resolution": "公称3.9キロメートルの軌道別格子",
+      "temporal_coverage": "Suomi NPPは2012〜2021年。NOAA-20は2018年から、NOAA-21は2023年から",
+      "format": "軌道別NetCDF-4",
+      "tags": [
+        "衛星観測",
+        "可視赤外",
+        "気候データ",
+        "放射輝度",
+        "全球"
+      ],
+      "summary_ja": "複数衛星の可視・赤外観測を軌道単位で粗い格子にまとめ、長期の気候データ整備に使える形にしたデータ。",
+      "use_ja": "長期の環境曝露を推定する研究で、雲や地表に関する衛星プロダクトの入力データとして参照できる。",
+      "status": "active",
+      "ja": {
+        "title": "VIIRS広域衛星観測 VGAC v1",
+        "coverage": "全球の衛星観測軌道",
+        "resolution": "公称3.9キロメートルの軌道別格子",
+        "period": "Suomi NPPは2012〜2021年。NOAA-20は2018年から、NOAA-21は2023年から",
+        "format": "軌道別NetCDF-4",
+        "tags": [
+          "衛星観測",
+          "可視赤外",
+          "気候データ",
+          "放射輝度",
+          "全球"
+        ],
+        "caution": "VIIRS観測を粗い格子に再配置したデータ。旧センサーとの比較は観測チャンネルや観測条件の差を確認する。"
+      },
+      "first_seen_at": "2026-12-26T09:14:14+09:00",
+      "last_verified_at": "2026-12-26T09:14:14+09:00"
+    },
+    {
+      "id": "esa-cci-soil-moisture-combined-v092",
+      "title": "ESA Soil Moisture Climate Change Initiative (Soil_Moisture_cci): COMBINED product, Version 09.2",
+      "category": "soil",
+      "publisher": "ESA CCI Soil Moisture project team",
+      "provider": "CEDA",
+      "region": "Global",
+      "access_url": "https://doi.org/10.5285/d4e66299f5054129b8076fb7502949e1",
+      "source_id": "scientific-data",
+      "identifier": "10.5285/d4e66299f5054129b8076fb7502949e1",
+      "access_status": "public",
+      "license": "ESA CCI Soil Moisture利用条件。CEDAの指定引用が必要",
+      "spatial_coverage": "全球の対象陸域",
+      "resolution": "0.25度格子",
+      "temporal_coverage": "1978年11月1日〜2024年12月31日、日別",
+      "format": "日別NetCDF-4 classic",
+      "tags": [
+        "土壌水分",
+        "衛星観測",
+        "乾燥",
+        "水文",
+        "全球"
+      ],
+      "summary_ja": "能動・受動マイクロ波衛星から得た表層土壌水分を統合した、長期の日別観測データ。",
+      "use_ja": "気温・降水と組み合わせ、地域単位で暑熱や乾燥に伴う環境条件を長期比較できる。",
+      "status": "active",
+      "ja": {
+        "title": "ESA CCI 表層土壌水分・衛星統合版09.2",
+        "coverage": "全球の対象陸域",
+        "resolution": "0.25度格子",
+        "period": "1978年11月1日〜2024年12月31日、日別",
+        "format": "日別NetCDF-4 classic",
+        "tags": [
+          "土壌水分",
+          "衛星観測",
+          "乾燥",
+          "水文",
+          "全球"
+        ],
+        "caution": "表層の広域格子であり、圃場の水分や根域の水分を直接示さない。欠測や不確かさは品質情報を確認する。"
+      },
+      "first_seen_at": "2026-12-26T09:14:14+09:00",
+      "last_verified_at": "2026-12-26T09:14:14+09:00"
     }
   ],
   "events": [
@@ -6777,6 +6999,253 @@
       "evidence_url": "https://www.stat.go.jp/data/cpi/sokuhou/tsuki/index-t.html",
       "observed_at": "2026-12-25T09:20:49+09:00",
       "mode": "live"
+    },
+    {
+      "id": "tohoku-municipal-rice-statistics-2026--2026-12-22--data_update",
+      "dataset_id": "tohoku-municipal-rice-statistics-2026",
+      "date": "2026-12-22",
+      "type": "data_update",
+      "date_basis": "official_posting",
+      "evidence_kind": "official_statistics",
+      "title": "東北6県の2026年産水稲の市町村別統計を公表",
+      "summary_ja": "東北農政局が宮城県を含む6県の市町村別統計を県別のExcel表で掲載した。",
+      "evidence_url": "https://www.maff.go.jp/tohoku/stinfo/kekka/sakumotu/sakkyou_kome/index4.html",
+      "observed_at": "2026-12-26T09:14:14+09:00",
+      "mode": "live"
+    },
+    {
+      "id": "jp-prefectural-agricultural-output-income--2026-12-25--data_update",
+      "dataset_id": "jp-prefectural-agricultural-output-income",
+      "date": "2026-12-25",
+      "type": "data_update",
+      "date_basis": "official_posting",
+      "evidence_kind": "official_statistics",
+      "title": "2025年の都道府県別農業産出額・生産農業所得の速報を公表",
+      "summary_ja": "農林水産省が2025年分の都道府県別速報を公表した。東北農政局の表も参照できる。",
+      "evidence_url": "https://www.maff.go.jp/j/tokei/kouhyou/nougyou_sansyutu/pdf/shotoku_kenbetu_25.pdf",
+      "context_links": [
+        {
+          "label": "農林水産省の統計表入口",
+          "url": "https://www.maff.go.jp/j/tokei/kouhyou/nougyou_sansyutu/",
+          "kind": "catalog"
+        },
+        {
+          "label": "東北農政局の公表結果",
+          "url": "https://www.maff.go.jp/tohoku/stinfo/kekka/index.html",
+          "kind": "catalog"
+        }
+      ],
+      "observed_at": "2026-12-26T09:14:14+09:00",
+      "mode": "live"
+    },
+    {
+      "id": "jp-longterm-care-service-facility-survey--2026-12-25--data_update",
+      "dataset_id": "jp-longterm-care-service-facility-survey",
+      "date": "2026-12-25",
+      "type": "data_update",
+      "date_basis": "official_posting",
+      "evidence_kind": "official_statistics",
+      "title": "2025年介護サービス施設・事業所調査の結果を公表",
+      "summary_ja": "介護サービスの施設・事業所数、定員、利用状況、従事者数などの集計結果を掲載した。",
+      "evidence_url": "https://www.mhlw.go.jp/toukei/saikin/index.html",
+      "context_links": [
+        {
+          "label": "2025年結果の概要",
+          "url": "https://www.mhlw.go.jp/toukei/saikin/hw/kaigo/service25/index.html",
+          "kind": "catalog"
+        },
+        {
+          "label": "e-Statの統計表",
+          "url": "https://www.e-stat.go.jp/stat-search/files?tstat=000001029805",
+          "kind": "catalog"
+        }
+      ],
+      "observed_at": "2026-12-26T09:14:14+09:00",
+      "mode": "live"
+    },
+    {
+      "id": "noaa-viirs-global-area-coverage-v1--2026-12-23--research_publication",
+      "dataset_id": "noaa-viirs-global-area-coverage-v1",
+      "date": "2026-12-23",
+      "type": "research_publication",
+      "date_basis": "paper_publication",
+      "evidence_kind": "research_paper",
+      "title": "VIIRS広域衛星観測VGACのデータ論文を公開",
+      "summary_ja": "既存のNOAA配布製品について軌道への再配置と、長期気候記録への利用方法を論文で説明した。",
+      "evidence_url": "https://essd.copernicus.org/articles/18/9809/2026/",
+      "context_links": [
+        {
+          "label": "NOAAの配布メタデータ",
+          "url": "https://www.ncei.noaa.gov/metadata/geoportal/rest/metadata/item/gov.noaa.ncdc%3AC01703/html",
+          "kind": "catalog"
+        },
+        {
+          "label": "データDOI",
+          "url": "https://doi.org/10.25921/gsef-pg81",
+          "kind": "catalog"
+        }
+      ],
+      "observed_at": "2026-12-26T09:14:14+09:00",
+      "mode": "live"
+    },
+    {
+      "id": "esa-cci-soil-moisture-combined-v092--2026-11-11--research_publication",
+      "dataset_id": "esa-cci-soil-moisture-combined-v092",
+      "date": "2026-11-11",
+      "type": "research_publication",
+      "date_basis": "paper_publication",
+      "evidence_kind": "research_paper",
+      "title": "ESA CCI土壌水分v9.2のデータ論文を公開",
+      "summary_ja": "多衛星の表層土壌水分を統合する製品群を論文で説明した。カタログでは日別0.25度のCOMBINED製品を登録した。",
+      "evidence_url": "https://www.nature.com/articles/s41597-026-08559-4",
+      "context_links": [
+        {
+          "label": "CEDAのCOMBINED製品",
+          "url": "https://catalogue.ceda.ac.uk/uuid/d4e66299f5054129b8076fb7502949e1/",
+          "kind": "catalog"
+        }
+      ],
+      "observed_at": "2026-12-26T09:14:14+09:00",
+      "mode": "live"
+    },
+    {
+      "id": "jp-resident-migration--2026-12-24--data_update",
+      "dataset_id": "jp-resident-migration",
+      "date": "2026-12-24",
+      "type": "data_update",
+      "date_basis": "official_posting",
+      "evidence_kind": "official_statistics",
+      "title": "住民基本台帳人口移動報告 2026年11月結果を公表",
+      "summary_ja": "市区町村間と都道府県間の移動に関する11月の月次結果が公表された。",
+      "evidence_url": "https://www.stat.go.jp/data/idou/4.html",
+      "observed_at": "2026-12-26T09:14:14+09:00",
+      "mode": "live"
+    },
+    {
+      "id": "jp-labour-force-survey--2026-12-25--data_update",
+      "dataset_id": "jp-labour-force-survey",
+      "date": "2026-12-25",
+      "type": "data_update",
+      "date_basis": "official_posting",
+      "evidence_kind": "official_statistics",
+      "title": "労働力調査 基本集計の2026年11月結果を公表",
+      "summary_ja": "就業者と完全失業者などの11月分の基本集計が公表された。",
+      "evidence_url": "https://www.stat.go.jp/data/roudou/sokuhou/tsuki/",
+      "observed_at": "2026-12-26T09:14:14+09:00",
+      "mode": "live"
+    },
+    {
+      "id": "jp-building-starts--2026-12-25--data_update",
+      "dataset_id": "jp-building-starts",
+      "date": "2026-12-25",
+      "type": "data_update",
+      "date_basis": "official_posting",
+      "evidence_kind": "official_statistics",
+      "title": "建築着工統計の2026年11月結果を公表",
+      "summary_ja": "住宅などの着工集計が更新された。都道府県別表などは国土交通省の時系列一覧に掲載。",
+      "evidence_url": "https://www.mlit.go.jp/report/press/joho04_hh_001405.html",
+      "context_links": [
+        {
+          "label": "地域別の時系列表",
+          "url": "https://www.mlit.go.jp/sogoseisaku/jouhouka/sosei_jouhouka_tk4_000002.html",
+          "kind": "catalog"
+        }
+      ],
+      "observed_at": "2026-12-26T09:14:14+09:00",
+      "mode": "live"
+    },
+    {
+      "id": "japan-medical-facility--2026-12-25--data_update",
+      "dataset_id": "japan-medical-facility",
+      "date": "2026-12-25",
+      "type": "data_update",
+      "date_basis": "official_posting",
+      "evidence_kind": "official_statistics",
+      "title": "医療施設動態調査の2026年10月末概数を公表",
+      "summary_ja": "病院・診療所の施設数と病床数の10月末概数を公表した。都道府県別表も含む。",
+      "evidence_url": "https://www.mhlw.go.jp/toukei/saikin/hw/iryosd/m26/is2610.html",
+      "observed_at": "2026-12-26T09:14:14+09:00",
+      "mode": "live"
+    },
+    {
+      "id": "japan-medias--2026-12-25--data_update",
+      "dataset_id": "japan-medias",
+      "date": "2026-12-25",
+      "type": "data_update",
+      "date_basis": "official_posting",
+      "evidence_kind": "official_statistics",
+      "title": "医療費の動向（MEDIAS） 2026年度8月号を公表",
+      "summary_ja": "厚生労働省が医療費の動向（MEDIAS）の8月号の公表集計を更新した。",
+      "evidence_url": "https://www.mhlw.go.jp/topics/medias/month/26/08.html",
+      "context_links": [
+        {
+          "label": "厚生労働省の公表日一覧",
+          "url": "https://www.mhlw.go.jp/toukei/saikin/index.html",
+          "kind": "catalog"
+        }
+      ],
+      "observed_at": "2026-12-26T09:14:14+09:00",
+      "mode": "live"
+    },
+    {
+      "id": "jp-pharmacy-medias--2026-12-25--data_update",
+      "dataset_id": "jp-pharmacy-medias",
+      "date": "2026-12-25",
+      "type": "data_update",
+      "date_basis": "official_posting",
+      "evidence_kind": "official_statistics",
+      "title": "調剤医療費の動向 2026年度8月号を公表",
+      "summary_ja": "厚生労働省が調剤医療費の動向の8月号の公表集計を更新した。",
+      "evidence_url": "https://www.mhlw.go.jp/topics/medias/c-med/2026/08/",
+      "context_links": [
+        {
+          "label": "厚生労働省の公表日一覧",
+          "url": "https://www.mhlw.go.jp/toukei/saikin/index.html",
+          "kind": "catalog"
+        }
+      ],
+      "observed_at": "2026-12-26T09:14:14+09:00",
+      "mode": "live"
+    },
+    {
+      "id": "jp-dental-medias--2026-12-25--data_update",
+      "dataset_id": "jp-dental-medias",
+      "date": "2026-12-25",
+      "type": "data_update",
+      "date_basis": "official_posting",
+      "evidence_kind": "official_statistics",
+      "title": "歯科医療費の動向 2026年度8月号を公表",
+      "summary_ja": "厚生労働省が歯科医療費の動向の8月号の公表集計を更新した。",
+      "evidence_url": "https://www.mhlw.go.jp/topics/medias/shika_iryou/2026/08/",
+      "context_links": [
+        {
+          "label": "厚生労働省の公表日一覧",
+          "url": "https://www.mhlw.go.jp/toukei/saikin/index.html",
+          "kind": "catalog"
+        }
+      ],
+      "observed_at": "2026-12-26T09:14:14+09:00",
+      "mode": "live"
+    },
+    {
+      "id": "jp-medical-medias--2026-12-25--data_update",
+      "dataset_id": "jp-medical-medias",
+      "date": "2026-12-25",
+      "type": "data_update",
+      "date_basis": "official_posting",
+      "evidence_kind": "official_statistics",
+      "title": "医科医療費の動向 2026年度8月号を公表",
+      "summary_ja": "厚生労働省が医科医療費の動向の8月号の公表集計を更新した。",
+      "evidence_url": "https://www.mhlw.go.jp/topics/medias/ika_iryou/2026/08/",
+      "context_links": [
+        {
+          "label": "厚生労働省の公表日一覧",
+          "url": "https://www.mhlw.go.jp/toukei/saikin/index.html",
+          "kind": "catalog"
+        }
+      ],
+      "observed_at": "2026-12-26T09:14:14+09:00",
+      "mode": "live"
     }
   ],
   "sources": [
@@ -7394,6 +7863,36 @@
       "new_datasets": 5,
       "new_events": 8,
       "note_ja": "12月18日〜25日を重点に地球観測・環境、社会・人口、集計健康・死亡・医療の3軸を調査し、全15カテゴリーの登録件数を確認。宮城県・仙台市、総務省・e-Stat、厚労省、WHO・英国ONS、Earth Engine・Copernicus、Scientific Data・ESSDとPANGAEA、東北大学の発表、GeoInformatics・Geospectを確認。松島湾、TIGER道路網、Overture、ライン川の10月配布記録を遡及確認。ライン川はPANGAEAの配布日とScientific Dataの論文掲載日を分け、専門報道日は登録していない。WHOの性感染症国別集計はダッシュボードを確認し、一覧の更新日表示に相違があるため参考登録のみ。英国ONS週次死亡は次回公表前。全球地表熱フラックスとマル・メノールの統合観測は配布入口を確定できず保留。Copernicusの運用・サービス告知は個別データの公表とは区別。原データの取得なし。"
+    },
+    {
+      "id": "daily-2026-12-26",
+      "day": "2026-12-26",
+      "observed_at": "2026-12-26T09:14:14+09:00",
+      "mode": "live",
+      "status": "completed_partial",
+      "window_start": "2026-12-19",
+      "window_end": "2026-12-26",
+      "sources_checked": [
+        "cdse",
+        "essd",
+        "estat",
+        "gee",
+        "geoinformatics",
+        "geospect",
+        "maff-tohoku",
+        "mhlw",
+        "miyagi",
+        "mlit",
+        "noaa",
+        "scientific-data",
+        "sendai",
+        "statjp",
+        "uk-ons",
+        "who"
+      ],
+      "new_datasets": 5,
+      "new_events": 13,
+      "note_ja": "12月19日〜26日を重点に、地球観測・環境、社会・人口、集計健康・死亡・医療の3軸と全15カテゴリーの登録状況を確認。宮城県・仙台市、東北農政局、総務省・e-Stat、国交省・厚労省、WHO・英国ONS、Earth Engine・Copernicus・NOAA、Scientific Data・ESSD・CEDA、東北大学の研究発表、専門ニュースのGeoInformatics・Geospectを確認。東北の市町村別水稲と都道府県別農業所得、介護サービス施設を登録。NOAAのVGACは配布DOIの直接解決を確認できなかったが、同一DOIのNOAA公式配布メタデータと原著を照合し、12月23日の論文掲載を記録。ESA土壌水分は11月の論文掲載を遡及確認し、CEDAのデータ配布条件と区別した。Scientific Dataの熱フラックス候補は配布先を確定できず保留。英国ONSの週次死亡は次回公表前。元データの取得なし。"
     }
   ]
 }
