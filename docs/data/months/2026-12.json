@@ -4793,6 +4793,186 @@
       },
       "first_seen_at": "2026-12-26T09:14:14+09:00",
       "last_verified_at": "2026-12-26T09:14:14+09:00"
+    },
+    {
+      "id": "sendai-disaster-hazard-maps",
+      "title": "仙台防災ハザードマップ",
+      "category": "hazards",
+      "publisher": "仙台市",
+      "provider": "仙台市公式ウェブサイト",
+      "region": "日本・宮城県仙台市",
+      "access_url": "https://www.city.sendai.jp/anzensuishin/kurashi/anzen/saigaitaisaku/hazardmap.html",
+      "source_id": "sendai",
+      "identifier": null,
+      "access_status": "public",
+      "license": "要確認",
+      "spatial_coverage": "仙台市全域。市内4地区版、津波図は全地区共通",
+      "resolution": "地区別の地図。縮尺は各版の図面で確認",
+      "temporal_coverage": "2026年12月改訂版",
+      "format": "地区別PDF",
+      "tags": [
+        "仙台市",
+        "洪水",
+        "浸水想定",
+        "土砂災害",
+        "津波"
+      ],
+      "summary_ja": "洪水浸水想定区域や土砂災害のおそれがある区域、津波のハザードを地区別に確認できる。",
+      "use_ja": "地域の災害曝露を調べる際に、居住地や医療・福祉施設周辺で照合すべきハザードの種類を確認できる。",
+      "status": "active",
+      "ja": {
+        "title": "仙台市の洪水・土砂災害・津波ハザードマップ",
+        "coverage": "仙台市全域。市内4地区版、津波図は全地区共通",
+        "resolution": "地区別の地図。縮尺は各版の図面で確認",
+        "period": "2026年12月改訂版",
+        "format": "地区別PDF",
+        "tags": [
+          "仙台市",
+          "洪水",
+          "浸水想定",
+          "土砂災害",
+          "津波"
+        ],
+        "caution": "地点の危険度は降雨や津波の想定条件によって異なる。区域を集計に使う際は原典の空間データと作成条件を確認する。"
+      },
+      "first_seen_at": "2026-12-27T09:24:04+09:00",
+      "last_verified_at": "2026-12-27T09:24:04+09:00"
+    },
+    {
+      "id": "jp-social-welfare-facility-survey",
+      "title": "社会福祉施設等調査",
+      "category": "health",
+      "publisher": "厚生労働省",
+      "provider": "e-Stat",
+      "region": "日本",
+      "access_url": "https://www.e-stat.go.jp/stat-search/files?tstat=000001030513",
+      "source_id": "mhlw",
+      "identifier": "00450041",
+      "access_status": "public",
+      "license": "要確認",
+      "spatial_coverage": "全国。都道府県別の公表表あり",
+      "resolution": "都道府県・施設の種類・経営主体別などの集計",
+      "temporal_coverage": "年次。今回の公表は2025年調査",
+      "format": "e-Statの統計表と厚労省のPDF概要",
+      "tags": [
+        "社会福祉",
+        "障害福祉",
+        "保育",
+        "施設",
+        "定員",
+        "都道府県"
+      ],
+      "summary_ja": "老人・児童・障害福祉施設や障害福祉サービス事業所について、施設数、定員、従事者数などを集計する。",
+      "use_ja": "地域の福祉サービス供給を人口構成と照合し、都道府県間の提供体制の差を調べられる。",
+      "status": "active",
+      "ja": {
+        "title": "社会福祉施設・事業所の数、定員、利用状況",
+        "coverage": "全国。都道府県別の公表表あり",
+        "resolution": "都道府県・施設の種類・経営主体別などの集計",
+        "period": "年次。今回の公表は2025年調査",
+        "format": "e-Statの統計表と厚労省のPDF概要",
+        "tags": [
+          "社会福祉",
+          "障害福祉",
+          "保育",
+          "施設",
+          "定員",
+          "都道府県"
+        ],
+        "caution": "施設の種類や表により対象・集計方法が異なる。人口当たりの施設数を算出するときは対象人口の定義を合わせる。"
+      },
+      "first_seen_at": "2026-12-27T09:24:04+09:00",
+      "last_verified_at": "2026-12-27T09:24:04+09:00"
+    },
+    {
+      "id": "gdr-pom-global-ocean-daily",
+      "title": "A global daily 4 km reconstructed dataset of particulate organic carbon, particulate organic nitrogen and their ratio (1998–2023)",
+      "category": "water",
+      "publisher": "Yu Zhang and Huizeng Liu",
+      "provider": "National Tibetan Plateau Data Center (TPDC)",
+      "region": "Global",
+      "access_url": "https://doi.org/10.11888/Ocean.tpdc.303488",
+      "source_id": "essd",
+      "identifier": "10.11888/Ocean.tpdc.303488",
+      "access_status": "unknown",
+      "license": "原著は登録不要のFTP配布を案内。配布ページを直接確認できず、利用条件は要確認",
+      "spatial_coverage": "全球海洋の対象格子",
+      "resolution": "約4キロメートル格子",
+      "temporal_coverage": "1998年1月〜2023年12月、日別",
+      "format": "日別NetCDF（原著記載）",
+      "tags": [
+        "海洋",
+        "粒子状有機炭素",
+        "粒子状有機窒素",
+        "海色",
+        "日別"
+      ],
+      "summary_ja": "海色衛星データなどから粒子状有機炭素・窒素の濃度とその比を再構成した日別データ。",
+      "use_ja": "沿岸域の海洋環境を長期比較し、現地水質観測や沿岸利用に関する研究の背景指標として参照できる。",
+      "status": "active",
+      "ja": {
+        "title": "GDR-POM 全球海洋の粒子状有機炭素・窒素",
+        "coverage": "全球海洋の対象格子",
+        "resolution": "約4キロメートル格子",
+        "period": "1998年1月〜2023年12月、日別",
+        "format": "日別NetCDF（原著記載）",
+        "tags": [
+          "海洋",
+          "粒子状有機炭素",
+          "粒子状有機窒素",
+          "海色",
+          "日別"
+        ],
+        "caution": "衛星や再解析から再構成した推定値。沿岸域では不確かさを確認する。配布ページの本文は未確認。"
+      },
+      "first_seen_at": "2026-12-27T09:24:04+09:00",
+      "last_verified_at": "2026-12-27T09:24:04+09:00"
+    },
+    {
+      "id": "marechiara-naples-biogeochemistry-1984-2020",
+      "title": "Biogeochemical data series (1984-2020) from the LTER-MC site (LTER_EU_IT_061, Gulf of Naples, Mediterranean Sea)",
+      "category": "water",
+      "publisher": "Francesca Margiotta et al.",
+      "provider": "Zenodo",
+      "region": "Italy",
+      "access_url": "https://doi.org/10.5281/zenodo.24689289",
+      "source_id": "scientific-data",
+      "identifier": "10.5281/zenodo.24689289",
+      "access_status": "unknown",
+      "license": "原著でデータDOIを確認。Zenodo配布ページの本文を直接確認できず、利用条件は要確認",
+      "spatial_coverage": "イタリア・ナポリ湾のマレキアラ観測点",
+      "resolution": "定点・深度別。最深70メートルで、深度は項目によって異なる",
+      "temporal_coverage": "1984〜2020年",
+      "format": "Excel形式の表（原著記載）",
+      "tags": [
+        "ナポリ湾",
+        "定点観測",
+        "水温",
+        "塩分",
+        "栄養塩",
+        "長期観測"
+      ],
+      "summary_ja": "定点で観測した水温、塩分、透明度、無機栄養塩、クロロフィルaなどを収録する。",
+      "use_ja": "沿岸水質の季節変化と長期変動を調べ、同じ海域での沿岸曝露研究に環境の背景情報を提供する。",
+      "status": "active",
+      "ja": {
+        "title": "ナポリ湾マレキアラ観測点の長期水質・生物地球化学データ",
+        "coverage": "イタリア・ナポリ湾のマレキアラ観測点",
+        "resolution": "定点・深度別。最深70メートルで、深度は項目によって異なる",
+        "period": "1984〜2020年",
+        "format": "Excel形式の表（原著記載）",
+        "tags": [
+          "ナポリ湾",
+          "定点観測",
+          "水温",
+          "塩分",
+          "栄養塩",
+          "長期観測"
+        ],
+        "caution": "一つの観測点の時系列。調査時期や観測深度の違いを確認してから比較する。"
+      },
+      "first_seen_at": "2026-12-27T09:24:04+09:00",
+      "last_verified_at": "2026-12-27T09:24:04+09:00"
     }
   ],
   "events": [
@@ -7246,6 +7426,106 @@
       ],
       "observed_at": "2026-12-26T09:14:14+09:00",
       "mode": "live"
+    },
+    {
+      "id": "sendai-disaster-hazard-maps--2026-12-14--new_version",
+      "dataset_id": "sendai-disaster-hazard-maps",
+      "date": "2026-12-14",
+      "type": "new_version",
+      "date_basis": "official_release",
+      "evidence_kind": "catalog",
+      "title": "仙台市が改訂防災ハザードマップを公開",
+      "summary_ja": "地区別4版のPDFを公開した。洪水・土砂災害・津波の想定と避難行動の案内を収録。",
+      "evidence_url": "https://www.city.sendai.jp/anzensuishin/kurashi/anzen/saigaitaisaku/hazardmap.html",
+      "context_links": [
+        {
+          "label": "12月1日の改訂発表",
+          "url": "https://www.city.sendai.jp/anzensuishin/kishahappyou/20261201hazardmap.html",
+          "kind": "press_release"
+        }
+      ],
+      "observed_at": "2026-12-27T09:24:04+09:00",
+      "mode": "live"
+    },
+    {
+      "id": "jp-social-welfare-facility-survey--2026-12-23--data_update",
+      "dataset_id": "jp-social-welfare-facility-survey",
+      "date": "2026-12-23",
+      "type": "data_update",
+      "date_basis": "official_posting",
+      "evidence_kind": "official_statistics",
+      "title": "2025年社会福祉施設等調査の結果を公表",
+      "summary_ja": "厚生労働省が施設・事業所の集計を掲載した。e-Statでは都道府県別の施設数などを確認できる。",
+      "evidence_url": "https://www.e-stat.go.jp/stat-search/files?kikan=00450&layout=dataset&page=1&stat_infid=000040550136",
+      "context_links": [
+        {
+          "label": "厚労省の結果概要",
+          "url": "https://www.mhlw.go.jp/toukei/saikin/hw/fukushi/25/index.html",
+          "kind": "catalog"
+        }
+      ],
+      "observed_at": "2026-12-27T09:24:04+09:00",
+      "mode": "live"
+    },
+    {
+      "id": "gdr-pom-global-ocean-daily--2026-12-23--research_publication",
+      "dataset_id": "gdr-pom-global-ocean-daily",
+      "date": "2026-12-23",
+      "type": "research_publication",
+      "date_basis": "paper_publication",
+      "evidence_kind": "research_paper",
+      "title": "全球海洋の日別粒子状有機物データ GDR-POM の論文を公開",
+      "summary_ja": "原著でデータDOIとFTPによる配布手順を確認した。TPDCの配布ページ本文は直接取得できなかった。",
+      "evidence_url": "https://essd.copernicus.org/articles/18/9823/2026/",
+      "context_links": [
+        {
+          "label": "原著が示すデータDOI",
+          "url": "https://doi.org/10.11888/Ocean.tpdc.303488",
+          "kind": "catalog"
+        }
+      ],
+      "observed_at": "2026-12-27T09:24:04+09:00",
+      "mode": "live"
+    },
+    {
+      "id": "marechiara-naples-biogeochemistry-1984-2020--2026-12-22--research_publication",
+      "dataset_id": "marechiara-naples-biogeochemistry-1984-2020",
+      "date": "2026-12-22",
+      "type": "research_publication",
+      "date_basis": "paper_publication",
+      "evidence_kind": "research_paper",
+      "title": "ナポリ湾の長期水文・プランクトン観測の記述論文を公開",
+      "summary_ja": "複数の観測データを紹介する論文のうち、生物地球化学データのDOIを確認した。Zenodo配布ページ本文は直接取得できなかった。",
+      "evidence_url": "https://www.nature.com/articles/s41597-026-09073-3",
+      "context_links": [
+        {
+          "label": "生物地球化学データのDOI",
+          "url": "https://doi.org/10.5281/zenodo.24689289",
+          "kind": "catalog"
+        }
+      ],
+      "observed_at": "2026-12-27T09:24:04+09:00",
+      "mode": "live"
+    },
+    {
+      "id": "jp-retail-prices--2026-12-25--data_update",
+      "dataset_id": "jp-retail-prices",
+      "date": "2026-12-25",
+      "type": "data_update",
+      "date_basis": "official_posting",
+      "evidence_kind": "official_statistics",
+      "title": "小売物価統計の主要品目・東京都区部の2026年12月分を公表",
+      "summary_ja": "12月25日の小売物価公表を確認し、東京都区部の主要品目価格のCSV配布表を照合した。",
+      "evidence_url": "https://www.e-stat.go.jp/stat-search/files?kikan=00200&layout=dataset&page=1&stat_infid=000040555568&toukei=00200571",
+      "context_links": [
+        {
+          "label": "統計局の公表一覧",
+          "url": "https://www.stat.go.jp/whatsnew/",
+          "kind": "catalog"
+        }
+      ],
+      "observed_at": "2026-12-27T09:24:04+09:00",
+      "mode": "live"
     }
   ],
   "sources": [
@@ -7893,6 +8173,35 @@
       "new_datasets": 5,
       "new_events": 13,
       "note_ja": "12月19日〜26日を重点に、地球観測・環境、社会・人口、集計健康・死亡・医療の3軸と全15カテゴリーの登録状況を確認。宮城県・仙台市、東北農政局、総務省・e-Stat、国交省・厚労省、WHO・英国ONS、Earth Engine・Copernicus・NOAA、Scientific Data・ESSD・CEDA、東北大学の研究発表、専門ニュースのGeoInformatics・Geospectを確認。東北の市町村別水稲と都道府県別農業所得、介護サービス施設を登録。NOAAのVGACは配布DOIの直接解決を確認できなかったが、同一DOIのNOAA公式配布メタデータと原著を照合し、12月23日の論文掲載を記録。ESA土壌水分は11月の論文掲載を遡及確認し、CEDAのデータ配布条件と区別した。Scientific Dataの熱フラックス候補は配布先を確定できず保留。英国ONSの週次死亡は次回公表前。元データの取得なし。"
+    },
+    {
+      "id": "daily-2026-12-27",
+      "day": "2026-12-27",
+      "observed_at": "2026-12-27T09:24:04+09:00",
+      "mode": "live",
+      "status": "completed_partial",
+      "window_start": "2026-12-20",
+      "window_end": "2026-12-27",
+      "sources_checked": [
+        "cdse",
+        "essd",
+        "estat",
+        "gee",
+        "geoinformatics",
+        "geospect",
+        "maff-tohoku",
+        "mhlw",
+        "miyagi",
+        "scientific-data",
+        "sendai",
+        "statjp",
+        "uk-ons",
+        "who",
+        "zenodo"
+      ],
+      "new_datasets": 4,
+      "new_events": 5,
+      "note_ja": "12月20日〜27日を重点に地球観測・環境、社会・人口、集計健康・死亡・医療を調べ、全15カテゴリーの登録状況を確認。宮城県・仙台市、東北農政局、総務省・e-Stat、厚労省、WHO・英国ONS、Earth Engine・Copernicus、ESSD・Scientific Data・Zenodo、東北大学の研究発表、GeoInformatics・Geospectを探索。仙台防災ハザードマップの12月14日PDF公開を遡及確認。12月23日の社会福祉施設等調査と25日の小売物価を一次資料と配布案内で照合。GDR-POMとナポリ湾の長期生物地球化学観測は原著でデータDOIを確認したが、TPDC・Zenodoの個別配布ページ本文を直接取得できず利用条件は要確認。欧州オルソ画像アトラスと全国住居表示データは公式配布入口を確認できず、米国メーン州の森林データとスペインのマル・メノール統合観測は個別配布先を確定できず保留。元データ取得なし。"
     }
   ]
 }

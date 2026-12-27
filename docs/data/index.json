@@ -4,7 +4,7 @@
     "2026-11",
     "2026-12"
   ],
-  "updated_at": "2026-12-26T09:14:14+09:00",
+  "updated_at": "2026-12-27T09:24:04+09:00",
   "datasets": [
     {
       "id": "agbref-global-forest-biomass-reference",
@@ -413,6 +413,14 @@
       "category": "climate",
       "identifier": "10.25326/876",
       "access_url": "https://doi.org/10.25326/876"
+    },
+    {
+      "id": "gdr-pom-global-ocean-daily",
+      "title": "A global daily 4 km reconstructed dataset of particulate organic carbon, particulate organic nitrogen and their ratio (1998–2023)",
+      "publisher": "Yu Zhang and Huizeng Liu",
+      "category": "water",
+      "identifier": "10.11888/Ocean.tpdc.303488",
+      "access_url": "https://doi.org/10.11888/Ocean.tpdc.303488"
     },
     {
       "id": "gedi-grid-6km",
@@ -1239,6 +1247,14 @@
       "access_url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N13-2024.html"
     },
     {
+      "id": "jp-social-welfare-facility-survey",
+      "title": "社会福祉施設等調査",
+      "publisher": "厚生労働省",
+      "category": "health",
+      "identifier": "00450041",
+      "access_url": "https://www.e-stat.go.jp/stat-search/files?tstat=000001030513"
+    },
+    {
       "id": "jp-ssds-municipalities-2026",
       "title": "統計でみる市区町村のすがた2026",
       "publisher": "総務省統計局",
@@ -1365,6 +1381,14 @@
       "category": "health",
       "identifier": "projects/malariaatlasproject/assets/accessibility/accessibility_to_healthcare/2019",
       "access_url": "https://developers.google.com/earth-engine/datasets/catalog/projects_malariaatlasproject_assets_accessibility_accessibility_to_healthcare_2019"
+    },
+    {
+      "id": "marechiara-naples-biogeochemistry-1984-2020",
+      "title": "Biogeochemical data series (1984-2020) from the LTER-MC site (LTER_EU_IT_061, Gulf of Naples, Mediterranean Sea)",
+      "publisher": "Francesca Margiotta et al.",
+      "category": "water",
+      "identifier": "10.5281/zenodo.24689289",
+      "access_url": "https://doi.org/10.5281/zenodo.24689289"
     },
     {
       "id": "miyagi-agricultural-water-status",
@@ -1797,6 +1821,14 @@
       "category": "population",
       "identifier": null,
       "access_url": "https://www.city.sendai.jp/chosatoke/shise/toke/jinko/chomebetsu.html"
+    },
+    {
+      "id": "sendai-disaster-hazard-maps",
+      "title": "仙台防災ハザードマップ",
+      "publisher": "仙台市",
+      "category": "hazards",
+      "identifier": null,
+      "access_url": "https://www.city.sendai.jp/anzensuishin/kurashi/anzen/saigaitaisaku/hazardmap.html"
     },
     {
       "id": "sendai-health-yearbook",
@@ -2313,6 +2345,7 @@
     "forest-disturbance-regimes--2026-08-18--research_publication",
     "fr-little-ice-age-glacier-inventory--2026-12-14--research_publication",
     "french-research-fleet-gnss-iwv--2026-12-17--research_publication",
+    "gdr-pom-global-ocean-daily--2026-12-23--research_publication",
     "gedi-l2a-vector-v3--2026-12-10--catalog_added",
     "gedi-l2b-vector-v3--2026-12-10--catalog_added",
     "gee-lhscat--2026-12-10--catalog_added",
@@ -2458,7 +2491,9 @@
     "jp-resident-migration--2026-12-24--data_update",
     "jp-retail-prices--2026-11-20--data_update",
     "jp-retail-prices--2026-11-27--data_update",
+    "jp-retail-prices--2026-12-25--data_update",
     "jp-road-n13--2026-04-01--data_update",
+    "jp-social-welfare-facility-survey--2026-12-23--data_update",
     "jp-ssds-municipalities-2026--2026-06-19--new_version",
     "jp-station-passengers--2026-04-24--data_update",
     "jp-survey-labour-economy-trends--2026-12-22--data_update",
@@ -2476,6 +2511,7 @@
     "malibu3d--2026-12-11--research_publication",
     "map-access-city--2026-02-03--catalog_added",
     "map-access-health--2026-02-03--catalog_added",
+    "marechiara-naples-biogeochemistry-1984-2020--2026-12-22--research_publication",
     "miyagi-agricultural-water-status--2026-12-02--data_update",
     "miyagi-bed-function-report--2026-04-20--data_update",
     "miyagi-bed-function-report--2026-12-15--data_update",
@@ -2540,6 +2576,7 @@
     "rhine-duesseldorf-multibeam-bathymetry--2026-10-13--new_dataset",
     "rhine-duesseldorf-multibeam-bathymetry--2026-12-18--research_publication",
     "sendai-chome-age--2026-10-14--data_update",
+    "sendai-disaster-hazard-maps--2026-12-14--new_version",
     "sendai-health-yearbook--2026-06-04--data_update",
     "sendai-pop-dynamics--2026-10-06--correction",
     "sendai-pop-dynamics--2026-11-09--data_update",
@@ -2629,6 +2666,7 @@
     "daily-2026-12-24",
     "daily-2026-12-25",
     "daily-2026-12-26",
+    "daily-2026-12-27",
     "initialize-2026-11-26"
   ]
 }
