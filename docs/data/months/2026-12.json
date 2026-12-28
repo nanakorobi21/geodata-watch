@@ -4973,6 +4973,268 @@
       },
       "first_seen_at": "2026-12-27T09:24:04+09:00",
       "last_verified_at": "2026-12-27T09:24:04+09:00"
+    },
+    {
+      "id": "morse-misa-estuary-compound-flood",
+      "title": "MORSE River–Coastal Monitoring Dataset and Compound Event Catalogue for the Misa River Estuary (Italy), 2022–2026",
+      "category": "hazards",
+      "publisher": "A. Baldoni et al.",
+      "provider": "Zenodo",
+      "region": "Italy",
+      "access_url": "https://doi.org/10.5281/zenodo.24105852",
+      "source_id": "essd",
+      "identifier": "10.5281/zenodo.24105852",
+      "access_status": "unknown",
+      "license": "CC BY 4.0（原著Data availabilityの記載。Zenodo配布ページは直接未確認）",
+      "spatial_coverage": "イタリア・マルケ州セニガッリアのミーザ川河口・沿岸",
+      "resolution": "観測地点別。河川水位・流量は1〜2分間隔、潮位は6分間隔。観測項目ごとに異なる",
+      "temporal_coverage": "2022年1月〜2026年5月",
+      "format": "撮影の有無を示す表はCSV。時系列・イベント一覧の形式は配布先で確認",
+      "tags": [
+        "複合洪水",
+        "河川水位",
+        "潮位",
+        "沿岸観測",
+        "災害曝露"
+      ],
+      "summary_ja": "河川水位・流量、潮位、波浪などの処理済み観測と、河川・沿岸双方の水位が上昇した複合洪水イベントの一覧を収録する。",
+      "use_ja": "複合洪水の判定基準と曝露期間を定め、避難や医療利用の地域集計と照合する際に使える。",
+      "status": "active",
+      "ja": {
+        "title": "イタリア・ミーザ川河口の複合洪水観測とイベント一覧",
+        "coverage": "イタリア・マルケ州セニガッリアのミーザ川河口・沿岸",
+        "resolution": "観測地点別。河川水位・流量は1〜2分間隔、潮位は6分間隔。観測項目ごとに異なる",
+        "period": "2022年1月〜2026年5月",
+        "format": "撮影の有無を示す表はCSV。時系列・イベント一覧の形式は配布先で確認",
+        "tags": [
+          "複合洪水",
+          "河川水位",
+          "潮位",
+          "沿岸観測",
+          "災害曝露"
+        ],
+        "caution": "観測機器ごとに欠測期間が異なるため、品質フラグと観測期間を確認する。元映像・観測機器の生データは著者への依頼が必要。"
+      },
+      "first_seen_at": "2026-12-28T09:17:18+09:00",
+      "last_verified_at": "2026-12-28T09:17:18+09:00"
+    },
+    {
+      "id": "camels-ru-v101",
+      "title": "CAMELS-RU: hydrometeorological time series and catchment attributes for 3353 Russian catchments, 2008–2023",
+      "category": "water",
+      "publisher": "D. V. Abramov et al.",
+      "provider": "Zenodo",
+      "region": "Russia",
+      "access_url": "https://doi.org/10.5281/zenodo.25504706",
+      "source_id": "essd",
+      "identifier": "10.5281/zenodo.25504706",
+      "access_status": "unknown",
+      "license": "配布先の利用条件は要確認。著者の訂正報告でv1.0.1のDOIを確認したが、Zenodo配布ページは直接未確認",
+      "spatial_coverage": "ロシアの3,353流域",
+      "resolution": "流域・観測所単位の日次時系列",
+      "temporal_coverage": "2008〜2023年",
+      "format": "訂正版のファイル形式は配布先で確認",
+      "tags": [
+        "流域",
+        "河川流量",
+        "水位",
+        "日次観測",
+        "洪水"
+      ],
+      "summary_ja": "流域境界、日次の流量と水位、流域平均の気象指標、流域属性をまとめた。v1.0.1で負の水位・流量の符号などを修正した。",
+      "use_ja": "流域単位で高水位・低流量の期間を定義し、洪水や渇水による曝露を地域単位で比較するために使える。",
+      "status": "active",
+      "ja": {
+        "title": "ロシア3,353流域の水文・気象データ（CAMELS-RU 訂正版v1.0.1）",
+        "coverage": "ロシアの3,353流域",
+        "resolution": "流域・観測所単位の日次時系列",
+        "period": "2008〜2023年",
+        "format": "訂正版のファイル形式は配布先で確認",
+        "tags": [
+          "流域",
+          "河川流量",
+          "水位",
+          "日次観測",
+          "洪水"
+        ],
+        "caution": "観測所によって利用できる期間や項目が異なる。基準面が不確かな地点では絶対標高を使えないため、品質区分と訂正版を確認する。"
+      },
+      "first_seen_at": "2026-12-28T09:17:18+09:00",
+      "last_verified_at": "2026-12-28T09:17:18+09:00"
+    },
+    {
+      "id": "cesm12-holocene-daily-temperature-precipitation",
+      "title": "Daily-resolved transient simulation surface temperature and precipitation dataset of the Holocene from CESM1.2",
+      "category": "climate",
+      "publisher": "Z. Zhou and X. Zhang",
+      "provider": "Zenodo",
+      "region": "Global",
+      "access_url": "https://doi.org/10.5281/zenodo.24494962",
+      "source_id": "essd",
+      "identifier": "10.5281/zenodo.24494962",
+      "access_status": "unknown",
+      "license": "原著Assets欄でデータDOI確認。Zenodo配布ページは直接未確認、データの利用条件は要確認",
+      "spatial_coverage": "全球",
+      "resolution": "日次の全球モデル出力。空間格子の詳細は配布先で確認",
+      "temporal_coverage": "約1万1千年前〜基準時点（11〜0 ka）",
+      "format": "配布先で確認",
+      "tags": [
+        "古気候",
+        "完新世",
+        "地表温度",
+        "降水",
+        "気候モデル"
+      ],
+      "summary_ja": "軌道要素、温室効果ガス、氷床・海陸境界の設定を変えた4つの実験について、全球の地表温度と降水量の日次出力をまとめた。",
+      "use_ja": "極端な気温・降水の長期的な変わり方を比較し、現代の気候曝露指標を検討する研究に長期的な背景を与える。",
+      "status": "active",
+      "ja": {
+        "title": "完新世の地表温度・降水量の日次シミュレーション（CESM1.2）",
+        "coverage": "全球",
+        "resolution": "日次の全球モデル出力。空間格子の詳細は配布先で確認",
+        "period": "約1万1千年前〜基準時点（11〜0 ka）",
+        "format": "配布先で確認",
+        "tags": [
+          "古気候",
+          "完新世",
+          "地表温度",
+          "降水",
+          "気候モデル"
+        ],
+        "caution": "モデルによる復元であり、現代の居住地の観測値や個人の曝露量には直接対応しない。"
+      },
+      "first_seen_at": "2026-12-28T09:17:18+09:00",
+      "last_verified_at": "2026-12-28T09:17:18+09:00"
+    },
+    {
+      "id": "jp-employment-trends-survey",
+      "title": "雇用動向調査",
+      "category": "socioeconomic",
+      "publisher": "厚生労働省",
+      "provider": "e-Stat",
+      "region": "Japan",
+      "access_url": "https://www.e-stat.go.jp/stat-search/files?layout=dataset&toukei=00450073",
+      "source_id": "estat",
+      "identifier": "00450073",
+      "access_status": "public",
+      "license": "利用条件は配布先の利用規約・資料別の注記で確認",
+      "spatial_coverage": "日本全国",
+      "resolution": "全国・都道府県など（表により異なる）",
+      "temporal_coverage": "半期。今回確認した結果は2026年1〜6月",
+      "format": "Excel（e-Statの統計表）",
+      "tags": [
+        "雇用",
+        "入職",
+        "離職",
+        "都道府県",
+        "社会経済指標"
+      ],
+      "summary_ja": "事業所への入職・離職や未充足求人を集計する。都道府県別の表では産業・企業規模・性別などで離職者数や離職率を比較できる。",
+      "use_ja": "都道府県間で雇用の流動性を比較し、地域の社会経済状況と健康指標の関係を調べる際の補助指標にできる。",
+      "status": "active",
+      "ja": {
+        "title": "雇用動向調査（都道府県別の入職・離職など）",
+        "coverage": "日本全国",
+        "resolution": "全国・都道府県など（表により異なる）",
+        "period": "半期。今回確認した結果は2026年1〜6月",
+        "format": "Excel（e-Statの統計表）",
+        "tags": [
+          "雇用",
+          "入職",
+          "離職",
+          "都道府県",
+          "社会経済指標"
+        ],
+        "caution": "事業所を対象とする調査。居住地人口を分母とする指標と重ねる場合は、表の地域定義と対象産業を確認する。"
+      },
+      "first_seen_at": "2026-12-28T09:17:18+09:00",
+      "last_verified_at": "2026-12-28T09:17:18+09:00"
+    },
+    {
+      "id": "jp-labour-union-basic-survey",
+      "title": "労使関係総合調査（労働組合基礎調査）",
+      "category": "socioeconomic",
+      "publisher": "厚生労働省",
+      "provider": "e-Stat",
+      "region": "Japan",
+      "access_url": "https://www.e-stat.go.jp/stat-search/files?layout=dataset&toukei=00450101",
+      "source_id": "estat",
+      "identifier": "00450101",
+      "access_status": "public",
+      "license": "利用条件は配布先の利用規約・資料別の注記で確認",
+      "spatial_coverage": "日本全国",
+      "resolution": "都道府県・産業等（表により異なる）",
+      "temporal_coverage": "年次。今回確認した2026年版は6月30日現在",
+      "format": "Excel（e-Statの統計表）",
+      "tags": [
+        "労働組合",
+        "労働環境",
+        "都道府県",
+        "組合員数"
+      ],
+      "summary_ja": "労働組合数と組合員数を、都道府県、組合の種類、加盟組織などで集計する。パートタイム労働者の組合員数も含む。",
+      "use_ja": "組合の組織状況を地域の労働環境を記述する補助指標として使い、就業・健康統計と並べて比較できる。",
+      "status": "active",
+      "ja": {
+        "title": "労働組合基礎調査（都道府県別の組合・組合員数）",
+        "coverage": "日本全国",
+        "resolution": "都道府県・産業等（表により異なる）",
+        "period": "年次。今回確認した2026年版は6月30日現在",
+        "format": "Excel（e-Statの統計表）",
+        "tags": [
+          "労働組合",
+          "労働環境",
+          "都道府県",
+          "組合員数"
+        ],
+        "caution": "組合の集計であり、個々の労働者の居住地や職場環境は分からない。組合の種類による集計定義の違いにも注意する。"
+      },
+      "first_seen_at": "2026-12-28T09:17:18+09:00",
+      "last_verified_at": "2026-12-28T09:17:18+09:00"
+    },
+    {
+      "id": "jp-social-security-attitudes-survey-2024",
+      "title": "令和６年社会保障に関する意識調査",
+      "category": "health",
+      "publisher": "厚生労働省",
+      "provider": "e-Stat",
+      "region": "Japan",
+      "access_url": "https://www.e-stat.go.jp/stat-search/files?data=1&layout=dataset&metadata=1&query=%E5%85%B1%E5%83%8D%E3%81%8D&stat_infid=000040555606",
+      "source_id": "estat",
+      "identifier": "000040555606",
+      "access_status": "public",
+      "license": "利用条件は配布先の利用規約・資料別の注記で確認",
+      "spatial_coverage": "日本全国",
+      "resolution": "全国集計。年齢階級・性別などで区分",
+      "temporal_coverage": "2024年調査",
+      "format": "統計表一括配布。個別ファイル形式は配布先で確認",
+      "tags": [
+        "社会保障",
+        "意識調査",
+        "全国集計",
+        "年齢階級",
+        "世帯"
+      ],
+      "summary_ja": "社会保障について一般世帯の成人がどう考えているかを、年齢階級や性別などで集計した。",
+      "use_ja": "地域の保健・福祉に関する独自の意識調査を設計・解釈する際に、設問や全国集計を比較の基準にできる。",
+      "status": "active",
+      "ja": {
+        "title": "社会保障に関する意識調査（2024年、全国集計）",
+        "coverage": "日本全国",
+        "resolution": "全国集計。年齢階級・性別などで区分",
+        "period": "2024年調査",
+        "format": "統計表一括配布。個別ファイル形式は配布先で確認",
+        "tags": [
+          "社会保障",
+          "意識調査",
+          "全国集計",
+          "年齢階級",
+          "世帯"
+        ],
+        "caution": "全国集計のため、都道府県や市町村の値として適用できない。抽出調査で、対象は一般世帯の20歳以上。"
+      },
+      "first_seen_at": "2026-12-28T09:17:18+09:00",
+      "last_verified_at": "2026-12-28T09:17:18+09:00"
     }
   ],
   "events": [
@@ -7526,6 +7788,131 @@
       ],
       "observed_at": "2026-12-27T09:24:04+09:00",
       "mode": "live"
+    },
+    {
+      "id": "morse-misa-estuary-compound-flood--2026-12-23--research_publication",
+      "dataset_id": "morse-misa-estuary-compound-flood",
+      "date": "2026-12-23",
+      "type": "research_publication",
+      "date_basis": "paper_publication",
+      "evidence_kind": "research_paper",
+      "title": "ミーザ川河口の複合洪水データを記述したプレプリントを公開",
+      "summary_ja": "ESSDの公開討論が始まった。原著に処理済みデータのZenodo DOIと利用条件が記載された。",
+      "evidence_url": "https://essd.copernicus.org/preprints/essd-2026-956/",
+      "observed_at": "2026-12-28T09:17:18+09:00",
+      "mode": "live"
+    },
+    {
+      "id": "camels-ru-v101--2026-12-01--research_publication",
+      "dataset_id": "camels-ru-v101",
+      "date": "2026-12-01",
+      "type": "research_publication",
+      "date_basis": "paper_publication",
+      "evidence_kind": "research_paper",
+      "title": "CAMELS-RUのデータ記述プレプリントを公開",
+      "summary_ja": "原著の公開討論が始まった。原著が案内した初版の後に、著者が訂正版を公表した。",
+      "evidence_url": "https://essd.copernicus.org/preprints/essd-2026-847/",
+      "context_links": [
+        {
+          "label": "初版のデータDOI（原著記載）",
+          "url": "https://doi.org/10.5281/zenodo.22132299",
+          "kind": "catalog"
+        }
+      ],
+      "observed_at": "2026-12-28T09:17:18+09:00",
+      "mode": "live"
+    },
+    {
+      "id": "camels-ru-v101--2026-12-22--correction",
+      "dataset_id": "camels-ru-v101",
+      "date": "2026-12-22",
+      "type": "correction",
+      "date_basis": "official_posting",
+      "evidence_kind": "official_research_data",
+      "title": "CAMELS-RUの著者がv1.0.1の水位・流量訂正を報告",
+      "summary_ja": "負値の符号の復元と欠測処理、垂直基準情報の見直しが報告された。日付は訂正報告の掲載日。",
+      "evidence_url": "https://essd.copernicus.org/preprints/essd-2026-847/#discussion",
+      "observed_at": "2026-12-28T09:17:18+09:00",
+      "mode": "live"
+    },
+    {
+      "id": "cesm12-holocene-daily-temperature-precipitation--2026-12-22--research_publication",
+      "dataset_id": "cesm12-holocene-daily-temperature-precipitation",
+      "date": "2026-12-22",
+      "type": "research_publication",
+      "date_basis": "paper_publication",
+      "evidence_kind": "research_paper",
+      "title": "完新世の日次気温・降水モデル出力のプレプリントを公開",
+      "summary_ja": "ESSDの公開討論が始まった。原著の資料欄でデータDOIを確認した。",
+      "evidence_url": "https://essd.copernicus.org/preprints/essd-2026-1013/",
+      "observed_at": "2026-12-28T09:17:18+09:00",
+      "mode": "live"
+    },
+    {
+      "id": "jp-employment-trends-survey--2026-12-24--data_update",
+      "dataset_id": "jp-employment-trends-survey",
+      "date": "2026-12-24",
+      "type": "data_update",
+      "date_basis": "official_posting",
+      "evidence_kind": "official_statistics",
+      "title": "雇用動向調査の2026年上半期結果を公表",
+      "summary_ja": "厚労省の公表一覧とe-Statで確認。都道府県別の離職者数・離職率を掲載した。",
+      "evidence_url": "https://www.e-stat.go.jp/stat-search/files?layout=dataset&page=1&query=%E8%80%85+%E6%95%B0+%E9%9B%87%E7%94%A8&stat_infid=000040546369",
+      "context_links": [
+        {
+          "label": "厚生労働省の公表資料",
+          "url": "https://www.mhlw.go.jp/toukei/itiran/roudou/koyou/doukou/27-1/index.html",
+          "kind": "catalog"
+        }
+      ],
+      "observed_at": "2026-12-28T09:17:18+09:00",
+      "mode": "live"
+    },
+    {
+      "id": "jp-labour-union-basic-survey--2026-12-24--data_update",
+      "dataset_id": "jp-labour-union-basic-survey",
+      "date": "2026-12-24",
+      "type": "data_update",
+      "date_basis": "official_posting",
+      "evidence_kind": "official_statistics",
+      "title": "労働組合基礎調査の2026年結果を公表",
+      "summary_ja": "都道府県別の組合数・組合員数などの集計表を確認した。",
+      "evidence_url": "https://www.e-stat.go.jp/stat-search/files?layout=dataset&query=%E7%B5%B1%E8%A8%88%E5%9F%BA%E7%A4%8E&stat_infid=000040551135",
+      "context_links": [
+        {
+          "label": "厚生労働省の公表資料",
+          "url": "https://www.mhlw.go.jp/toukei/itiran/roudou/roushi/kiso/26/index.html",
+          "kind": "catalog"
+        }
+      ],
+      "observed_at": "2026-12-28T09:17:18+09:00",
+      "mode": "live"
+    },
+    {
+      "id": "jp-social-security-attitudes-survey-2024--2026-12-22--data_update",
+      "dataset_id": "jp-social-security-attitudes-survey-2024",
+      "date": "2026-12-22",
+      "type": "data_update",
+      "date_basis": "official_posting",
+      "evidence_kind": "official_statistics",
+      "title": "2024年の社会保障に関する意識調査の結果を公表",
+      "summary_ja": "厚生労働省が調査結果の報告書を公表した。",
+      "evidence_url": "https://www.mhlw.go.jp/toukei/saikin/",
+      "observed_at": "2026-12-28T09:17:18+09:00",
+      "mode": "live"
+    },
+    {
+      "id": "jp-social-security-attitudes-survey-2024--2026-12-23--catalog_added",
+      "dataset_id": "jp-social-security-attitudes-survey-2024",
+      "date": "2026-12-23",
+      "type": "catalog_added",
+      "date_basis": "catalog_entry",
+      "evidence_kind": "catalog",
+      "title": "e-Statに2024年の社会保障に関する意識調査の統計表を掲載",
+      "summary_ja": "結果報告書の公表翌日に、e-Statで統計表一括ダウンロードの掲載を確認した。",
+      "evidence_url": "https://www.e-stat.go.jp/stat-search/files?data=1&layout=dataset&metadata=1&query=%E5%85%B1%E5%83%8D%E3%81%8D&stat_infid=000040555606",
+      "observed_at": "2026-12-28T09:17:18+09:00",
+      "mode": "live"
     }
   ],
   "sources": [
@@ -8202,6 +8589,37 @@
       "new_datasets": 4,
       "new_events": 5,
       "note_ja": "12月20日〜27日を重点に地球観測・環境、社会・人口、集計健康・死亡・医療を調べ、全15カテゴリーの登録状況を確認。宮城県・仙台市、東北農政局、総務省・e-Stat、厚労省、WHO・英国ONS、Earth Engine・Copernicus、ESSD・Scientific Data・Zenodo、東北大学の研究発表、GeoInformatics・Geospectを探索。仙台防災ハザードマップの12月14日PDF公開を遡及確認。12月23日の社会福祉施設等調査と25日の小売物価を一次資料と配布案内で照合。GDR-POMとナポリ湾の長期生物地球化学観測は原著でデータDOIを確認したが、TPDC・Zenodoの個別配布ページ本文を直接取得できず利用条件は要確認。欧州オルソ画像アトラスと全国住居表示データは公式配布入口を確認できず、米国メーン州の森林データとスペインのマル・メノール統合観測は個別配布先を確定できず保留。元データ取得なし。"
+    },
+    {
+      "id": "daily-2026-12-28",
+      "day": "2026-12-28",
+      "observed_at": "2026-12-28T09:17:18+09:00",
+      "mode": "live",
+      "status": "completed_partial",
+      "window_start": "2026-12-21",
+      "window_end": "2026-12-28",
+      "sources_checked": [
+        "cdse",
+        "essd",
+        "estat",
+        "gee",
+        "geoinformatics",
+        "geospect",
+        "gspatial",
+        "maff-tohoku",
+        "mhlw",
+        "miyagi",
+        "nsidc",
+        "scientific-data",
+        "sendai",
+        "statjp",
+        "uk-ons",
+        "who",
+        "zenodo"
+      ],
+      "new_datasets": 6,
+      "new_events": 8,
+      "note_ja": "12月21〜28日を重点に地球観測・環境、社会・人口、集計健康・死亡・医療を調べ、全15カテゴリーの現行件数を確認。東北農政局・宮城県・仙台市、国の公表一覧・e-Stat、WHO・英国ONS、Earth Engine・Copernicus・NSIDC、ESSD・Scientific Data・Zenodo、東北大学のプレスリリース、GeoInformatics・Geospectを探索。宮城県の推計人口と住民基本台帳の月報は、調査時点の公式ページが前月公表分のため12月28日公表予定分を保留。東北の市町村別水稲統計、都道府県別農業産出額・所得、労働力調査、介護サービス施設・事業所調査、英国ONSの月次死亡は既登録日を除外。CAMELS-RUは12月1日の原著公開と22日の訂正告知を別々に記録。ミーザ川河口、CAMELS-RU訂正版、完新世シミュレーションのデータDOIは一次資料で確認したがZenodo配布ページ本文を直接取得できなかった。Scientific Dataの中国日次気象データは個別データDOIの確認が取れず保留。12月28日予定の鉱工業出荷内訳表・総供給表11月分は公開結果を確認できず保留。元データの取得なし。"
     }
   ]
 }
