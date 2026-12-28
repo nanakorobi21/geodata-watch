@@ -4,7 +4,7 @@
     "2026-11",
     "2026-12"
   ],
-  "updated_at": "2026-12-28T09:17:18+09:00",
+  "updated_at": "2026-12-29T08:43:10+09:00",
   "datasets": [
     {
       "id": "agbref-global-forest-biomass-reference",
@@ -109,6 +109,14 @@
       "category": "water",
       "identifier": "10.5281/zenodo.22796533",
       "access_url": "https://doi.org/10.5281/zenodo.22796533"
+    },
+    {
+      "id": "china-daily-near-surface-meteorology-1980-2020",
+      "title": "A 1980-2020 Daily Meteorological Dataset over China for Near-Surface Variables",
+      "publisher": "Leyu Ding et al.",
+      "category": "climate",
+      "identifier": "10.5281/zenodo.21799527",
+      "access_url": "https://doi.org/10.5281/zenodo.21799527"
     },
     {
       "id": "china-soc-density",
@@ -431,6 +439,14 @@
       "access_url": "https://doi.org/10.25326/876"
     },
     {
+      "id": "g3p-global-groundwater-storage-anomalies-v112",
+      "title": "Global Gravity-based Groundwater Product (G3P)",
+      "publisher": "A. Güntner et al.",
+      "category": "water",
+      "identifier": "10.5880/g3p.2024.001",
+      "access_url": "https://doi.org/10.5880/g3p.2024.001"
+    },
+    {
       "id": "gdr-pom-global-ocean-daily",
       "title": "A global daily 4 km reconstructed dataset of particulate organic carbon, particulate organic nitrogen and their ratio (1998–2023)",
       "publisher": "Yu Zhang and Huizeng Liu",
@@ -509,6 +525,14 @@
       "category": "climate",
       "identifier": "10.5281/zenodo.17895292",
       "access_url": "https://doi.org/10.5281/zenodo.17895292"
+    },
+    {
+      "id": "glcd250-mod-lake-chlorophyll-a",
+      "title": "GLCD250-MOD: Global Daily 250 m Chlorophyll-a Dataset for Inland Lakes based on MODIS",
+      "publisher": "Soo Hyun Yang et al.",
+      "category": "water",
+      "identifier": "10.5281/zenodo.22911946",
+      "access_url": "https://zenodo.org/records/22911946"
     },
     {
       "id": "global-carbon-budget-2026",
@@ -951,6 +975,14 @@
       "access_url": "https://www.stat.go.jp/data/cti/index2.html"
     },
     {
+      "id": "jp-current-survey-commerce",
+      "title": "商業動態統計調査",
+      "publisher": "経済産業省",
+      "category": "socioeconomic",
+      "identifier": "00550030",
+      "access_url": "https://www.e-stat.go.jp/stat-search/files?data=1&kikan=00550&layout=normal&metadata=1&toukei=00550030&tstat=000001081875"
+    },
+    {
       "id": "jp-dental-medias",
       "title": "最近の歯科医療費（電算処理分）の動向",
       "publisher": "厚生労働省",
@@ -1013,6 +1045,14 @@
       "category": "hazards",
       "identifier": "A31a",
       "access_url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-A31a-2025.html"
+    },
+    {
+      "id": "jp-forest-pest-damage",
+      "title": "森林病害虫被害量",
+      "publisher": "林野庁",
+      "category": "ecology",
+      "identifier": "00501009",
+      "access_url": "https://www.e-stat.go.jp/stat-search/files?layout=dataset&toukei=00501009"
     },
     {
       "id": "jp-general-survey-working-conditions",
@@ -1423,6 +1463,14 @@
       "access_url": "https://developers.google.com/earth-engine/datasets/catalog/projects_malariaatlasproject_assets_accessibility_accessibility_to_healthcare_2019"
     },
     {
+      "id": "mar-menor-lagoon-integrated-observations",
+      "title": "An integrated dataset of hydrological, meteorological, oceanographic and water-column biogeochemical observations in the Mar Menor coastal lagoon, south-eastern Spain",
+      "publisher": "J. Jaca et al.",
+      "category": "water",
+      "identifier": "10.5281/zenodo.24086446",
+      "access_url": "https://doi.org/10.5281/zenodo.24086446"
+    },
+    {
       "id": "marechiara-naples-biogeochemistry-1984-2020",
       "title": "Biogeochemical data series (1984-2020) from the LTER-MC site (LTER_EU_IT_061, Gulf of Naples, Mediterranean Sea)",
       "publisher": "Francesca Margiotta et al.",
@@ -1509,6 +1557,14 @@
       "category": "population",
       "identifier": null,
       "access_url": "https://www.pref.miyagi.jp/soshiki/toukei/suikei-top.html"
+    },
+    {
+      "id": "miyagi-pop-estimate-yearbook",
+      "title": "宮城県推計人口（年報）",
+      "publisher": "宮城県",
+      "category": "population",
+      "identifier": null,
+      "access_url": "https://www.pref.miyagi.jp/soshiki/toukei/suikei-nen.html"
     },
     {
       "id": "miyagi-resident-register",
@@ -2350,6 +2406,7 @@
     "central-eu-meteorological--2026-05-08--research_publication",
     "cesm12-holocene-daily-temperature-precipitation--2026-12-22--research_publication",
     "cherry-river-marsh-water-quality--2026-12-16--research_publication",
+    "china-daily-near-surface-meteorology-1980-2020--2026-12-22--research_publication",
     "china-soc-density--2026-02-02--research_publication",
     "china-soil-temperature--2026-01-06--research_publication",
     "china-tidal-vsc-v5--2026-12-08--research_publication",
@@ -2396,6 +2453,7 @@
     "forest-disturbance-regimes--2026-08-18--research_publication",
     "fr-little-ice-age-glacier-inventory--2026-12-14--research_publication",
     "french-research-fleet-gnss-iwv--2026-12-17--research_publication",
+    "g3p-global-groundwater-storage-anomalies-v112--2026-10-29--research_publication",
     "gdr-pom-global-ocean-daily--2026-12-23--research_publication",
     "gedi-l2a-vector-v3--2026-12-10--catalog_added",
     "gedi-l2b-vector-v3--2026-12-10--catalog_added",
@@ -2405,6 +2463,7 @@
     "german-small-lakes--2026-01-06--research_publication",
     "ghsl-ghs-age--2026-10-12--catalog_added",
     "glbd-fed--2026-08-03--research_publication",
+    "glcd250-mod-lake-chlorophyll-a--2026-12-24--research_publication",
     "global-carbon-budget-2026--2026-11-10--new_version",
     "global-climatic-niche-grid-v11--2026-12-08--research_publication",
     "global-flood-susceptibility-map-v1--2026-09-23--research_publication",
@@ -2488,6 +2547,7 @@
     "jp-consumer-price-index--2026-12-18--data_update",
     "jp-consumer-price-index--2026-12-25--data_update",
     "jp-consumption-trend-index--2026-12-08--data_update",
+    "jp-current-survey-commerce--2026-12-28--data_update",
     "jp-dental-medias--2026-11-27--data_update",
     "jp-dental-medias--2026-12-25--data_update",
     "jp-disability-employment-report--2026-12-18--data_update",
@@ -2498,6 +2558,7 @@
     "jp-family-income-expenditure-monthly--2026-12-08--data_update",
     "jp-flood-damage-statistics--2026-12-16--data_update",
     "jp-flood-inundation-river--2026-10-16--data_update",
+    "jp-forest-pest-damage--2026-12-25--data_update",
     "jp-general-survey-working-conditions--2026-12-18--data_update",
     "jp-household-consumption-expenditure-survey--2026-12-08--data_update",
     "jp-labour-force-survey--2026-12-01--data_update",
@@ -2566,6 +2627,7 @@
     "malibu3d--2026-12-11--research_publication",
     "map-access-city--2026-02-03--catalog_added",
     "map-access-health--2026-02-03--catalog_added",
+    "mar-menor-lagoon-integrated-observations--2026-12-22--research_publication",
     "marechiara-naples-biogeochemistry-1984-2020--2026-12-22--research_publication",
     "miyagi-agricultural-water-status--2026-12-02--data_update",
     "miyagi-bed-function-report--2026-04-20--data_update",
@@ -2577,11 +2639,15 @@
     "miyagi-hospital-clinic-directory--2026-12-03--data_update",
     "miyagi-industrial-production-index--2026-11-30--data_update",
     "miyagi-infectious-disease-weekly--2026-12-17--data_update",
+    "miyagi-infectious-disease-weekly--2026-12-24--data_update",
     "miyagi-matsushima-bay-water-quality--2026-12-07--data_update",
     "miyagi-pop-estimate--2026-10-30--data_update",
     "miyagi-pop-estimate--2026-11-30--data_update",
+    "miyagi-pop-estimate--2026-12-28--data_update",
+    "miyagi-pop-estimate-yearbook--2026-12-28--data_update",
     "miyagi-resident-register--2026-10-30--data_update",
     "miyagi-resident-register--2026-11-30--data_update",
+    "miyagi-resident-register--2026-12-28--data_update",
     "miyagi-school-student-health-issues--2026-06-15--data_update",
     "miyagi-shellfish-toxin-monitoring--2026-12-22--data_update",
     "miyagi-vital-statistics-final--2026-01-09--data_update",
@@ -2724,6 +2790,7 @@
     "daily-2026-12-26",
     "daily-2026-12-27",
     "daily-2026-12-28",
+    "daily-2026-12-29",
     "initialize-2026-11-26"
   ]
 }

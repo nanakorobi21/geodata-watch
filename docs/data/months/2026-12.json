@@ -5235,6 +5235,312 @@
       },
       "first_seen_at": "2026-12-28T09:17:18+09:00",
       "last_verified_at": "2026-12-28T09:17:18+09:00"
+    },
+    {
+      "id": "miyagi-pop-estimate-yearbook",
+      "title": "宮城県推計人口（年報）",
+      "category": "population",
+      "publisher": "宮城県",
+      "provider": "宮城県",
+      "region": "Japan, Miyagi",
+      "access_url": "https://www.pref.miyagi.jp/soshiki/toukei/suikei-nen.html",
+      "source_id": "miyagi",
+      "identifier": null,
+      "access_status": "public",
+      "license": "利用条件は配布先で確認",
+      "spatial_coverage": "宮城県",
+      "resolution": "県全体・市町村別",
+      "temporal_coverage": "各年10月1日現在。最新は2026年10月1日",
+      "format": "PDF・Excel形式",
+      "tags": [
+        "推計人口",
+        "人口増減",
+        "市町村",
+        "宮城県"
+      ],
+      "summary_ja": "各年10月1日現在の推計人口と、直前1年間の人口増減・自然動態・社会動態をまとめた年報。",
+      "use_ja": "市町村別の年次人口を、死亡や受診などの集計件数を比較する際の分母として検討できる。",
+      "status": "active",
+      "ja": {
+        "title": "宮城県推計人口の年報（市町村別）",
+        "coverage": "宮城県",
+        "resolution": "県全体・市町村別",
+        "period": "各年10月1日現在。最新は2026年10月1日",
+        "format": "PDF・Excel形式",
+        "tags": [
+          "推計人口",
+          "人口増減",
+          "市町村",
+          "宮城県"
+        ],
+        "caution": "基準とする国勢調査や推計の扱いは年版ごとに確認する。人口は推計値。"
+      },
+      "first_seen_at": "2026-12-29T08:43:10+09:00",
+      "last_verified_at": "2026-12-29T08:43:10+09:00"
+    },
+    {
+      "id": "jp-forest-pest-damage",
+      "title": "森林病害虫被害量",
+      "category": "ecology",
+      "publisher": "林野庁",
+      "provider": "e-Stat",
+      "region": "Japan",
+      "access_url": "https://www.e-stat.go.jp/stat-search/files?layout=dataset&toukei=00501009",
+      "source_id": "estat",
+      "identifier": "00501009",
+      "access_status": "public",
+      "license": "利用条件は配布先で確認",
+      "spatial_coverage": "日本全国",
+      "resolution": "全国・都道府県。所有区分別の表あり",
+      "temporal_coverage": "年次。今回の表は2021〜2025年度",
+      "format": "Excel形式の統計表",
+      "tags": [
+        "森林被害",
+        "ナラ枯れ",
+        "松くい虫",
+        "都道府県"
+      ],
+      "summary_ja": "松くい虫やナラ枯れなどの森林被害量を都道府県別に整理する。被害種類や所有区分ごとに統計表がある。",
+      "use_ja": "森林被害量を植生の変化を示す広域指標として、衛星による緑地指標や地域の環境データと照合できる。",
+      "status": "active",
+      "ja": {
+        "title": "松くい虫・ナラ枯れなどの森林被害量（都道府県別）",
+        "coverage": "日本全国",
+        "resolution": "全国・都道府県。所有区分別の表あり",
+        "period": "年次。今回の表は2021〜2025年度",
+        "format": "Excel形式の統計表",
+        "tags": [
+          "森林被害",
+          "ナラ枯れ",
+          "松くい虫",
+          "都道府県"
+        ],
+        "caution": "被害量は森林面積に対する割合ではない。比較には樹種の分布や対象森林の所有区分を確認する。"
+      },
+      "first_seen_at": "2026-12-29T08:43:10+09:00",
+      "last_verified_at": "2026-12-29T08:43:10+09:00"
+    },
+    {
+      "id": "jp-current-survey-commerce",
+      "title": "商業動態統計調査",
+      "category": "socioeconomic",
+      "publisher": "経済産業省",
+      "provider": "e-Stat",
+      "region": "Japan",
+      "access_url": "https://www.e-stat.go.jp/stat-search/files?data=1&kikan=00550&layout=normal&metadata=1&toukei=00550030&tstat=000001081875",
+      "source_id": "estat",
+      "identifier": "00550030",
+      "access_status": "public",
+      "license": "利用条件は配布先で確認",
+      "spatial_coverage": "日本全国",
+      "resolution": "全国・経済産業局・都道府県。集計地域は表と業態により異なる",
+      "temporal_coverage": "月次。今回の速報は2026年11月分",
+      "format": "Excel・PDF（速報）",
+      "tags": [
+        "小売",
+        "販売額",
+        "都道府県",
+        "商業",
+        "社会経済指標"
+      ],
+      "summary_ja": "卸売・小売の販売額などを月次で集計する。主要な小売業態について都道府県などの地域別表がある。",
+      "use_ja": "業態別販売額を地域の商業活動の背景指標とし、生活環境の地域差を比較する分析に使える。",
+      "status": "active",
+      "ja": {
+        "title": "商業動態統計（業態別の販売額など）",
+        "coverage": "日本全国",
+        "resolution": "全国・経済産業局・都道府県。集計地域は表と業態により異なる",
+        "period": "月次。今回の速報は2026年11月分",
+        "format": "Excel・PDF（速報）",
+        "tags": [
+          "小売",
+          "販売額",
+          "都道府県",
+          "商業",
+          "社会経済指標"
+        ],
+        "caution": "販売額は購入者の居住地や個人の購買行動を示さない。速報と確報の違いにも注意する。"
+      },
+      "first_seen_at": "2026-12-29T08:43:10+09:00",
+      "last_verified_at": "2026-12-29T08:43:10+09:00"
+    },
+    {
+      "id": "china-daily-near-surface-meteorology-1980-2020",
+      "title": "A 1980-2020 Daily Meteorological Dataset over China for Near-Surface Variables",
+      "category": "climate",
+      "publisher": "Leyu Ding et al.",
+      "provider": "Zenodo",
+      "region": "China",
+      "access_url": "https://doi.org/10.5281/zenodo.21799527",
+      "source_id": "scientific-data",
+      "identifier": "10.5281/zenodo.21799527",
+      "access_status": "unknown",
+      "license": "原著のData availabilityでデータDOIを確認。Zenodo配布ページ本文は直接未確認、利用条件は要確認",
+      "spatial_coverage": "中国",
+      "resolution": "0.1度格子。日次が主製品、時別は参考製品",
+      "temporal_coverage": "1980〜2020年",
+      "format": "NetCDF4（CFメタデータ準拠）",
+      "tags": [
+        "気温",
+        "湿度",
+        "気圧",
+        "風速",
+        "日次",
+        "中国"
+      ],
+      "summary_ja": "地上付近の気温・相対湿度・地表気圧・風を日次で整理した長期格子データ。",
+      "use_ja": "中国における高温・低温や湿度への日次曝露を割り当て、健康指標の時系列と比較できる。",
+      "status": "active",
+      "ja": {
+        "title": "中国の地表付近の日次気象データ（1980〜2020年）",
+        "coverage": "中国",
+        "resolution": "0.1度格子。日次が主製品、時別は参考製品",
+        "period": "1980〜2020年",
+        "format": "NetCDF4（CFメタデータ準拠）",
+        "tags": [
+          "気温",
+          "湿度",
+          "気圧",
+          "風速",
+          "日次",
+          "中国"
+        ],
+        "caution": "格子推定値のため、山間部や都市内の局地条件には現地観測との照合が必要。時別製品は参考用。"
+      },
+      "first_seen_at": "2026-12-29T08:43:10+09:00",
+      "last_verified_at": "2026-12-29T08:43:10+09:00"
+    },
+    {
+      "id": "mar-menor-lagoon-integrated-observations",
+      "title": "An integrated dataset of hydrological, meteorological, oceanographic and water-column biogeochemical observations in the Mar Menor coastal lagoon, south-eastern Spain",
+      "category": "water",
+      "publisher": "J. Jaca et al.",
+      "provider": "Zenodo",
+      "region": "Spain, Murcia",
+      "access_url": "https://doi.org/10.5281/zenodo.24086446",
+      "source_id": "scientific-data",
+      "identifier": "10.5281/zenodo.24086446",
+      "access_status": "unknown",
+      "license": "原著のData availabilityでデータDOIを確認。Zenodo配布ページ本文は直接未確認、利用条件は要確認",
+      "spatial_coverage": "スペイン南東部ムルシア州、マルメノール潟湖と流域",
+      "resolution": "定点、鉛直観測、水平測線など。間隔は観測ごとに異なる",
+      "temporal_coverage": "1933年〜2025年初頭。主な記録は1981年以降",
+      "format": "NetCDF（CF-1.8準拠）",
+      "tags": [
+        "潟湖",
+        "水質",
+        "富栄養化",
+        "沿岸観測",
+        "時系列"
+      ],
+      "summary_ja": "潟湖と流域の水文、気象、海洋、水質、粒子・光学観測を共通形式にまとめた。",
+      "use_ja": "水質の悪化や藻類増殖の時期を整理し、沿岸の利用状況や地域の集計健康指標と照合する研究に使える。",
+      "status": "active",
+      "ja": {
+        "title": "スペイン・マルメノール潟湖と流域の水質・気象などの統合観測",
+        "coverage": "スペイン南東部ムルシア州、マルメノール潟湖と流域",
+        "resolution": "定点、鉛直観測、水平測線など。間隔は観測ごとに異なる",
+        "period": "1933年〜2025年初頭。主な記録は1981年以降",
+        "format": "NetCDF（CF-1.8準拠）",
+        "tags": [
+          "潟湖",
+          "水質",
+          "富栄養化",
+          "沿岸観測",
+          "時系列"
+        ],
+        "caution": "観測地点、深度、頻度、利用可能期間は系列ごとに異なる。季節比較には欠測や観測設計の変更を確認する。"
+      },
+      "first_seen_at": "2026-12-29T08:43:10+09:00",
+      "last_verified_at": "2026-12-29T08:43:10+09:00"
+    },
+    {
+      "id": "glcd250-mod-lake-chlorophyll-a",
+      "title": "GLCD250-MOD: Global Daily 250 m Chlorophyll-a Dataset for Inland Lakes based on MODIS",
+      "category": "water",
+      "publisher": "Soo Hyun Yang et al.",
+      "provider": "Zenodo",
+      "region": "Global",
+      "access_url": "https://zenodo.org/records/22911946",
+      "source_id": "essd",
+      "identifier": "10.5281/zenodo.22911946",
+      "access_status": "public",
+      "license": "CC BY 4.0",
+      "spatial_coverage": "全球の対象内陸湖465,966か所",
+      "resolution": "公称250 m、日次",
+      "temporal_coverage": "2000〜2024年",
+      "format": "NetCDFをZstandard圧縮TARで分割配布",
+      "tags": [
+        "湖沼",
+        "クロロフィルa",
+        "衛星観測",
+        "藻類増殖",
+        "水質"
+      ],
+      "summary_ja": "MODISと機械学習から、全球の対象内陸湖におけるクロロフィルa濃度を日次で推定する。掲載の配布入口は第1部で、第2・第3部は関連リンクを参照。",
+      "use_ja": "藻類増殖の時期を推定し、水辺のレクリエーションや沿岸住民の曝露を調べる際の候補期間を絞れる。",
+      "status": "active",
+      "ja": {
+        "title": "世界の湖沼の日次クロロフィルa推定（GLCD250-MOD、250 m）",
+        "coverage": "全球の対象内陸湖465,966か所",
+        "resolution": "公称250 m、日次",
+        "period": "2000〜2024年",
+        "format": "NetCDFをZstandard圧縮TARで分割配布",
+        "tags": [
+          "湖沼",
+          "クロロフィルa",
+          "衛星観測",
+          "藻類増殖",
+          "水質"
+        ],
+        "caution": "衛星とモデルによる推定値。クロロフィルaだけで有害藻類や毒素濃度は判定できない。配布は湖沼IDで3分割。"
+      },
+      "first_seen_at": "2026-12-29T08:43:10+09:00",
+      "last_verified_at": "2026-12-29T08:43:10+09:00"
+    },
+    {
+      "id": "g3p-global-groundwater-storage-anomalies-v112",
+      "title": "Global Gravity-based Groundwater Product (G3P)",
+      "category": "water",
+      "publisher": "A. Güntner et al.",
+      "provider": "GFZ Data Services",
+      "region": "Global",
+      "access_url": "https://doi.org/10.5880/g3p.2024.001",
+      "source_id": "essd",
+      "identifier": "10.5880/g3p.2024.001",
+      "access_status": "public",
+      "license": "GFZ GravISで配布案内を確認。利用条件は配布先で確認",
+      "spatial_coverage": "全球の陸域。グリーンランド・南極を除く",
+      "resolution": "0.5度格子、月次",
+      "temporal_coverage": "2002年4月〜2023年9月",
+      "format": "格子はNetCDF4。GravISの一部地域平均はCSV",
+      "tags": [
+        "地下水",
+        "貯留量偏差",
+        "衛星重力",
+        "渇水",
+        "月次"
+      ],
+      "summary_ja": "GRACE・GRACE-FOの陸水貯留変化から土壌水分などの寄与を除いて、広域の地下水貯留量の偏差を推定する。",
+      "use_ja": "帯水層や広域流域の渇水時期を比較し、水供給への負荷と地域の健康指標の関連を調べる際に使える。",
+      "status": "active",
+      "ja": {
+        "title": "全球の月次地下水貯留量偏差（G3P v1.12）",
+        "coverage": "全球の陸域。グリーンランド・南極を除く",
+        "resolution": "0.5度格子、月次",
+        "period": "2002年4月〜2023年9月",
+        "format": "格子はNetCDF4。GravISの一部地域平均はCSV",
+        "tags": [
+          "地下水",
+          "貯留量偏差",
+          "衛星重力",
+          "渇水",
+          "月次"
+        ],
+        "caution": "広域の相対変化を示す。格子間隔より広い空間平滑化があり、井戸単位の水位や水質の推定には使えない。"
+      },
+      "first_seen_at": "2026-12-29T08:43:10+09:00",
+      "last_verified_at": "2026-12-29T08:43:10+09:00"
     }
   ],
   "events": [
@@ -7913,6 +8219,176 @@
       "evidence_url": "https://www.e-stat.go.jp/stat-search/files?data=1&layout=dataset&metadata=1&query=%E5%85%B1%E5%83%8D%E3%81%8D&stat_infid=000040555606",
       "observed_at": "2026-12-28T09:17:18+09:00",
       "mode": "live"
+    },
+    {
+      "id": "miyagi-pop-estimate--2026-12-28--data_update",
+      "dataset_id": "miyagi-pop-estimate",
+      "date": "2026-12-28",
+      "type": "data_update",
+      "date_basis": "official_posting",
+      "evidence_kind": "official_statistics",
+      "title": "宮城県推計人口月報 2026年12月1日現在",
+      "summary_ja": "12月1日現在の推計人口と市町村別の人口増減の統計表が掲載された。",
+      "evidence_url": "https://www.pref.miyagi.jp/soshiki/toukei/suikei-top.html",
+      "observed_at": "2026-12-29T08:43:10+09:00",
+      "mode": "live"
+    },
+    {
+      "id": "miyagi-resident-register--2026-12-28--data_update",
+      "dataset_id": "miyagi-resident-register",
+      "date": "2026-12-28",
+      "type": "data_update",
+      "date_basis": "official_posting",
+      "evidence_kind": "official_statistics",
+      "title": "宮城県の住民基本台帳人口・世帯数 2026年11月末",
+      "summary_ja": "11月末の人口・世帯数を集計した市町村別統計表が掲載された。",
+      "evidence_url": "https://www.pref.miyagi.jp/soshiki/toukei/juki-tsuki.html",
+      "observed_at": "2026-12-29T08:43:10+09:00",
+      "mode": "live"
+    },
+    {
+      "id": "miyagi-pop-estimate-yearbook--2026-12-28--data_update",
+      "dataset_id": "miyagi-pop-estimate-yearbook",
+      "date": "2026-12-28",
+      "type": "data_update",
+      "date_basis": "official_posting",
+      "evidence_kind": "official_statistics",
+      "title": "宮城県推計人口の2026年10月1日現在の年報を公表",
+      "summary_ja": "県と市町村別の人口、直前1年間の人口動態の年次集計を公表した。",
+      "evidence_url": "https://www.pref.miyagi.jp/release/ho20261228-2.html",
+      "context_links": [
+        {
+          "label": "年報・統計表の配布先",
+          "url": "https://www.pref.miyagi.jp/soshiki/toukei/suikei-nen.html",
+          "kind": "catalog"
+        }
+      ],
+      "observed_at": "2026-12-29T08:43:10+09:00",
+      "mode": "live"
+    },
+    {
+      "id": "miyagi-infectious-disease-weekly--2026-12-24--data_update",
+      "dataset_id": "miyagi-infectious-disease-weekly",
+      "date": "2026-12-24",
+      "type": "data_update",
+      "date_basis": "official_posting",
+      "evidence_kind": "official_statistics",
+      "title": "宮城県の感染症発生動向調査週報 2026年第51週",
+      "summary_ja": "県の公表一覧で第51週の集計週報が掲載されたことを確認した。",
+      "evidence_url": "https://www.pref.miyagi.jp/site/hokans/surveypdf-shuho.html",
+      "observed_at": "2026-12-29T08:43:10+09:00",
+      "mode": "live"
+    },
+    {
+      "id": "jp-forest-pest-damage--2026-12-25--data_update",
+      "dataset_id": "jp-forest-pest-damage",
+      "date": "2026-12-25",
+      "type": "data_update",
+      "date_basis": "official_posting",
+      "evidence_kind": "official_statistics",
+      "title": "2025年度森林病害虫被害量の確報を公表",
+      "summary_ja": "ナラ枯れと松くい虫の都道府県別被害量を含む林野庁の集計表が掲載された。",
+      "evidence_url": "https://www.e-stat.go.jp/index.php/stat-search/files?kikan=00501&layout=dataset&stat_infid=000040556003",
+      "context_links": [
+        {
+          "label": "松くい虫・民有林の都道府県別表",
+          "url": "https://www.e-stat.go.jp/index.php/stat-search/files?kikan=00501&layout=dataset&stat_infid=000040556000",
+          "kind": "catalog"
+        }
+      ],
+      "observed_at": "2026-12-29T08:43:10+09:00",
+      "mode": "live"
+    },
+    {
+      "id": "jp-current-survey-commerce--2026-12-28--data_update",
+      "dataset_id": "jp-current-survey-commerce",
+      "date": "2026-12-28",
+      "type": "data_update",
+      "date_basis": "official_posting",
+      "evidence_kind": "official_statistics",
+      "title": "商業動態統計の2026年11月速報を公表",
+      "summary_ja": "小売・卸売の販売額などの11月速報が、e-StatにExcelとPDFで掲載された。",
+      "evidence_url": "https://www.e-stat.go.jp/stat-search/files?layout=dataset&stat_infid=000040558884&toukei_kind=6",
+      "observed_at": "2026-12-29T08:43:10+09:00",
+      "mode": "live"
+    },
+    {
+      "id": "china-daily-near-surface-meteorology-1980-2020--2026-12-22--research_publication",
+      "dataset_id": "china-daily-near-surface-meteorology-1980-2020",
+      "date": "2026-12-22",
+      "type": "research_publication",
+      "date_basis": "paper_publication",
+      "evidence_kind": "research_paper",
+      "title": "中国の日次気象格子データの記述論文が公開",
+      "summary_ja": "Scientific Dataの掲載日を記録。ZenodoのデータDOIは原著と米国国立医学図書館のデータカタログで確認した。",
+      "evidence_url": "https://www.nature.com/articles/s41597-026-09115-w",
+      "context_links": [
+        {
+          "label": "NLMデータカタログの配布先参照",
+          "url": "https://datasetcatalog.nlm.nih.gov/dataset?q=0003230965",
+          "kind": "catalog"
+        }
+      ],
+      "observed_at": "2026-12-29T08:43:10+09:00",
+      "mode": "live"
+    },
+    {
+      "id": "mar-menor-lagoon-integrated-observations--2026-12-22--research_publication",
+      "dataset_id": "mar-menor-lagoon-integrated-observations",
+      "date": "2026-12-22",
+      "type": "research_publication",
+      "date_basis": "paper_publication",
+      "evidence_kind": "research_paper",
+      "title": "マルメノール潟湖と流域の統合観測データの記述論文が公開",
+      "summary_ja": "Scientific Dataの掲載日を記録。原著のData availabilityにNetCDF配布先のDOIが記載されている。",
+      "evidence_url": "https://www.nature.com/articles/s41597-026-09151-6",
+      "observed_at": "2026-12-29T08:43:10+09:00",
+      "mode": "live"
+    },
+    {
+      "id": "glcd250-mod-lake-chlorophyll-a--2026-12-24--research_publication",
+      "dataset_id": "glcd250-mod-lake-chlorophyll-a",
+      "date": "2026-12-24",
+      "type": "research_publication",
+      "date_basis": "paper_publication",
+      "evidence_kind": "research_paper",
+      "title": "GLCD250-MODのデータ記述プレプリントが公開",
+      "summary_ja": "ESSDの公開討論開始日を記録。Zenodoの配布は湖沼ID別の3部構成。",
+      "evidence_url": "https://essd.copernicus.org/preprints/essd-2026-776/",
+      "context_links": [
+        {
+          "label": "Zenodo 第2部",
+          "url": "https://zenodo.org/records/22912781",
+          "kind": "catalog"
+        },
+        {
+          "label": "Zenodo 第3部（原著の資料欄）",
+          "url": "https://zenodo.org/records/22913019",
+          "kind": "catalog"
+        }
+      ],
+      "observed_at": "2026-12-29T08:43:10+09:00",
+      "mode": "live"
+    },
+    {
+      "id": "g3p-global-groundwater-storage-anomalies-v112--2026-10-29--research_publication",
+      "dataset_id": "g3p-global-groundwater-storage-anomalies-v112",
+      "date": "2026-10-29",
+      "type": "research_publication",
+      "date_basis": "paper_publication",
+      "evidence_kind": "research_paper",
+      "title": "全球地下水貯留量偏差G3P v1.12の論文が掲載",
+      "summary_ja": "ESSDの論文掲載日を遡及記録。GFZのGravISでNetCDF格子と一部地域のCSVの配布案内を確認した。",
+      "evidence_url": "https://essd.copernicus.org/articles/18/7787/2026/",
+      "context_links": [
+        {
+          "label": "GFZ GravIS・地下水貯留量偏差",
+          "url": "https://gravis.gfz.de/gws",
+          "kind": "catalog"
+        }
+      ],
+      "observed_at": "2026-12-29T08:43:10+09:00",
+      "mode": "live"
     }
   ],
   "sources": [
@@ -8620,6 +9096,37 @@
       "new_datasets": 6,
       "new_events": 8,
       "note_ja": "12月21〜28日を重点に地球観測・環境、社会・人口、集計健康・死亡・医療を調べ、全15カテゴリーの現行件数を確認。東北農政局・宮城県・仙台市、国の公表一覧・e-Stat、WHO・英国ONS、Earth Engine・Copernicus・NSIDC、ESSD・Scientific Data・Zenodo、東北大学のプレスリリース、GeoInformatics・Geospectを探索。宮城県の推計人口と住民基本台帳の月報は、調査時点の公式ページが前月公表分のため12月28日公表予定分を保留。東北の市町村別水稲統計、都道府県別農業産出額・所得、労働力調査、介護サービス施設・事業所調査、英国ONSの月次死亡は既登録日を除外。CAMELS-RUは12月1日の原著公開と22日の訂正告知を別々に記録。ミーザ川河口、CAMELS-RU訂正版、完新世シミュレーションのデータDOIは一次資料で確認したがZenodo配布ページ本文を直接取得できなかった。Scientific Dataの中国日次気象データは個別データDOIの確認が取れず保留。12月28日予定の鉱工業出荷内訳表・総供給表11月分は公開結果を確認できず保留。元データの取得なし。"
+    },
+    {
+      "id": "daily-2026-12-29",
+      "day": "2026-12-29",
+      "observed_at": "2026-12-29T08:43:10+09:00",
+      "mode": "live",
+      "status": "completed_partial",
+      "window_start": "2026-12-22",
+      "window_end": "2026-12-29",
+      "sources_checked": [
+        "cdse",
+        "essd",
+        "estat",
+        "gee",
+        "geoinformatics",
+        "geospect",
+        "gsi",
+        "maff-tohoku",
+        "mhlw",
+        "miyagi",
+        "mlit",
+        "noaa",
+        "scientific-data",
+        "sendai",
+        "uk-ons",
+        "who",
+        "zenodo"
+      ],
+      "new_datasets": 7,
+      "new_events": 10,
+      "note_ja": "12月22〜29日を重点に地球観測・環境、社会・人口、集計健康・死亡・医療を確認し、全15カテゴリーの登録件数を照合。宮城県の12月28日公表の推計人口月報・年報と住民基本台帳月報、12月24日掲載の集計週報を確認。仙台市、東北農政局、厚労省・e-Stat、GSI・国交省、WHO・英国ONS、Earth Engine・Copernicus、ESSD・Scientific Data・Zenodo、GeoInformatics・Geospectを確認し、東北大学の研究発表も検索したが掲載一覧本文の直接取得はできなかった。NOAAのVGAC論文は既登録。中国の日次気象とマルメノール潟湖は原著でデータDOIを確定したがZenodo配布ページ本文は直接確認できず。商業動態統計の11月速報はe-Statの索引済み公式メタデータで公開時刻とExcel・PDFを確認、当該ページの直接再取得は不可。鉱工業出荷内訳表・総供給表11月分は公表結果を確認できず保留。10月29日のG3P論文は遡及発見。元データは取得していない。"
     }
   ]
 }
