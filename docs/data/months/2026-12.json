@@ -5541,6 +5541,318 @@
       },
       "first_seen_at": "2026-12-29T08:43:10+09:00",
       "last_verified_at": "2026-12-29T08:43:10+09:00"
+    },
+    {
+      "id": "sendai-census-2025-final-population",
+      "title": "仙台市の人口（確定値）",
+      "category": "population",
+      "publisher": "仙台市",
+      "provider": "仙台市",
+      "region": "Japan, Miyagi, Sendai",
+      "access_url": "https://www.city.sendai.jp/chosatoke/shise/toke/r7kokucho/kokusei2025_kakuhou.html",
+      "source_id": "sendai",
+      "identifier": null,
+      "access_status": "public",
+      "license": "統計情報せんだい利用規約による",
+      "spatial_coverage": "宮城県仙台市",
+      "resolution": "市全体・行政区と宮城／秋保の総合支所管内",
+      "temporal_coverage": "2025年10月1日現在。2020年との比較を掲載",
+      "format": "ウェブページ内の統計表",
+      "tags": [
+        "国勢調査",
+        "仙台市",
+        "総合支所",
+        "世帯数",
+        "人口分母"
+      ],
+      "summary_ja": "2025年国勢調査の確定人口と世帯数を仙台市内の行政区別に掲載し、宮城・秋保の総合支所管内を区の内数として示す。",
+      "use_ja": "仙台市内の人口や世帯を分母にして、集計健康指標や施設アクセスの地域差を比較する際に使える。",
+      "status": "active",
+      "ja": {
+        "title": "仙台市の国勢調査確定人口・世帯数（2025年、総合支所管内を含む）",
+        "coverage": "宮城県仙台市",
+        "resolution": "市全体・行政区と宮城／秋保の総合支所管内",
+        "period": "2025年10月1日現在。2020年との比較を掲載",
+        "format": "ウェブページ内の統計表",
+        "tags": [
+          "国勢調査",
+          "仙台市",
+          "総合支所",
+          "世帯数",
+          "人口分母"
+        ],
+        "caution": "総合支所管内の値は行政区の内数。市全体に集計するときは二重加算しない。"
+      },
+      "first_seen_at": "2026-12-30T08:46:02+09:00",
+      "last_verified_at": "2026-12-30T08:46:02+09:00"
+    },
+    {
+      "id": "gsi-airborne-laser-point-cloud",
+      "title": "点群データ",
+      "category": "terrain",
+      "publisher": "国土地理院",
+      "provider": "国土地理院の購入案内",
+      "region": "Japan",
+      "access_url": "https://web1.gsi.go.jp/gazochosa/tengun.html",
+      "source_id": "gsi",
+      "identifier": null,
+      "access_status": "public_metadata",
+      "license": "刊行範囲・仕様は公開。点群本体は有償・受注生産。成果の使用条件は提供元で確認",
+      "spatial_coverage": "日本の刊行済み地域。対象は提供元の範囲図で確認",
+      "resolution": "取得密度は1平方メートルあたり4点以上。3次メッシュのファイルを2次メッシュ単位で提供",
+      "temporal_coverage": "測量時期は地域による。今回の範囲拡大は2026年12月28日",
+      "format": "LAZ形式（LAS 1.2の圧縮）",
+      "tags": [
+        "航空レーザー",
+        "点群",
+        "標高",
+        "建物",
+        "植生",
+        "刊行範囲"
+      ],
+      "summary_ja": "航空レーザー測量で得た地表・建物・植生などの三次元点群。含まれる属性には高さ、色情報、反射強度、簡易分類がある。",
+      "use_ja": "小地域で地形や建物・植生の高さを把握し、浸水や緑地曝露を評価する際の基礎資料として使える。",
+      "status": "active",
+      "ja": {
+        "title": "国土地理院の航空レーザー点群（刊行範囲・購入案内）",
+        "coverage": "日本の刊行済み地域。対象は提供元の範囲図で確認",
+        "resolution": "取得密度は1平方メートルあたり4点以上。3次メッシュのファイルを2次メッシュ単位で提供",
+        "period": "測量時期は地域による。今回の範囲拡大は2026年12月28日",
+        "format": "LAZ形式（LAS 1.2の圧縮）",
+        "tags": [
+          "航空レーザー",
+          "点群",
+          "標高",
+          "建物",
+          "植生",
+          "刊行範囲"
+        ],
+        "caution": "建物・植生などの表層面を含む。地表標高に使うときは点の分類や標高基準を確認する。"
+      },
+      "first_seen_at": "2026-12-30T08:46:02+09:00",
+      "last_verified_at": "2026-12-30T08:46:02+09:00"
+    },
+    {
+      "id": "jp-pension-insurance-business-statistics",
+      "title": "厚生年金保険・国民年金事業統計",
+      "category": "socioeconomic",
+      "publisher": "厚生労働省",
+      "provider": "e-Stat",
+      "region": "Japan",
+      "access_url": "https://www.e-stat.go.jp/stat-search/files?layout=normal&toukei=00450463",
+      "source_id": "estat",
+      "identifier": "00450463",
+      "access_status": "public",
+      "license": "利用条件は配布先で確認",
+      "spatial_coverage": "日本全国",
+      "resolution": "全国・都道府県など。年金種別と表によって異なる",
+      "temporal_coverage": "月報と年報。今回確認した月報は2026年8月分",
+      "format": "Excel形式の統計表",
+      "tags": [
+        "社会保障",
+        "年金",
+        "受給者",
+        "都道府県",
+        "高齢化"
+      ],
+      "summary_ja": "厚生年金・国民年金の被保険者や受給者、年金支給状況を毎月・毎年集計し、一部を都道府県別に公表する。",
+      "use_ja": "地域の社会保障の状況を記述し、高齢者の健康指標を比較する際の背景情報にできる。",
+      "status": "active",
+      "ja": {
+        "title": "厚生年金・国民年金の被保険者・受給者などの事業統計",
+        "coverage": "日本全国",
+        "resolution": "全国・都道府県など。年金種別と表によって異なる",
+        "period": "月報と年報。今回確認した月報は2026年8月分",
+        "format": "Excel形式の統計表",
+        "tags": [
+          "社会保障",
+          "年金",
+          "受給者",
+          "都道府県",
+          "高齢化"
+        ],
+        "caution": "年金制度の対象者の統計。居住する全高齢者の規模や所得を直接示さない。表ごとの集計定義を確認する。"
+      },
+      "first_seen_at": "2026-12-30T08:46:02+09:00",
+      "last_verified_at": "2026-12-30T08:46:02+09:00"
+    },
+    {
+      "id": "jp-industrial-shipments-and-total-supply",
+      "title": "鉱工業出荷内訳表・総供給表",
+      "category": "socioeconomic",
+      "publisher": "経済産業省",
+      "provider": "e-Stat",
+      "region": "Japan",
+      "access_url": "https://www.e-stat.go.jp/stat-search/files?layout=dataset&toukei=00550333",
+      "source_id": "estat",
+      "identifier": "00550333",
+      "access_status": "public",
+      "license": "利用条件は配布先で確認",
+      "spatial_coverage": "日本全国の鉱工業活動",
+      "resolution": "全国時系列。業種別・財別の指数",
+      "temporal_coverage": "月次。2020年基準の原指数表は2018年1月から、今回確認した更新は2026年11月分",
+      "format": "Excel形式の時系列表",
+      "tags": [
+        "鉱工業",
+        "出荷",
+        "輸出",
+        "輸入",
+        "供給指数"
+      ],
+      "summary_ja": "国内向け・輸出向け出荷を業種・財別に把握し、国内向け出荷と輸入から鉱工業品の国内総供給指数を示す。",
+      "use_ja": "地域別の環境・健康指標に現れた長期変動を検討する際、全国の景気や産業活動の背景指標として使える。",
+      "status": "active",
+      "ja": {
+        "title": "国内・輸出向け出荷と鉱工業総供給の指数（2020年基準）",
+        "coverage": "日本全国の鉱工業活動",
+        "resolution": "全国時系列。業種別・財別の指数",
+        "period": "月次。2020年基準の原指数表は2018年1月から、今回確認した更新は2026年11月分",
+        "format": "Excel形式の時系列表",
+        "tags": [
+          "鉱工業",
+          "出荷",
+          "輸出",
+          "輸入",
+          "供給指数"
+        ],
+        "caution": "全国指数は地域の事業所生産や排出量を示さない。地域研究で使う場合は地域別の指標を別に用意する。"
+      },
+      "first_seen_at": "2026-12-30T08:46:02+09:00",
+      "last_verified_at": "2026-12-30T08:46:02+09:00"
+    },
+    {
+      "id": "uk-ukhsa-weekly-all-cause-mortality",
+      "title": "Weekly all-cause mortality surveillance: 2026 to 2027",
+      "category": "health",
+      "publisher": "UK Health Security Agency",
+      "provider": "GOV.UK",
+      "region": "United Kingdom",
+      "access_url": "https://www.gov.uk/government/statistics/weekly-all-cause-mortality-surveillance-2026-to-2027",
+      "source_id": "uk-ukhsa",
+      "identifier": null,
+      "access_status": "public",
+      "license": "Open Government Licence v3.0（別記部分を除く）",
+      "spatial_coverage": "英国",
+      "resolution": "イングランドは地域別・年齢階級別の集計を掲載。ウェールズ、スコットランド、北アイルランドは各国の全年齢集計",
+      "temporal_coverage": "週次。12月24日公表の第52週号は2026年第48週までを判定",
+      "format": "ウェブ報告書内の集計表・図",
+      "tags": [
+        "全死因死亡",
+        "超過死亡",
+        "週次",
+        "年齢階級",
+        "イングランド"
+      ],
+      "summary_ja": "週ごとの全死因死亡を季節的な予測値と比較し、基準を上回るシグナルを地域・年齢層などの集計で公表する。",
+      "use_ja": "猛暑や寒波などの期間と全死因死亡のシグナルを照合し、地域ごとの追加調査時期を絞る際に使える。",
+      "status": "active",
+      "ja": {
+        "title": "英国の週次全死因死亡監視（UKHSA、2026〜2027年）",
+        "coverage": "英国",
+        "resolution": "イングランドは地域別・年齢階級別の集計を掲載。ウェールズ、スコットランド、北アイルランドは各国の全年齢集計",
+        "period": "週次。12月24日公表の第52週号は2026年第48週までを判定",
+        "format": "ウェブ報告書内の集計表・図",
+        "tags": [
+          "全死因死亡",
+          "超過死亡",
+          "週次",
+          "年齢階級",
+          "イングランド"
+        ],
+        "caution": "速報の死亡数には登録遅れによる不確実性がある。地域表の警戒シグナルを死亡数や率と混同しない。"
+      },
+      "first_seen_at": "2026-12-30T08:46:02+09:00",
+      "last_verified_at": "2026-12-30T08:46:02+09:00"
+    },
+    {
+      "id": "modis-viirs-ocean-cloud-droplet-number",
+      "title": "Harmonized MODIS-VIIRS Global Ocean Cloud Droplet Number Concentration Long-Term Dataset",
+      "category": "climate",
+      "publisher": "Jiarui Ge et al.",
+      "provider": "Zenodo",
+      "region": "Global oceans",
+      "access_url": "https://doi.org/10.5281/zenodo.24974832",
+      "source_id": "essd",
+      "identifier": "10.5281/zenodo.24974832",
+      "access_status": "unknown",
+      "license": "原著でデータDOIを確認。Zenodo配布ページ本文は直接確認できず、利用条件は要確認",
+      "spatial_coverage": "全球の海洋上",
+      "resolution": "緯度・経度1度格子",
+      "temporal_coverage": "2003〜2023年",
+      "format": "配布先で確認",
+      "tags": [
+        "雲粒",
+        "海洋",
+        "衛星観測",
+        "気候",
+        "エーロゾル"
+      ],
+      "summary_ja": "重複観測期間を使ってMODISの雲粒数濃度推定をVIIRSと整合させ、全球海洋の長期系列を作成した。",
+      "use_ja": "沿岸地域の気候・環境曝露研究で、海洋上の雲とエーロゾルの相互作用を長期的な背景として比較できる。",
+      "status": "active",
+      "ja": {
+        "title": "全球海洋の雲粒数濃度（MODIS・VIIRS統合）",
+        "coverage": "全球の海洋上",
+        "resolution": "緯度・経度1度格子",
+        "period": "2003〜2023年",
+        "format": "配布先で確認",
+        "tags": [
+          "雲粒",
+          "海洋",
+          "衛星観測",
+          "気候",
+          "エーロゾル"
+        ],
+        "caution": "海洋上の雲粒数濃度の推定であり、陸上の地表付近の粒子状物質濃度には直接対応しない。"
+      },
+      "first_seen_at": "2026-12-30T08:46:02+09:00",
+      "last_verified_at": "2026-12-30T08:46:02+09:00"
+    },
+    {
+      "id": "modis-tir-global-dust-aod-coarse-diameter",
+      "title": "A 23-year (2003–2025) record of global aerosol optical depth at 10 μm and coarse-mode effective diameter retrieved from Terra/Aqua MODIS thermal infrared observations",
+      "category": "air",
+      "publisher": "Jianyu Zheng et al.",
+      "provider": "Zenodo",
+      "region": "Global",
+      "access_url": "https://doi.org/10.5281/zenodo.24185843",
+      "source_id": "essd",
+      "identifier": "10.5281/zenodo.24185843",
+      "access_status": "unknown",
+      "license": "原著でデータDOIを確認。Zenodo配布ページ本文は直接確認できず、利用条件は要確認",
+      "spatial_coverage": "全球の陸域・海域",
+      "resolution": "0.5度格子、日次・月次",
+      "temporal_coverage": "2003〜2025年",
+      "format": "配布先で確認",
+      "tags": [
+        "ダスト",
+        "黄砂",
+        "エーロゾル",
+        "光学的厚さ",
+        "粗大粒子",
+        "日次"
+      ],
+      "summary_ja": "Terra・AquaのMODIS熱赤外観測から、ダストの10 µm域での光学的厚さと粗大粒子の有効直径を推定した。",
+      "use_ja": "黄砂や砂じんの広域輸送日の候補を特定し、地上観測や地域集計の呼吸器指標と照合する際に使える。",
+      "status": "active",
+      "ja": {
+        "title": "全球の日次・月次ダスト光学的厚さと粗大粒子の有効直径（MODIS）",
+        "coverage": "全球の陸域・海域",
+        "resolution": "0.5度格子、日次・月次",
+        "period": "2003〜2025年",
+        "format": "配布先で確認",
+        "tags": [
+          "ダスト",
+          "黄砂",
+          "エーロゾル",
+          "光学的厚さ",
+          "粗大粒子",
+          "日次"
+        ],
+        "caution": "大気柱全体を対象とする衛星推定。地上のPM濃度を直接示さないため、地上観測や気象データと併用する。"
+      },
+      "first_seen_at": "2026-12-30T08:46:02+09:00",
+      "last_verified_at": "2026-12-30T08:46:02+09:00"
     }
   ],
   "events": [
@@ -8389,6 +8701,118 @@
       ],
       "observed_at": "2026-12-29T08:43:10+09:00",
       "mode": "live"
+    },
+    {
+      "id": "sendai-census-2025-final-population--2026-12-25--data_update",
+      "dataset_id": "sendai-census-2025-final-population",
+      "date": "2026-12-25",
+      "type": "data_update",
+      "date_basis": "official_posting",
+      "evidence_kind": "official_statistics",
+      "title": "仙台市が2025年国勢調査の確定値に総合支所管内の集計を追加",
+      "summary_ja": "市と行政区の集計に宮城・秋保の総合支所管内の人口・世帯数が追加された。",
+      "evidence_url": "https://www.city.sendai.jp/chosatoke/shise/toke/r7kokucho/kokusei2025_kakuhou.html",
+      "context_links": [
+        {
+          "label": "市の12月25日付更新案内",
+          "url": "https://www.city.sendai.jp/chosatoke/shise/toke/",
+          "kind": "catalog"
+        }
+      ],
+      "observed_at": "2026-12-30T08:46:02+09:00",
+      "mode": "live"
+    },
+    {
+      "id": "gsi-airborne-laser-point-cloud--2026-12-28--data_update",
+      "dataset_id": "gsi-airborne-laser-point-cloud",
+      "date": "2026-12-28",
+      "type": "data_update",
+      "date_basis": "official_release",
+      "evidence_kind": "catalog",
+      "title": "国土地理院が航空レーザー点群の刊行範囲を拡大",
+      "summary_ja": "近畿・中国・九州・沖縄県で初めて刊行し、北海道・関東などでも範囲を拡大した。刊行範囲は公開、点群本体は有償提供。",
+      "evidence_url": "https://web1.gsi.go.jp/gazochosa/tengun.html",
+      "context_links": [
+        {
+          "label": "12月24日付発表",
+          "url": "https://web1.gsi.go.jp/gazochosa/gazochosa61011.html",
+          "kind": "press_release"
+        }
+      ],
+      "observed_at": "2026-12-30T08:46:02+09:00",
+      "mode": "live"
+    },
+    {
+      "id": "jp-pension-insurance-business-statistics--2026-12-28--data_update",
+      "dataset_id": "jp-pension-insurance-business-statistics",
+      "date": "2026-12-28",
+      "type": "data_update",
+      "date_basis": "official_posting",
+      "evidence_kind": "official_statistics",
+      "title": "厚生年金・国民年金事業月報の2026年8月分を掲載",
+      "summary_ja": "e-Statで12月28日公表と、都道府県別の国民年金支給状況の表を確認した。",
+      "evidence_url": "https://www.e-stat.go.jp/stat-search/files?kikan=00450&layout=dataset&stat_infid=000040550638",
+      "observed_at": "2026-12-30T08:46:02+09:00",
+      "mode": "live"
+    },
+    {
+      "id": "jp-industrial-shipments-and-total-supply--2026-12-28--data_update",
+      "dataset_id": "jp-industrial-shipments-and-total-supply",
+      "date": "2026-12-28",
+      "type": "data_update",
+      "date_basis": "official_posting",
+      "evidence_kind": "official_statistics",
+      "title": "鉱工業出荷内訳表・総供給表の2026年11月分を掲載",
+      "summary_ja": "前回は公表結果を確認できなかったが、今回e-Statの財別時系列表のメタデータで11月分と12月28日公表を確認した。",
+      "evidence_url": "https://www.e-stat.go.jp/stat-search/files?cycle=0&layout=datalist&month=24101210&stat_infid=000040160672&tclass1=000001214742&tclass2=000001214744&tclass3val=0&toukei=00550333&tstat=000001214740&year=20260",
+      "context_links": [
+        {
+          "label": "公表予定情報",
+          "url": "https://www.e-stat.go.jp/release-calendar/detail/00550333/202612280850",
+          "kind": "catalog"
+        }
+      ],
+      "observed_at": "2026-12-30T08:46:02+09:00",
+      "mode": "live"
+    },
+    {
+      "id": "uk-ukhsa-weekly-all-cause-mortality--2026-12-24--data_update",
+      "dataset_id": "uk-ukhsa-weekly-all-cause-mortality",
+      "date": "2026-12-24",
+      "type": "data_update",
+      "date_basis": "official_posting",
+      "evidence_kind": "official_statistics",
+      "title": "英国の週次全死因死亡監視が2026年第52週号を公表",
+      "summary_ja": "第48週（11月29日まで）の全死因死亡を、イングランドの地域別や英国各国などの集計で報告した。",
+      "evidence_url": "https://www.gov.uk/government/statistics/weekly-all-cause-mortality-surveillance-2026-to-2027/weekly-all-cause-mortality-surveillance-week-52-2026-report-up-to-week-48-2026-data",
+      "observed_at": "2026-12-30T08:46:02+09:00",
+      "mode": "live"
+    },
+    {
+      "id": "modis-viirs-ocean-cloud-droplet-number--2026-12-24--research_publication",
+      "dataset_id": "modis-viirs-ocean-cloud-droplet-number",
+      "date": "2026-12-24",
+      "type": "research_publication",
+      "date_basis": "paper_publication",
+      "evidence_kind": "research_paper",
+      "title": "衛星間で統合した海洋雲粒数濃度のプレプリントを公開",
+      "summary_ja": "ESSDの公開討論開始日を記録。原著の資料欄でデータDOIを確認した。",
+      "evidence_url": "https://essd.copernicus.org/preprints/essd-2026-1067/",
+      "observed_at": "2026-12-30T08:46:02+09:00",
+      "mode": "live"
+    },
+    {
+      "id": "modis-tir-global-dust-aod-coarse-diameter--2026-12-23--research_publication",
+      "dataset_id": "modis-tir-global-dust-aod-coarse-diameter",
+      "date": "2026-12-23",
+      "type": "research_publication",
+      "date_basis": "paper_publication",
+      "evidence_kind": "research_paper",
+      "title": "全球ダストの光学的厚さ・粗大粒子径のプレプリントを公開",
+      "summary_ja": "ESSDの公開討論開始日を記録。原著の資料欄でデータDOIを確認した。",
+      "evidence_url": "https://essd.copernicus.org/preprints/essd-2026-1024/",
+      "observed_at": "2026-12-30T08:46:02+09:00",
+      "mode": "live"
     }
   ],
   "sources": [
@@ -8479,6 +8903,19 @@
       ],
       "status": "checked",
       "last_checked_at": "2026-12-20T08:41:52+09:00"
+    },
+    {
+      "id": "uk-ukhsa",
+      "name": "UK Health Security Agency",
+      "name_ja": "英国保健安全保障庁",
+      "scope": "United Kingdom",
+      "url": "https://www.gov.uk/government/statistics/weekly-all-cause-mortality-surveillance-2026-to-2027",
+      "kind": "Official statistics",
+      "topics": [
+        "health"
+      ],
+      "status": "checked",
+      "last_checked_at": "2026-12-30T08:46:02+09:00"
     }
   ],
   "runs": [
@@ -9127,6 +9564,37 @@
       "new_datasets": 7,
       "new_events": 10,
       "note_ja": "12月22〜29日を重点に地球観測・環境、社会・人口、集計健康・死亡・医療を確認し、全15カテゴリーの登録件数を照合。宮城県の12月28日公表の推計人口月報・年報と住民基本台帳月報、12月24日掲載の集計週報を確認。仙台市、東北農政局、厚労省・e-Stat、GSI・国交省、WHO・英国ONS、Earth Engine・Copernicus、ESSD・Scientific Data・Zenodo、GeoInformatics・Geospectを確認し、東北大学の研究発表も検索したが掲載一覧本文の直接取得はできなかった。NOAAのVGAC論文は既登録。中国の日次気象とマルメノール潟湖は原著でデータDOIを確定したがZenodo配布ページ本文は直接確認できず。商業動態統計の11月速報はe-Statの索引済み公式メタデータで公開時刻とExcel・PDFを確認、当該ページの直接再取得は不可。鉱工業出荷内訳表・総供給表11月分は公表結果を確認できず保留。10月29日のG3P論文は遡及発見。元データは取得していない。"
+    },
+    {
+      "id": "daily-2026-12-30",
+      "day": "2026-12-30",
+      "observed_at": "2026-12-30T08:46:02+09:00",
+      "mode": "live",
+      "status": "completed_partial",
+      "window_start": "2026-12-23",
+      "window_end": "2026-12-30",
+      "sources_checked": [
+        "cdse",
+        "essd",
+        "estat",
+        "gee",
+        "geoinformatics",
+        "geospect",
+        "gsi",
+        "gspatial",
+        "maff-tohoku",
+        "mhlw",
+        "miyagi",
+        "scientific-data",
+        "sendai",
+        "uk-ons",
+        "uk-ukhsa",
+        "who",
+        "zenodo"
+      ],
+      "new_datasets": 7,
+      "new_events": 7,
+      "note_ja": "12月23〜30日を重点に、地球観測・環境、社会・人口、集計健康・死亡・医療を確認し、15カテゴリーの登録件数を照合。宮城県・仙台市、東北農政局、厚労省・e-Stat、国土地理院・G空間情報センター、WHO・英国ONS・UKHSA、Earth Engine・Copernicus、ESSD・Scientific Data・Zenodo、GeoInformatics・Geospect、東北大学地球科学系の研究発表を確認。国土地理院点群は12月24日の発表と12月28日の実際の刊行を区別し、有償条件を明記。前回保留した鉱工業出荷内訳表・総供給表はe-Statの索引済み公式メタデータにより11月分の公表を確認。鉱工業と年金の個別表ページは直接の再取得ができず、各統計の配布一覧は閲覧できた。海洋雲粒と全球ダストは原著の資料欄でデータDOIを確認したがZenodoの配布ページ本文は直接確認できず。遡及探索した英国UK-Flow15の12月18日論文は既登録。ギリシャ地籍拡大の記事は対象地域の公式な配布更新を確定できず保留。元データの取得なし。"
     }
   ]
 }

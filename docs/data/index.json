@@ -4,7 +4,7 @@
     "2026-11",
     "2026-12"
   ],
-  "updated_at": "2026-12-29T08:43:10+09:00",
+  "updated_at": "2026-12-30T08:46:02+09:00",
   "datasets": [
     {
       "id": "agbref-global-forest-biomass-reference",
@@ -687,6 +687,14 @@
       "access_url": "https://developers.google.com/earth-engine/datasets/catalog/projects_climate-and-sustainability_assets_gem-15_v1_1"
     },
     {
+      "id": "gsi-airborne-laser-point-cloud",
+      "title": "点群データ",
+      "publisher": "国土地理院",
+      "category": "terrain",
+      "identifier": null,
+      "access_url": "https://web1.gsi.go.jp/gazochosa/tengun.html"
+    },
+    {
       "id": "gsi-dem",
       "title": "基盤地図情報・数値標高モデル（DEM）",
       "publisher": "国土地理院",
@@ -1071,6 +1079,14 @@
       "access_url": "https://www.stat.go.jp/data/joukyou/12.html"
     },
     {
+      "id": "jp-industrial-shipments-and-total-supply",
+      "title": "鉱工業出荷内訳表・総供給表",
+      "publisher": "経済産業省",
+      "category": "socioeconomic",
+      "identifier": "00550333",
+      "access_url": "https://www.e-stat.go.jp/stat-search/files?layout=dataset&toukei=00550333"
+    },
+    {
       "id": "jp-labour-force-survey",
       "title": "労働力調査（基本集計・詳細集計）",
       "publisher": "総務省統計局",
@@ -1213,6 +1229,14 @@
       "category": "socioeconomic",
       "identifier": null,
       "access_url": "https://www.mhlw.go.jp/stf/houdou/newpage_00246.html"
+    },
+    {
+      "id": "jp-pension-insurance-business-statistics",
+      "title": "厚生年金保険・国民年金事業統計",
+      "publisher": "厚生労働省",
+      "category": "socioeconomic",
+      "identifier": "00450463",
+      "access_url": "https://www.e-stat.go.jp/stat-search/files?layout=normal&toukei=00450463"
     },
     {
       "id": "jp-pharmacy-medias",
@@ -1607,6 +1631,22 @@
       "access_url": "https://doi.org/10.5281/zenodo.17354864"
     },
     {
+      "id": "modis-tir-global-dust-aod-coarse-diameter",
+      "title": "A 23-year (2003–2025) record of global aerosol optical depth at 10 μm and coarse-mode effective diameter retrieved from Terra/Aqua MODIS thermal infrared observations",
+      "publisher": "Jianyu Zheng et al.",
+      "category": "air",
+      "identifier": "10.5281/zenodo.24185843",
+      "access_url": "https://doi.org/10.5281/zenodo.24185843"
+    },
+    {
+      "id": "modis-viirs-ocean-cloud-droplet-number",
+      "title": "Harmonized MODIS-VIIRS Global Ocean Cloud Droplet Number Concentration Long-Term Dataset",
+      "publisher": "Jiarui Ge et al.",
+      "category": "climate",
+      "identifier": "10.5281/zenodo.24974832",
+      "access_url": "https://doi.org/10.5281/zenodo.24974832"
+    },
+    {
       "id": "morse-misa-estuary-compound-flood",
       "title": "MORSE River–Coastal Monitoring Dataset and Compound Event Catalogue for the Misa River Estuary (Italy), 2022–2026",
       "publisher": "A. Baldoni et al.",
@@ -1919,6 +1959,14 @@
       "access_url": "https://doi.org/10.1594/PANGAEA.997223"
     },
     {
+      "id": "sendai-census-2025-final-population",
+      "title": "仙台市の人口（確定値）",
+      "publisher": "仙台市",
+      "category": "population",
+      "identifier": null,
+      "access_url": "https://www.city.sendai.jp/chosatoke/shise/toke/r7kokucho/kokusei2025_kakuhou.html"
+    },
+    {
       "id": "sendai-chome-age",
       "title": "仙台市 町名別年齢別住民基本台帳人口",
       "publisher": "仙台市",
@@ -2181,6 +2229,14 @@
       "category": "health",
       "identifier": null,
       "access_url": "https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/datasets/weeklyprovisionalfiguresondeathsregisteredinenglandandwales"
+    },
+    {
+      "id": "uk-ukhsa-weekly-all-cause-mortality",
+      "title": "Weekly all-cause mortality surveillance: 2026 to 2027",
+      "publisher": "UK Health Security Agency",
+      "category": "health",
+      "identifier": null,
+      "access_url": "https://www.gov.uk/government/statistics/weekly-all-cause-mortality-surveillance-2026-to-2027"
     },
     {
       "id": "us-agricultural-liming",
@@ -2482,6 +2538,7 @@
     "google-aef-custom-v1-samples--2026-12-02--catalog_added",
     "google-gem15-v1--2026-10-13--catalog_added",
     "google-gem15-v11--2026-12-10--catalog_added",
+    "gsi-airborne-laser-point-cloud--2026-12-28--data_update",
     "gsi-dem--2026-03-07--access_update",
     "gsi-dem--2026-10-07--correction",
     "gsi-fgd--2026-03-07--access_update",
@@ -2561,6 +2618,7 @@
     "jp-forest-pest-damage--2026-12-25--data_update",
     "jp-general-survey-working-conditions--2026-12-18--data_update",
     "jp-household-consumption-expenditure-survey--2026-12-08--data_update",
+    "jp-industrial-shipments-and-total-supply--2026-12-28--data_update",
     "jp-labour-force-survey--2026-12-01--data_update",
     "jp-labour-force-survey--2026-12-25--data_update",
     "jp-labour-union-basic-survey--2026-12-24--data_update",
@@ -2583,6 +2641,7 @@
     "jp-ndb-opendata-12-monthly--2026-10-06--new_version",
     "jp-ndb-opendata-12-monthly--2026-10-16--correction",
     "jp-pension-contribution-rate--2026-11-27--data_update",
+    "jp-pension-insurance-business-statistics--2026-12-28--data_update",
     "jp-pharmacy-medias--2026-11-27--data_update",
     "jp-pharmacy-medias--2026-12-25--data_update",
     "jp-pluvial-inundation--2026-05-19--data_update",
@@ -2652,6 +2711,8 @@
     "miyagi-shellfish-toxin-monitoring--2026-12-22--data_update",
     "miyagi-vital-statistics-final--2026-01-09--data_update",
     "mlawind--2026-11-02--research_publication",
+    "modis-tir-global-dust-aod-coarse-diameter--2026-12-23--research_publication",
+    "modis-viirs-ocean-cloud-droplet-number--2026-12-24--research_publication",
     "morse-misa-estuary-compound-flood--2026-12-23--research_publication",
     "naip-chm--2026-06-05--research_publication",
     "nasa-viirs-deep-blue-noaa20-v2--2026-09-23--catalog_added",
@@ -2697,6 +2758,7 @@
     "potsdam-soil-moisture--2026-03-05--research_publication",
     "rhine-duesseldorf-multibeam-bathymetry--2026-10-13--new_dataset",
     "rhine-duesseldorf-multibeam-bathymetry--2026-12-18--research_publication",
+    "sendai-census-2025-final-population--2026-12-25--data_update",
     "sendai-chome-age--2026-10-14--data_update",
     "sendai-disaster-hazard-maps--2026-12-14--new_version",
     "sendai-health-yearbook--2026-06-04--data_update",
@@ -2735,6 +2797,7 @@
     "uk-ons-monthly-death-registrations--2026-12-17--data_update",
     "uk-ons-weekly-death-registrations--2026-12-09--data_update",
     "uk-ons-weekly-death-registrations--2026-12-16--data_update",
+    "uk-ukhsa-weekly-all-cause-mortality--2026-12-24--data_update",
     "us-agricultural-liming--2026-11-24--research_publication",
     "us-census-idb--2026-11-05--data_update",
     "us-tiger-block-groups-2026--2026-12-15--catalog_added",
@@ -2791,6 +2854,7 @@
     "daily-2026-12-27",
     "daily-2026-12-28",
     "daily-2026-12-29",
+    "daily-2026-12-30",
     "initialize-2026-11-26"
   ]
 }
