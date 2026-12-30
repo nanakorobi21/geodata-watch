@@ -5853,6 +5853,270 @@
       },
       "first_seen_at": "2026-12-30T08:46:02+09:00",
       "last_verified_at": "2026-12-30T08:46:02+09:00"
+    },
+    {
+      "id": "jp-seasonal-influenza-sentinel-weekly",
+      "title": "インフルエンザ（鳥インフルエンザ及び新型インフルエンザ等感染症を除く。）",
+      "category": "health",
+      "publisher": "国立健康危機管理研究機構",
+      "provider": "国立健康危機管理研究機構",
+      "region": "Japan",
+      "access_url": "https://id-info.jihs.go.jp/surveillance/idwr/article/influenza/article.html",
+      "source_id": "jihs-influenza",
+      "identifier": null,
+      "access_status": "public",
+      "license": "利用条件は配布先で確認",
+      "spatial_coverage": "日本全国（宮城県を含む）",
+      "resolution": "全国・都道府県別の定点集計",
+      "temporal_coverage": "週次。確認した第51週は2026年12月14〜20日",
+      "format": "速報はPDF、都道府県別報告はExcel",
+      "tags": [
+        "季節性インフルエンザ",
+        "定点報告",
+        "週次",
+        "都道府県",
+        "宮城県"
+      ],
+      "summary_ja": "指定された医療機関からの季節性インフルエンザ報告を週ごとに集計し、都道府県別の表を公開する。",
+      "use_ja": "都道府県ごとの報告の季節性を比較し、気象や人口構成との関連を検討する際に使える。",
+      "status": "active",
+      "ja": {
+        "title": "日本の季節性インフルエンザ定点報告（都道府県別・週次）",
+        "coverage": "日本全国（宮城県を含む）",
+        "resolution": "全国・都道府県別の定点集計",
+        "period": "週次。確認した第51週は2026年12月14〜20日",
+        "format": "速報はPDF、都道府県別報告はExcel",
+        "tags": [
+          "季節性インフルエンザ",
+          "定点報告",
+          "週次",
+          "都道府県",
+          "宮城県"
+        ],
+        "caution": "定点当たり報告数は住民全体の罹患率とは異なる。2025年第15週に定点数が変更され、変更前後の比較には注意が必要。"
+      },
+      "first_seen_at": "2026-12-31T08:58:13+09:00",
+      "last_verified_at": "2026-12-31T08:58:13+09:00"
+    },
+    {
+      "id": "jp-agricultural-price-index",
+      "title": "農業物価統計調査",
+      "category": "socioeconomic",
+      "publisher": "農林水産省",
+      "provider": "農林水産省・e-Stat",
+      "region": "Japan",
+      "access_url": "https://www.maff.go.jp/j/tokei/kouhyou/noubukka/",
+      "source_id": "estat",
+      "identifier": "00500204",
+      "access_status": "public",
+      "license": "利用条件は配布先で確認",
+      "spatial_coverage": "日本全国",
+      "resolution": "全国の農業物価指数。品目・類別の集計",
+      "temporal_coverage": "月次。今回確認した速報は2026年11月",
+      "format": "Excel形式の統計表",
+      "tags": [
+        "農業物価",
+        "農産物",
+        "生産資材",
+        "月次",
+        "食料価格"
+      ],
+      "summary_ja": "農業経営体が販売する農産物と購入する生産資材の価格動向を、2020年を基準とする指数で示す。",
+      "use_ja": "食品価格や農業地域の経済状況を扱う研究で、全国の価格変動を背景指標として参照できる。",
+      "status": "active",
+      "ja": {
+        "title": "農産物販売価格・農業生産資材価格の指数（2020年基準）",
+        "coverage": "日本全国",
+        "resolution": "全国の農業物価指数。品目・類別の集計",
+        "period": "月次。今回確認した速報は2026年11月",
+        "format": "Excel形式の統計表",
+        "tags": [
+          "農業物価",
+          "農産物",
+          "生産資材",
+          "月次",
+          "食料価格"
+        ],
+        "caution": "農業段階の価格指数で、小売店の価格や世帯が実際に負担した食費とは異なる。"
+      },
+      "first_seen_at": "2026-12-31T08:58:13+09:00",
+      "last_verified_at": "2026-12-31T08:58:13+09:00"
+    },
+    {
+      "id": "jp-livestock-distribution-meat",
+      "title": "畜産物流通調査・食肉流通統計",
+      "category": "socioeconomic",
+      "publisher": "農林水産省",
+      "provider": "農林水産省・e-Stat",
+      "region": "Japan",
+      "access_url": "https://www.maff.go.jp/j/tokei/kouhyou/tikusan_ryutu/",
+      "source_id": "estat",
+      "identifier": "00500227",
+      "access_status": "public",
+      "license": "利用条件は配布先で確認",
+      "spatial_coverage": "日本全国",
+      "resolution": "全国集計。地域・調査卸売市場の表は提供区分による",
+      "temporal_coverage": "月次。今回確認した速報は2026年11月",
+      "format": "Excel形式の統計表",
+      "tags": [
+        "食肉",
+        "卸売市場",
+        "食品流通",
+        "月次",
+        "取引価格"
+      ],
+      "summary_ja": "と畜場での処理頭数や食肉卸売市場での取引数量・価格などを集計する。",
+      "use_ja": "食料供給や価格変動を把握し、地域の食環境に関する指標を解釈するときの背景情報として使える。",
+      "status": "active",
+      "ja": {
+        "title": "食肉の処理・卸売取引統計（畜産物流通調査）",
+        "coverage": "日本全国",
+        "resolution": "全国集計。地域・調査卸売市場の表は提供区分による",
+        "period": "月次。今回確認した速報は2026年11月",
+        "format": "Excel形式の統計表",
+        "tags": [
+          "食肉",
+          "卸売市場",
+          "食品流通",
+          "月次",
+          "取引価格"
+        ],
+        "caution": "処理場や調査対象市場の実績であり、居住地別の消費量を表さない。表ごとの対象市場・地域区分を確認する。"
+      },
+      "first_seen_at": "2026-12-31T08:58:13+09:00",
+      "last_verified_at": "2026-12-31T08:58:13+09:00"
+    },
+    {
+      "id": "global-station-daily-surface-heat-fluxes",
+      "title": "A global site-scale dataset of daily surface heat fluxes produced from in-situ observations and machine learning approach",
+      "category": "climate",
+      "publisher": "Jiang Lu et al.",
+      "provider": "Zenodo",
+      "region": "Global",
+      "access_url": "https://doi.org/10.5281/zenodo.24468549",
+      "source_id": "scientific-data",
+      "identifier": "10.5281/zenodo.24468549",
+      "access_status": "unknown",
+      "license": "CC BY 4.0（原著のData availabilityに記載。Zenodo配布ページ本文は直接未確認）",
+      "spatial_coverage": "世界のNOAA GSOD気象観測4,933地点",
+      "resolution": "気象観測地点単位、日次",
+      "temporal_coverage": "2001年1月1日〜2024年12月31日",
+      "format": "MATLAB v7.3形式のファイル",
+      "tags": [
+        "地表熱収支",
+        "顕熱",
+        "潜熱",
+        "日次",
+        "気象観測地点"
+      ],
+      "summary_ja": "気象観測と機械学習を用いて、地表から大気に伝わる顕熱と蒸発・蒸散に伴う潜熱の日平均を推定する。",
+      "use_ja": "暑熱研究で、気温とは別に地表の熱配分や乾燥の影響を地点間で比較する際に使える。",
+      "status": "active",
+      "ja": {
+        "title": "世界4,933地点の日次地表熱フラックス推定（2001〜2024年）",
+        "coverage": "世界のNOAA GSOD気象観測4,933地点",
+        "resolution": "気象観測地点単位、日次",
+        "period": "2001年1月1日〜2024年12月31日",
+        "format": "MATLAB v7.3形式のファイル",
+        "tags": [
+          "地表熱収支",
+          "顕熱",
+          "潜熱",
+          "日次",
+          "気象観測地点"
+        ],
+        "caution": "モデルで推定した地点値。現地の直接測定値や格子データとして扱わず、地点ごとの欠測や土地被覆を確認する。"
+      },
+      "first_seen_at": "2026-12-31T08:58:13+09:00",
+      "last_verified_at": "2026-12-31T08:58:13+09:00"
+    },
+    {
+      "id": "qinghai-tibet-permafrost-active-layer-moisture-90m",
+      "title": "90 m Active Layer Moisture Dataset for the Qinghai–Tibet Plateau Permafrost Region（2009-2024）",
+      "category": "soil",
+      "publisher": "Erji Du et al.",
+      "provider": "National Cryosphere Desert Data Center (NCDDC)",
+      "region": "Qinghai–Tibet Plateau",
+      "access_url": "https://doi.org/10.12072/ncdc.permafrost.db7312.2026",
+      "source_id": "essd",
+      "identifier": "10.12072/ncdc.permafrost.db7312.2026",
+      "access_status": "unknown",
+      "license": "原著のData availabilityでデータDOIを確認。配布本文・利用条件は要確認",
+      "spatial_coverage": "青蔵高原の永久凍土域",
+      "resolution": "90 m格子",
+      "temporal_coverage": "2009〜2024年の現地標本を基にした代表値",
+      "format": "GeoTIFF形式。適用範囲の補助レイヤーを同梱",
+      "tags": [
+        "永久凍土",
+        "土壌水分",
+        "活動層",
+        "青蔵高原",
+        "地表環境"
+      ],
+      "summary_ja": "季節的に融ける活動層全体の平均体積含水率を、現地標本と複数の推定モデルから地図化した。",
+      "use_ja": "地域ごとの地表湿潤環境を把握し、水文や地表温度を用いた地域比較を補助できる。",
+      "status": "active",
+      "ja": {
+        "title": "青蔵高原の永久凍土域における活動層水分の推定（90 m）",
+        "coverage": "青蔵高原の永久凍土域",
+        "resolution": "90 m格子",
+        "period": "2009〜2024年の現地標本を基にした代表値",
+        "format": "GeoTIFF形式。適用範囲の補助レイヤーを同梱",
+        "tags": [
+          "永久凍土",
+          "土壌水分",
+          "活動層",
+          "青蔵高原",
+          "地表環境"
+        ],
+        "caution": "年ごとの変動を表す時系列ではない。適用範囲マスクの外は推定誤差が大きいため、画素単位の解釈を避ける。"
+      },
+      "first_seen_at": "2026-12-31T08:58:13+09:00",
+      "last_verified_at": "2026-12-31T08:58:13+09:00"
+    },
+    {
+      "id": "bering-chukchi-sea-ice-zooplankton-observations",
+      "title": "Satellite, in-situ hydrography and zooplankton data in the north Bering Sea in 2008, 2017, 2018 and 2023",
+      "category": "ecology",
+      "publisher": "Shino Kumagai et al.",
+      "provider": "Zenodo",
+      "region": "Northern Bering Sea and Southern Chukchi Sea",
+      "access_url": "https://doi.org/10.5281/zenodo.20674535",
+      "source_id": "tohoku-univ-press",
+      "identifier": "10.5281/zenodo.20674535",
+      "access_status": "unknown",
+      "license": "原著のData accessibilityでデータDOIを確認。Zenodo配布ページ本文・利用条件は要確認",
+      "spatial_coverage": "ベーリング海北部・チュクチ海南部の研究対象海域",
+      "resolution": "現地観測地点。衛星変数の格子等は配布先で確認",
+      "temporal_coverage": "2008年、2017年、2018年、2023年の夏季調査",
+      "format": "配布先で確認",
+      "tags": [
+        "海氷",
+        "動物プランクトン",
+        "底層水温",
+        "北極海",
+        "海洋生態"
+      ],
+      "summary_ja": "海氷融解時期などの衛星指標と、現地の水温・海洋環境・動物プランクトンの観測をまとめた。",
+      "use_ja": "沿岸生態や水産資源の変化と、地域の生業・食環境を結び付ける研究の環境側の資料として使える。",
+      "status": "active",
+      "ja": {
+        "title": "ベーリング海北部・チュクチ海南部の海氷・水温・動物プランクトン観測",
+        "coverage": "ベーリング海北部・チュクチ海南部の研究対象海域",
+        "resolution": "現地観測地点。衛星変数の格子等は配布先で確認",
+        "period": "2008年、2017年、2018年、2023年の夏季調査",
+        "format": "配布先で確認",
+        "tags": [
+          "海氷",
+          "動物プランクトン",
+          "底層水温",
+          "北極海",
+          "海洋生態"
+        ],
+        "caution": "対象は4調査年で連続時系列ではない。地点・調査時期の差に留意して海域を比較する。"
+      },
+      "first_seen_at": "2026-12-31T08:58:13+09:00",
+      "last_verified_at": "2026-12-31T08:58:13+09:00"
     }
   ],
   "events": [
@@ -8813,6 +9077,130 @@
       "evidence_url": "https://essd.copernicus.org/preprints/essd-2026-1024/",
       "observed_at": "2026-12-30T08:46:02+09:00",
       "mode": "live"
+    },
+    {
+      "id": "jp-seasonal-influenza-sentinel-weekly--2026-12-25--data_update",
+      "dataset_id": "jp-seasonal-influenza-sentinel-weekly",
+      "date": "2026-12-25",
+      "type": "data_update",
+      "date_basis": "official_posting",
+      "evidence_kind": "official_statistics",
+      "title": "季節性インフルエンザの2026年第51週の都道府県別集計を公表",
+      "summary_ja": "国立健康危機管理研究機構の掲載日と、第51週の都道府県別Excelへの配布案内を確認した。",
+      "evidence_url": "https://id-info.jihs.go.jp/surveillance/idwr/article/influenza/article.html",
+      "context_links": [
+        {
+          "label": "厚生労働省の公表資料一覧",
+          "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou01/houdou_00025.html",
+          "kind": "catalog"
+        }
+      ],
+      "observed_at": "2026-12-31T08:58:13+09:00",
+      "mode": "live"
+    },
+    {
+      "id": "jp-agricultural-price-index--2026-12-28--data_update",
+      "dataset_id": "jp-agricultural-price-index",
+      "date": "2026-12-28",
+      "type": "data_update",
+      "date_basis": "official_posting",
+      "evidence_kind": "official_statistics",
+      "title": "農業物価指数の2026年11月速報を公表",
+      "summary_ja": "農林水産省の公表一覧とe-Statで、対象月と公表日を確認した。",
+      "evidence_url": "https://www.e-stat.go.jp/stat-search/files?bunya_l=07&layout=dataset&stat_infid=000040387164&toukei=00500204",
+      "context_links": [
+        {
+          "label": "農林水産省の配布案内",
+          "url": "https://www.maff.go.jp/j/tokei/kouhyou/noubukka/",
+          "kind": "catalog"
+        }
+      ],
+      "observed_at": "2026-12-31T08:58:13+09:00",
+      "mode": "live"
+    },
+    {
+      "id": "jp-livestock-distribution-meat--2026-12-28--data_update",
+      "dataset_id": "jp-livestock-distribution-meat",
+      "date": "2026-12-28",
+      "type": "data_update",
+      "date_basis": "official_posting",
+      "evidence_kind": "official_statistics",
+      "title": "食肉流通統計の2026年11月速報を公表",
+      "summary_ja": "e-Statの公式メタデータで、食肉流通統計の対象月・公表時刻とExcelの案内を確認した。",
+      "evidence_url": "https://www.e-stat.go.jp/stat-search/files?layout=dataset&stat_infid=000040370457&toukei=00500227",
+      "context_links": [
+        {
+          "label": "e-Stat月別結果の一覧",
+          "url": "https://www.e-stat.go.jp/stat-search/files?kikan=00500&layout=dataset&toukei=00500227&tstat=000001044816",
+          "kind": "catalog"
+        }
+      ],
+      "observed_at": "2026-12-31T08:58:13+09:00",
+      "mode": "live"
+    },
+    {
+      "id": "global-station-daily-surface-heat-fluxes--2026-12-23--research_publication",
+      "dataset_id": "global-station-daily-surface-heat-fluxes",
+      "date": "2026-12-23",
+      "type": "research_publication",
+      "date_basis": "paper_publication",
+      "evidence_kind": "research_paper",
+      "title": "世界4,933地点の日次地表熱フラックスの記述論文が掲載",
+      "summary_ja": "Scientific Dataの掲載日を記録。原著にデータDOI、MATLABファイル構成とCC BY 4.0の記載がある。",
+      "evidence_url": "https://www.nature.com/articles/s41597-026-09108-9",
+      "observed_at": "2026-12-31T08:58:13+09:00",
+      "mode": "live"
+    },
+    {
+      "id": "qinghai-tibet-permafrost-active-layer-moisture-90m--2026-12-08--research_publication",
+      "dataset_id": "qinghai-tibet-permafrost-active-layer-moisture-90m",
+      "date": "2026-12-08",
+      "type": "research_publication",
+      "date_basis": "paper_publication",
+      "evidence_kind": "research_paper",
+      "title": "青蔵高原の活動層水分90 m推定データの論文を掲載",
+      "summary_ja": "ESSDの論文掲載日を遡及登録。原著のData availabilityに格子データのDOIと適用範囲マスクが記載された。",
+      "evidence_url": "https://essd.copernicus.org/articles/18/9453/2026/",
+      "observed_at": "2026-12-31T08:58:13+09:00",
+      "mode": "live"
+    },
+    {
+      "id": "bering-chukchi-sea-ice-zooplankton-observations--2026-12-18--research_publication",
+      "dataset_id": "bering-chukchi-sea-ice-zooplankton-observations",
+      "date": "2026-12-18",
+      "type": "research_publication",
+      "date_basis": "paper_publication",
+      "evidence_kind": "research_paper",
+      "title": "ベーリング海・チュクチ海の海氷変動と動物プランクトンの研究論文が掲載",
+      "summary_ja": "Elementaの掲載日を遡及記録。論文のData accessibilityに衛星・現地観測データのZenodo DOIが記載された。",
+      "evidence_url": "https://doi.org/10.1525/elementa.2026.00008",
+      "observed_at": "2026-12-31T08:58:13+09:00",
+      "mode": "live"
+    },
+    {
+      "id": "bering-chukchi-sea-ice-zooplankton-observations--2026-12-24--research_announcement",
+      "dataset_id": "bering-chukchi-sea-ice-zooplankton-observations",
+      "date": "2026-12-24",
+      "type": "research_announcement",
+      "date_basis": "announcement",
+      "evidence_kind": "press_release",
+      "title": "東北大学などが海氷変動と動物プランクトンの研究成果を発表",
+      "summary_ja": "研究成果の発表日を記録。原著は12月18日に掲載済み。",
+      "evidence_url": "https://www.tohoku.ac.jp/japanese/2026/12/press20261224-01-zooplankton.html",
+      "context_links": [
+        {
+          "label": "JAMSTECの発表",
+          "url": "https://www.jamstec.go.jp/j/about/press_release/20261224/",
+          "kind": "press_release"
+        },
+        {
+          "label": "原著とデータ配布先の案内",
+          "url": "https://doi.org/10.1525/elementa.2026.00008",
+          "kind": "research_paper"
+        }
+      ],
+      "observed_at": "2026-12-31T08:58:13+09:00",
+      "mode": "live"
     }
   ],
   "sources": [
@@ -8916,6 +9304,34 @@
       ],
       "status": "checked",
       "last_checked_at": "2026-12-30T08:46:02+09:00"
+    },
+    {
+      "id": "jihs-influenza",
+      "name": "Japan Institute for Health Security seasonal influenza surveillance",
+      "name_ja": "国立健康危機管理研究機構・季節性インフルエンザ定点報告",
+      "scope": "Japan",
+      "url": "https://id-info.jihs.go.jp/surveillance/idwr/article/influenza/article.html",
+      "kind": "Official statistics",
+      "topics": [
+        "health"
+      ],
+      "status": "checked",
+      "last_checked_at": "2026-12-31T08:58:13+09:00"
+    },
+    {
+      "id": "tohoku-univ-press",
+      "name": "Tohoku University research news",
+      "name_ja": "東北大学・プレスリリースと研究成果",
+      "scope": "Japan / Global",
+      "url": "https://www.tohoku.ac.jp/japanese/news/index.html",
+      "kind": "Research announcements",
+      "topics": [
+        "ecology",
+        "climate",
+        "water"
+      ],
+      "status": "checked",
+      "last_checked_at": "2026-12-31T08:58:13+09:00"
     }
   ],
   "runs": [
@@ -9595,6 +10011,36 @@
       "new_datasets": 7,
       "new_events": 7,
       "note_ja": "12月23〜30日を重点に、地球観測・環境、社会・人口、集計健康・死亡・医療を確認し、15カテゴリーの登録件数を照合。宮城県・仙台市、東北農政局、厚労省・e-Stat、国土地理院・G空間情報センター、WHO・英国ONS・UKHSA、Earth Engine・Copernicus、ESSD・Scientific Data・Zenodo、GeoInformatics・Geospect、東北大学地球科学系の研究発表を確認。国土地理院点群は12月24日の発表と12月28日の実際の刊行を区別し、有償条件を明記。前回保留した鉱工業出荷内訳表・総供給表はe-Statの索引済み公式メタデータにより11月分の公表を確認。鉱工業と年金の個別表ページは直接の再取得ができず、各統計の配布一覧は閲覧できた。海洋雲粒と全球ダストは原著の資料欄でデータDOIを確認したがZenodoの配布ページ本文は直接確認できず。遡及探索した英国UK-Flow15の12月18日論文は既登録。ギリシャ地籍拡大の記事は対象地域の公式な配布更新を確定できず保留。元データの取得なし。"
+    },
+    {
+      "id": "daily-2026-12-31",
+      "day": "2026-12-31",
+      "observed_at": "2026-12-31T08:58:13+09:00",
+      "mode": "live",
+      "status": "completed_partial",
+      "window_start": "2026-12-24",
+      "window_end": "2026-12-31",
+      "sources_checked": [
+        "cdse",
+        "essd",
+        "estat",
+        "gee",
+        "geoinformatics",
+        "geospect",
+        "jihs-influenza",
+        "maff-tohoku",
+        "mhlw",
+        "miyagi",
+        "nsidc",
+        "scientific-data",
+        "sendai",
+        "tohoku-univ-press",
+        "who",
+        "zenodo"
+      ],
+      "new_datasets": 6,
+      "new_events": 7,
+      "note_ja": "12月24〜31日を重点に、地球観測・環境、社会・人口、集計健康・死亡・医療を確認し、15カテゴリーの登録状況を照合。宮城県・仙台市、東北農政局、厚労省・国立健康危機管理研究機構・e-Stat、WHOとスコットランド国立記録局、Earth Engine・Copernicus・NSIDC、ESSD・Scientific Data・Elementa、東北大学・JAMSTEC、GeoInformatics・Geospectを確認。宮城県推計人口・仙台市国勢調査・介護給付費の対象更新は既登録。12月23日の熱フラックス論文、18日の動物プランクトン論文、8日の活動層水分論文は遡及登録。東北大学の24日発表は論文掲載と分けて記録。研究データ3件は一次資料で配布DOIを確認したが、配布ページ本文は直接確認できず。食肉流通の個別ページは直接の再取得ができず、索引済みの公式メタデータと月別結果一覧で確認。中国南部の森林インベントリは個別配布先を確定できず保留。元データの取得なし。"
     }
   ]
 }

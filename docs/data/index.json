@@ -4,7 +4,7 @@
     "2026-11",
     "2026-12"
   ],
-  "updated_at": "2026-12-30T08:46:02+09:00",
+  "updated_at": "2026-12-31T08:58:13+09:00",
   "datasets": [
     {
       "id": "agbref-global-forest-biomass-reference",
@@ -37,6 +37,14 @@
       "category": "climate",
       "identifier": "10.5281/zenodo.15479502",
       "access_url": "https://doi.org/10.5281/zenodo.15479502"
+    },
+    {
+      "id": "bering-chukchi-sea-ice-zooplankton-observations",
+      "title": "Satellite, in-situ hydrography and zooplankton data in the north Bering Sea in 2008, 2017, 2018 and 2023",
+      "publisher": "Shino Kumagai et al.",
+      "category": "ecology",
+      "identifier": "10.5281/zenodo.20674535",
+      "access_url": "https://doi.org/10.5281/zenodo.20674535"
     },
     {
       "id": "biopama-oil-palm-v12",
@@ -623,6 +631,14 @@
       "access_url": "https://doi.org/10.5281/zenodo.16953614"
     },
     {
+      "id": "global-station-daily-surface-heat-fluxes",
+      "title": "A global site-scale dataset of daily surface heat fluxes produced from in-situ observations and machine learning approach",
+      "publisher": "Jiang Lu et al.",
+      "category": "climate",
+      "identifier": "10.5281/zenodo.24468549",
+      "access_url": "https://doi.org/10.5281/zenodo.24468549"
+    },
+    {
       "id": "global-storm-surge",
       "title": "Global storm surges and extreme sea levels ERA5",
       "publisher": "Natalia Aleksandrova ほか",
@@ -911,6 +927,14 @@
       "access_url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html"
     },
     {
+      "id": "jp-agricultural-price-index",
+      "title": "農業物価統計調査",
+      "publisher": "農林水産省",
+      "category": "socioeconomic",
+      "identifier": "00500204",
+      "access_url": "https://www.maff.go.jp/j/tokei/kouhyou/noubukka/"
+    },
+    {
       "id": "jp-basic-living-2025",
       "title": "国民生活基礎調査（2025年）",
       "publisher": "厚生労働省",
@@ -1127,6 +1151,14 @@
       "access_url": "https://www.mhlw.go.jp/toukei/saikin/hw/life/life25/index.html"
     },
     {
+      "id": "jp-livestock-distribution-meat",
+      "title": "畜産物流通調査・食肉流通統計",
+      "publisher": "農林水産省",
+      "category": "socioeconomic",
+      "identifier": "00500227",
+      "access_url": "https://www.maff.go.jp/j/tokei/kouhyou/tikusan_ryutu/"
+    },
+    {
       "id": "jp-longterm-care-service-facility-survey",
       "title": "介護サービス施設・事業所調査",
       "publisher": "厚生労働省",
@@ -1341,6 +1373,14 @@
       "category": "urban",
       "identifier": "N13",
       "access_url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N13-2024.html"
+    },
+    {
+      "id": "jp-seasonal-influenza-sentinel-weekly",
+      "title": "インフルエンザ（鳥インフルエンザ及び新型インフルエンザ等感染症を除く。）",
+      "publisher": "国立健康危機管理研究機構",
+      "category": "health",
+      "identifier": null,
+      "access_url": "https://id-info.jihs.go.jp/surveillance/idwr/article/influenza/article.html"
     },
     {
       "id": "jp-social-security-attitudes-survey-2024",
@@ -1951,6 +1991,14 @@
       "access_url": "https://doi.org/10.23728/b2share.bxamy-4zh85"
     },
     {
+      "id": "qinghai-tibet-permafrost-active-layer-moisture-90m",
+      "title": "90 m Active Layer Moisture Dataset for the Qinghai–Tibet Plateau Permafrost Region（2009-2024）",
+      "publisher": "Erji Du et al.",
+      "category": "soil",
+      "identifier": "10.12072/ncdc.permafrost.db7312.2026",
+      "access_url": "https://doi.org/10.12072/ncdc.permafrost.db7312.2026"
+    },
+    {
       "id": "rhine-duesseldorf-multibeam-bathymetry",
       "title": "Multibeam bathymetry processed data (Kongsberg EM2040P MKII entire dataset) of SV DVOCEAN, Rhine River, Germany",
       "publisher": "Annika L. Walter et al.",
@@ -2452,6 +2500,8 @@
     "ait-global-no2--2026-05-05--research_publication",
     "arpa-i-insights-aerial-lidar--2026-12-18--research_announcement",
     "aus-tmy-mer-idw--2026-11-25--research_publication",
+    "bering-chukchi-sea-ice-zooplankton-observations--2026-12-18--research_publication",
+    "bering-chukchi-sea-ice-zooplankton-observations--2026-12-24--research_announcement",
     "biopama-oil-palm-v12--2026-10-21--catalog_added",
     "blendr-ocean-oxygen--2026-06-03--research_publication",
     "calember-meh-global-active-fire--2026-12-15--research_publication",
@@ -2531,6 +2581,7 @@
     "global-riverbed-grain-size-d50--2026-12-16--research_publication",
     "global-sla-30m--2026-11-27--research_publication",
     "global-snowmelt-onset--2026-08-14--research_publication",
+    "global-station-daily-surface-heat-fluxes--2026-12-23--research_publication",
     "global-storm-surge--2026-08-04--research_publication",
     "global-tbase--2026-10-09--research_publication",
     "globmap-ffp--2026-08-20--research_publication",
@@ -2590,6 +2641,7 @@
     "jaxa-gsmap-v9-operational--2026-11-17--catalog_added",
     "jp-accommodation-travel-statistics--2026-11-30--data_update",
     "jp-admin-n03--2026-04-24--data_update",
+    "jp-agricultural-price-index--2026-12-28--data_update",
     "jp-basic-living-2025--2026-07-15--data_update",
     "jp-building-renovation--2026-12-10--data_update",
     "jp-building-starts--2026-11-30--data_update",
@@ -2625,6 +2677,7 @@
     "jp-land-price-kouji--2026-03-18--data_update",
     "jp-landslide-zones--2026-05-19--data_update",
     "jp-life-table2025--2026-07-24--data_update",
+    "jp-livestock-distribution-meat--2026-12-28--data_update",
     "jp-longterm-care-service-facility-survey--2026-12-25--data_update",
     "jp-major-metropolitan-transport-census--2026-12-08--data_update",
     "jp-medical-medias--2026-11-27--data_update",
@@ -2666,6 +2719,7 @@
     "jp-retail-prices--2026-11-27--data_update",
     "jp-retail-prices--2026-12-25--data_update",
     "jp-road-n13--2026-04-01--data_update",
+    "jp-seasonal-influenza-sentinel-weekly--2026-12-25--data_update",
     "jp-social-security-attitudes-survey-2024--2026-12-22--data_update",
     "jp-social-security-attitudes-survey-2024--2026-12-23--catalog_added",
     "jp-social-welfare-facility-survey--2026-12-23--data_update",
@@ -2756,6 +2810,7 @@
     "parallelclim-westus--2026-11-26--research_publication",
     "plateau-models--2026-05-11--data_update",
     "potsdam-soil-moisture--2026-03-05--research_publication",
+    "qinghai-tibet-permafrost-active-layer-moisture-90m--2026-12-08--research_publication",
     "rhine-duesseldorf-multibeam-bathymetry--2026-10-13--new_dataset",
     "rhine-duesseldorf-multibeam-bathymetry--2026-12-18--research_publication",
     "sendai-census-2025-final-population--2026-12-25--data_update",
@@ -2855,6 +2910,7 @@
     "daily-2026-12-28",
     "daily-2026-12-29",
     "daily-2026-12-30",
+    "daily-2026-12-31",
     "initialize-2026-11-26"
   ]
 }
