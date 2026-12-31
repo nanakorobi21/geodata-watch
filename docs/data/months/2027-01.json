@@ -1,0 +1,392 @@
+{
+  "schema_version": 1,
+  "month": "2027-01",
+  "datasets": [
+    {
+      "id": "jp-nies-hazardous-air-pollutant-monitoring",
+      "title": "有害大気汚染物質調査結果",
+      "category": "air",
+      "publisher": "国立環境研究所",
+      "provider": "環境GIS＋",
+      "region": "Japan",
+      "access_url": "https://tenbou.nies.go.jp/gisplus/download.html",
+      "source_id": "nies",
+      "identifier": null,
+      "access_status": "public",
+      "license": "環境展望台の著作権・リンクに関する案内と、データ利用説明書を参照。",
+      "spatial_coverage": "日本全国の自治体が選定した測定地点",
+      "resolution": "測定局単位。年平均、月平均、検体値を掲載",
+      "temporal_coverage": "2000年度〜2024年度",
+      "format": "測定値と測定局の表データ。ファイル仕様は配布先の利用説明書を参照",
+      "tags": [
+        "有害大気汚染物質",
+        "ベンゼン",
+        "測定局",
+        "大気曝露"
+      ],
+      "summary_ja": "自治体が測定したベンゼンなどの有害大気汚染物質について、濃度の集計値、検体値、測定局情報を年度別に提供する。",
+      "use_ja": "測定局の位置と濃度を地域単位で集計し、長期曝露の地域差や健康指標との関連を調べる際の基礎資料に使える。",
+      "status": "active",
+      "ja": {
+        "title": "全国の有害大気汚染物質モニタリング",
+        "coverage": "日本全国の自治体が選定した測定地点",
+        "resolution": "測定局単位。年平均、月平均、検体値を掲載",
+        "period": "2000年度〜2024年度",
+        "format": "測定値と測定局の表データ。ファイル仕様は配布先の利用説明書を参照",
+        "tags": [
+          "有害大気汚染物質",
+          "ベンゼン",
+          "測定局",
+          "大気曝露"
+        ],
+        "caution": "一般環境、沿道、固定発生源周辺では測定局の選び方が異なる。局の属性と年度ごとの測定状況を確認する。"
+      },
+      "first_seen_at": "2027-01-01T08:57:53+09:00",
+      "last_verified_at": "2027-01-01T08:57:53+09:00"
+    },
+    {
+      "id": "gsi-active-fault-maps-25000",
+      "title": "1:25,000活断層図",
+      "category": "hazards",
+      "publisher": "国土地理院",
+      "provider": "地理院地図",
+      "region": "Japan",
+      "access_url": "https://www.gsi.go.jp/bousaichiri/active_fault.html",
+      "source_id": "gsi",
+      "identifier": null,
+      "access_status": "public",
+      "license": "国土地理院コンテンツ利用規約。出典の明示が必要。加工・複製時は測量成果の利用手続を確認。",
+      "spatial_coverage": "日本の刊行済み図郭。2026年12月の公開は青森県、山形県などを含む13面",
+      "resolution": "縮尺2万5千分の1。図郭単位",
+      "temporal_coverage": "図郭ごとに刊行・改訂。今回の公表は2026年12月22日",
+      "format": "ウェブ地図と地図タイル。図郭ごとの解説書はPDF形式",
+      "tags": [
+        "活断層",
+        "地震",
+        "青森県",
+        "山形県",
+        "地域防災"
+      ],
+      "summary_ja": "空中写真などの地形判読に基づき、活断層の位置と関連する地形を示した地図。",
+      "use_ja": "医療施設や人口分布と重ね、地震時の医療アクセスや避難支援を検討する際の基礎地図に使える。",
+      "status": "active",
+      "ja": {
+        "title": "国土地理院の1:25,000活断層図",
+        "coverage": "日本の刊行済み図郭。2026年12月の公開は青森県、山形県などを含む13面",
+        "resolution": "縮尺2万5千分の1。図郭単位",
+        "period": "図郭ごとに刊行・改訂。今回の公表は2026年12月22日",
+        "format": "ウェブ地図と地図タイル。図郭ごとの解説書はPDF形式",
+        "tags": [
+          "活断層",
+          "地震",
+          "青森県",
+          "山形県",
+          "地域防災"
+        ],
+        "caution": "図の整備範囲と凡例を確認する。断層線が表示されない場所もあり、線からの距離だけで被害を判断できない。"
+      },
+      "first_seen_at": "2027-01-01T08:57:53+09:00",
+      "last_verified_at": "2027-01-01T08:57:53+09:00"
+    },
+    {
+      "id": "whu-forest-inventory",
+      "title": "WHU-Forest",
+      "category": "vegetation",
+      "publisher": "Ningning Zhu et al.",
+      "provider": "Science Data Bank",
+      "region": "Guangxi, China",
+      "access_url": "https://doi.org/10.57760/sciencedb.01auk",
+      "source_id": "scientific-data",
+      "identifier": "10.57760/sciencedb.01auk",
+      "access_status": "unknown",
+      "license": "原著のData RecordsでデータDOIを確認。Science Data Bankの配布ページ本文と利用条件は要確認。",
+      "spatial_coverage": "中国・広西の14都市にある陸域林と沿岸マングローブの計45調査区",
+      "resolution": "調査区・個体木単位。多くの調査区は約1,000平方メートル",
+      "temporal_coverage": "調査区ごとの取得日は論文の補足表と配布先で確認",
+      "format": "LAS形式の点群、画像・動画、個体木・調査区の属性表",
+      "tags": [
+        "森林構造",
+        "樹高",
+        "樹種",
+        "航空レーザー",
+        "マングローブ"
+      ],
+      "summary_ja": "現地調査と地上・無人航空機レーザーなどを組み合わせ、樹高、幹径、主な樹種、樹齢や炭素量の推定に使える資料をまとめた。",
+      "use_ja": "植生曝露の評価に使う樹冠や樹高の推定手法を、異なる森林タイプで検証する参照データとして使える。",
+      "status": "active",
+      "ja": {
+        "title": "中国・広西の森林構造と樹種の調査データ（WHU-Forest）",
+        "coverage": "中国・広西の14都市にある陸域林と沿岸マングローブの計45調査区",
+        "resolution": "調査区・個体木単位。多くの調査区は約1,000平方メートル",
+        "period": "調査区ごとの取得日は論文の補足表と配布先で確認",
+        "format": "LAS形式の点群、画像・動画、個体木・調査区の属性表",
+        "tags": [
+          "森林構造",
+          "樹高",
+          "樹種",
+          "航空レーザー",
+          "マングローブ"
+        ],
+        "caution": "調査区別に利用できる観測手法が異なる。広西全域を連続的に覆うデータではない。"
+      },
+      "first_seen_at": "2027-01-01T08:57:53+09:00",
+      "last_verified_at": "2027-01-01T08:57:53+09:00"
+    },
+    {
+      "id": "amsr2-arctic-sea-ice-emission-v1",
+      "title": "AMSR2 Arctic Sea-Ice Emissivity and Emission Temperature Dataset, 2012–2025",
+      "category": "water",
+      "publisher": "Eui-Jong Kang",
+      "provider": "Zenodo",
+      "region": "Arctic Ocean north of 70° N",
+      "access_url": "https://doi.org/10.5281/zenodo.19491578",
+      "source_id": "essd",
+      "identifier": "10.5281/zenodo.19491578",
+      "access_status": "unknown",
+      "license": "原著のData availabilityでデータDOIとVersion 1を確認。Zenodoの配布ページ本文とデータ利用条件は要確認。",
+      "spatial_coverage": "北緯70度以北の北極海。海氷密接度95％以上の海域",
+      "resolution": "極方位ステレオ図法の25 km格子、日平均",
+      "temporal_coverage": "2012年12月〜2025年2月の各冬季（12〜2月）",
+      "format": "NetCDF形式",
+      "tags": [
+        "北極海",
+        "海氷",
+        "放射率",
+        "マイクロ波",
+        "衛星観測"
+      ],
+      "summary_ja": "衛星AMSR2のマイクロ波観測から、積雪と海氷の深さ方向の放射を考慮した放射率と放射温度を推定した。",
+      "use_ja": "北極圏の海氷環境の変化と沿岸集落の移動や生業を調べる研究で、広域の冬季環境を表す補助資料に使える。",
+      "status": "active",
+      "ja": {
+        "title": "AMSR2による北極海の冬季海氷放射率・放射温度（第1版）",
+        "coverage": "北緯70度以北の北極海。海氷密接度95％以上の海域",
+        "resolution": "極方位ステレオ図法の25 km格子、日平均",
+        "period": "2012年12月〜2025年2月の各冬季（12〜2月）",
+        "format": "NetCDF形式",
+        "tags": [
+          "北極海",
+          "海氷",
+          "放射率",
+          "マイクロ波",
+          "衛星観測"
+        ],
+        "caution": "海氷が密な冬季海域に限られる。沿岸の開水面や夏季の海氷状態には適用できない。"
+      },
+      "first_seen_at": "2027-01-01T08:57:53+09:00",
+      "last_verified_at": "2027-01-01T08:57:53+09:00"
+    },
+    {
+      "id": "fr-spf-weekly-all-cause-mortality",
+      "title": "Surveillance de la mortalité toutes causes",
+      "category": "health",
+      "publisher": "Santé publique France",
+      "provider": "SurSaUD®",
+      "region": "France",
+      "access_url": "https://www.santepubliquefrance.fr/surveillance-syndromique-sursaudr/mortalite",
+      "source_id": "fr-spf-mortality",
+      "identifier": null,
+      "access_status": "public",
+      "license": "週報PDFは公開。集計の再利用条件と機械可読データの提供は要確認。",
+      "spatial_coverage": "フランス全国と、週報に掲載される地域",
+      "resolution": "疫学週単位。全国・地域単位、年齢階級別の集計を含む",
+      "temporal_coverage": "2014年から週報を継続発行。各号の集計期間は図表を参照",
+      "format": "ウェブ掲載の週報と図表付きPDF形式",
+      "tags": [
+        "全死因死亡",
+        "超過死亡",
+        "フランス",
+        "年齢階級",
+        "週次統計"
+      ],
+      "summary_ja": "フランス公衆衛生庁が、全国・地域の全死因死亡数を年齢階級別に監視し、直近週の動向と通常範囲との比較を掲載する。",
+      "use_ja": "寒波や暑熱の時期に、年齢階級別の死亡動向を地域間で比較する際の集計資料として使える。",
+      "status": "active",
+      "ja": {
+        "title": "フランスの週次全死因死亡サーベイランス",
+        "coverage": "フランス全国と、週報に掲載される地域",
+        "resolution": "疫学週単位。全国・地域単位、年齢階級別の集計を含む",
+        "period": "2014年から週報を継続発行。各号の集計期間は図表を参照",
+        "format": "ウェブ掲載の週報と図表付きPDF形式",
+        "tags": [
+          "全死因死亡",
+          "超過死亡",
+          "フランス",
+          "年齢階級",
+          "週次統計"
+        ],
+        "caution": "直近週は集計の追加で変わり得る。住民登録に基づく死亡数と電子死亡証明の集計では対象範囲が異なる。"
+      },
+      "first_seen_at": "2027-01-01T08:57:53+09:00",
+      "last_verified_at": "2027-01-01T08:57:53+09:00"
+    }
+  ],
+  "events": [
+    {
+      "id": "fr-spf-weekly-all-cause-mortality--2026-12-30--data_update",
+      "dataset_id": "fr-spf-weekly-all-cause-mortality",
+      "date": "2026-12-30",
+      "type": "data_update",
+      "date_basis": "official_posting",
+      "evidence_kind": "official_statistics",
+      "title": "フランス全死因死亡サーベイランス 12月30日号",
+      "summary_ja": "年齢階級別の全死因死亡動向を全国・地域別に更新。直近週は速報で、電子死亡証明による集計は別に示される。",
+      "evidence_url": "https://inpes.santepubliquefrance.fr/surveillance-syndromique-sursaudr/surveillance-de-la-mortalite-toutes-causes-bulletin-du-30-decembre-2026",
+      "observed_at": "2027-01-01T08:57:53+09:00",
+      "mode": "live"
+    },
+    {
+      "id": "jp-accommodation-travel-statistics--2026-12-24--data_update",
+      "dataset_id": "jp-accommodation-travel-statistics",
+      "date": "2026-12-24",
+      "type": "data_update",
+      "date_basis": "official_posting",
+      "evidence_kind": "official_statistics",
+      "title": "宿泊旅行統計調査 2026年11月第1次速報・10月第2次速報",
+      "summary_ja": "宿泊者数や客室稼働率の速報を掲載。2026年から標本の層化基準が変わったため、前年比の解釈に注意が必要。",
+      "evidence_url": "https://www.mlit.go.jp/kankocho/news02_00109.html",
+      "observed_at": "2027-01-01T08:57:53+09:00",
+      "mode": "live",
+      "context_links": [
+        {
+          "label": "集計結果の配布入口",
+          "url": "https://www.mlit.go.jp/kankocho/tokei_hakusyo/shukuhakutokei.html",
+          "kind": "catalog"
+        }
+      ]
+    },
+    {
+      "id": "jp-nies-hazardous-air-pollutant-monitoring--2026-12-23--data_update",
+      "dataset_id": "jp-nies-hazardous-air-pollutant-monitoring",
+      "date": "2026-12-23",
+      "type": "data_update",
+      "date_basis": "catalog_entry",
+      "evidence_kind": "catalog",
+      "title": "環境GIS＋に有害大気汚染物質の2024年度データを追加",
+      "summary_ja": "国立環境研究所が2024年度の測定値を環境GIS＋に追加。各自治体による調査の実施日とは区別する。",
+      "evidence_url": "https://tenbou.nies.go.jp/gisplus/",
+      "observed_at": "2027-01-01T08:57:53+09:00",
+      "mode": "live",
+      "context_links": [
+        {
+          "label": "Geospectの更新一覧",
+          "url": "https://geospect.jp/updates/",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "id": "gsi-active-fault-maps-25000--2026-12-22--data_update",
+      "dataset_id": "gsi-active-fault-maps-25000",
+      "date": "2026-12-22",
+      "type": "data_update",
+      "date_basis": "official_release",
+      "evidence_kind": "official_research_data",
+      "title": "青森・山形などの1:25,000活断層図13面を公開",
+      "summary_ja": "青森の油川・黒石・五所川原、山形の古口などを含む13面を公開。一部の図郭は改訂版。",
+      "evidence_url": "https://www.gsi.go.jp/bousaichiri/afm_koukai_2026.html",
+      "observed_at": "2027-01-01T08:57:53+09:00",
+      "mode": "live",
+      "context_links": [
+        {
+          "label": "Geospectの更新一覧",
+          "url": "https://geospect.jp/updates/",
+          "kind": "news"
+        }
+      ]
+    },
+    {
+      "id": "whu-forest-inventory--2026-12-18--research_publication",
+      "dataset_id": "whu-forest-inventory",
+      "date": "2026-12-18",
+      "type": "research_publication",
+      "date_basis": "paper_publication",
+      "evidence_kind": "research_paper",
+      "title": "中国・広西の森林調査データを記述した論文が掲載",
+      "summary_ja": "Scientific Dataのデータ記述論文で45調査区の観測内容とScience Data BankのデータDOIを確認。配布ページ本文は未確認。",
+      "evidence_url": "https://www.nature.com/articles/s41597-026-09121-y",
+      "observed_at": "2027-01-01T08:57:53+09:00",
+      "mode": "live"
+    },
+    {
+      "id": "amsr2-arctic-sea-ice-emission-v1--2026-12-18--research_publication",
+      "dataset_id": "amsr2-arctic-sea-ice-emission-v1",
+      "date": "2026-12-18",
+      "type": "research_publication",
+      "date_basis": "paper_publication",
+      "evidence_kind": "research_paper",
+      "title": "北極海氷の放射率・放射温度を記述した論文が掲載",
+      "summary_ja": "Earth System Science Dataの論文で、冬季13シーズンの25 km格子データとZenodoのデータDOIを確認。配布ページ本文は未確認。",
+      "evidence_url": "https://essd.copernicus.org/articles/18/9715/2026/",
+      "observed_at": "2027-01-01T08:57:53+09:00",
+      "mode": "live"
+    },
+    {
+      "id": "eobs--2026-12-17--data_update",
+      "dataset_id": "eobs",
+      "date": "2026-12-17",
+      "type": "data_update",
+      "date_basis": "official_release",
+      "evidence_kind": "release_notes",
+      "title": "欧州の格子気象観測E-OBSの月次更新",
+      "summary_ja": "2026年11月分の月次配布を確認。格子は0.1度と0.25度で、非商用の研究・教育に利用が限られる。",
+      "evidence_url": "https://surfobs.climate.copernicus.eu/dataaccess/access_eobs_months.php",
+      "observed_at": "2027-01-01T08:57:53+09:00",
+      "mode": "live"
+    }
+  ],
+  "sources": [
+    {
+      "id": "fr-spf-mortality",
+      "name": "Santé publique France – Mortalité",
+      "name_ja": "フランス公衆衛生庁・全死因死亡サーベイランス",
+      "scope": "France",
+      "url": "https://www.santepubliquefrance.fr/surveillance-syndromique-sursaudr/mortalite",
+      "kind": "Official public health surveillance",
+      "topics": [
+        "health"
+      ],
+      "status": "checked",
+      "last_checked_at": "2027-01-01T08:57:53+09:00"
+    }
+  ],
+  "runs": [
+    {
+      "id": "daily-2027-01-01",
+      "day": "2027-01-01",
+      "observed_at": "2027-01-01T08:57:53+09:00",
+      "mode": "live",
+      "status": "completed_partial",
+      "window_start": "2026-12-25",
+      "window_end": "2027-01-01",
+      "sources_checked": [
+        "cdse",
+        "eobs",
+        "essd",
+        "estat",
+        "fr-spf-mortality",
+        "gee",
+        "geoinformatics",
+        "geospect",
+        "gsi",
+        "gspatial",
+        "maff-tohoku",
+        "mhlw",
+        "miyagi",
+        "mlit",
+        "nies",
+        "nsidc",
+        "scientific-data",
+        "sendai",
+        "tohoku-univ-press",
+        "uk-ons",
+        "uk-ukhsa",
+        "who",
+        "zenodo"
+      ],
+      "new_datasets": 5,
+      "new_events": 7,
+      "note_ja": "12月25日〜1月1日を重点に、地球観測・環境、社会・人口、集計健康・死亡・医療を調査。宮城県・仙台市・東北農政局、e-Stat・国交省・厚労省、国土地理院・国立環境研究所、フランス公衆衛生庁・UKHSA・ONS・WHO、Earth Engine・Copernicus・NSIDC、Scientific Data・ESSD、東北大学の発表、GeoInformatics・Geospectを横断し、15カテゴリーの登録状況を確認。宮城の人口・感染症週報、全国の求人・建築着工は対象更新を登録済み。宿泊統計・活断層図・有害大気・E-OBSとデータ論文2本は遡及確認。有害大気データのカタログ追加日、論文掲載日、今回観測日を区別。研究データ2件は一次資料で配布DOIを確認したが配布ページ本文・利用条件は未確認。高岡市の地番図は配布元を直接確認できず保留。元データは取得していない。"
+    }
+  ]
+}

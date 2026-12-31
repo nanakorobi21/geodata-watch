@@ -2,9 +2,10 @@
   "schema_version": 1,
   "months": [
     "2026-11",
-    "2026-12"
+    "2026-12",
+    "2027-01"
   ],
-  "updated_at": "2026-12-31T08:58:13+09:00",
+  "updated_at": "2027-01-01T08:57:53+09:00",
   "datasets": [
     {
       "id": "agbref-global-forest-biomass-reference",
@@ -21,6 +22,14 @@
       "category": "air",
       "identifier": "10.5281/zenodo.13842191",
       "access_url": "https://doi.org/10.5281/zenodo.13842191"
+    },
+    {
+      "id": "amsr2-arctic-sea-ice-emission-v1",
+      "title": "AMSR2 Arctic Sea-Ice Emissivity and Emission Temperature Dataset, 2012–2025",
+      "publisher": "Eui-Jong Kang",
+      "category": "water",
+      "identifier": "10.5281/zenodo.19491578",
+      "access_url": "https://doi.org/10.5281/zenodo.19491578"
     },
     {
       "id": "arpa-i-insights-aerial-lidar",
@@ -439,6 +448,14 @@
       "access_url": "https://doi.org/10.6084/m9.figshare.31249708"
     },
     {
+      "id": "fr-spf-weekly-all-cause-mortality",
+      "title": "Surveillance de la mortalité toutes causes",
+      "publisher": "Santé publique France",
+      "category": "health",
+      "identifier": null,
+      "access_url": "https://www.santepubliquefrance.fr/surveillance-syndromique-sursaudr/mortalite"
+    },
+    {
       "id": "french-research-fleet-gnss-iwv",
       "title": "Integrated Water Vapor contents from GNSS observations collected onboard research vessels of the French Oceanographic Fleet",
       "publisher": "Aurélie Panetier and Pierre Bosser",
@@ -701,6 +718,14 @@
       "category": "terrain",
       "identifier": "projects/climate-and-sustainability/assets/gem-15_v1_1",
       "access_url": "https://developers.google.com/earth-engine/datasets/catalog/projects_climate-and-sustainability_assets_gem-15_v1_1"
+    },
+    {
+      "id": "gsi-active-fault-maps-25000",
+      "title": "1:25,000活断層図",
+      "publisher": "国土地理院",
+      "category": "hazards",
+      "identifier": null,
+      "access_url": "https://www.gsi.go.jp/bousaichiri/active_fault.html"
     },
     {
       "id": "gsi-airborne-laser-point-cloud",
@@ -1253,6 +1278,14 @@
       "category": "health",
       "identifier": null,
       "access_url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000177221_00020.html"
+    },
+    {
+      "id": "jp-nies-hazardous-air-pollutant-monitoring",
+      "title": "有害大気汚染物質調査結果",
+      "publisher": "国立環境研究所",
+      "category": "air",
+      "identifier": null,
+      "access_url": "https://tenbou.nies.go.jp/gisplus/download.html"
     },
     {
       "id": "jp-pension-contribution-rate",
@@ -2471,6 +2504,14 @@
       "access_url": "https://www.who.int/publications/m/item/annexes-world-malaria-report-2026"
     },
     {
+      "id": "whu-forest-inventory",
+      "title": "WHU-Forest",
+      "publisher": "Ningning Zhu et al.",
+      "category": "vegetation",
+      "identifier": "10.57760/sciencedb.01auk",
+      "access_url": "https://doi.org/10.57760/sciencedb.01auk"
+    },
+    {
       "id": "worldpop-r2025a-100m",
       "title": "WorldPop Global Project Population Data (R2025A): Estimated Residential Population",
       "publisher": "WorldPop",
@@ -2498,6 +2539,7 @@
   "event_ids": [
     "agbref-global-forest-biomass-reference--2026-12-19--research_publication",
     "ait-global-no2--2026-05-05--research_publication",
+    "amsr2-arctic-sea-ice-emission-v1--2026-12-18--research_publication",
     "arpa-i-insights-aerial-lidar--2026-12-18--research_announcement",
     "aus-tmy-mer-idw--2026-11-25--research_publication",
     "bering-chukchi-sea-ice-zooplankton-observations--2026-12-18--research_publication",
@@ -2549,6 +2591,7 @@
     "eobs--2026-10-15--data_update",
     "eobs--2026-10-29--new_version",
     "eobs--2026-11-12--data_update",
+    "eobs--2026-12-17--data_update",
     "esa-biomass-v6--2026-05-05--catalog_added",
     "esa-cci-soil-moisture-combined-v092--2026-11-11--research_publication",
     "eu-med-karst-discharge--2026-11-24--research_publication",
@@ -2558,6 +2601,7 @@
     "fao-gaul-2025-l2--2026-09-23--catalog_added",
     "forest-disturbance-regimes--2026-08-18--research_publication",
     "fr-little-ice-age-glacier-inventory--2026-12-14--research_publication",
+    "fr-spf-weekly-all-cause-mortality--2026-12-30--data_update",
     "french-research-fleet-gnss-iwv--2026-12-17--research_publication",
     "g3p-global-groundwater-storage-anomalies-v112--2026-10-29--research_publication",
     "gdr-pom-global-ocean-daily--2026-12-23--research_publication",
@@ -2589,6 +2633,7 @@
     "google-aef-custom-v1-samples--2026-12-02--catalog_added",
     "google-gem15-v1--2026-10-13--catalog_added",
     "google-gem15-v11--2026-12-10--catalog_added",
+    "gsi-active-fault-maps-25000--2026-12-22--data_update",
     "gsi-airborne-laser-point-cloud--2026-12-28--data_update",
     "gsi-dem--2026-03-07--access_update",
     "gsi-dem--2026-10-07--correction",
@@ -2640,6 +2685,7 @@
     "japan-vital-monthly--2026-12-04--data_update",
     "jaxa-gsmap-v9-operational--2026-11-17--catalog_added",
     "jp-accommodation-travel-statistics--2026-11-30--data_update",
+    "jp-accommodation-travel-statistics--2026-12-24--data_update",
     "jp-admin-n03--2026-04-24--data_update",
     "jp-agricultural-price-index--2026-12-28--data_update",
     "jp-basic-living-2025--2026-07-15--data_update",
@@ -2693,6 +2739,7 @@
     "jp-ndb-opendata-11--2026-06-16--new_version",
     "jp-ndb-opendata-12-monthly--2026-10-06--new_version",
     "jp-ndb-opendata-12-monthly--2026-10-16--correction",
+    "jp-nies-hazardous-air-pollutant-monitoring--2026-12-23--data_update",
     "jp-pension-contribution-rate--2026-11-27--data_update",
     "jp-pension-insurance-business-statistics--2026-12-28--data_update",
     "jp-pharmacy-medias--2026-11-27--data_update",
@@ -2875,6 +2922,7 @@
     "who-score-health-data-2025--2026-12-17--research_announcement",
     "who-world-health-2026--2026-05-13--research_announcement",
     "who-world-malaria-2026-annexes--2026-12-09--new_version",
+    "whu-forest-inventory--2026-12-18--research_publication",
     "worldpop-r2025a-100m--2026-10-27--catalog_added",
     "worldpop-r2025a-100m--2026-11-27--access_update",
     "wri-drivers-forest-loss--2026-05-12--catalog_added",
@@ -2911,6 +2959,7 @@
     "daily-2026-12-29",
     "daily-2026-12-30",
     "daily-2026-12-31",
+    "daily-2027-01-01",
     "initialize-2026-11-26"
   ]
 }
