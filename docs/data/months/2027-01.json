@@ -219,6 +219,182 @@
       },
       "first_seen_at": "2027-01-01T08:57:53+09:00",
       "last_verified_at": "2027-01-01T08:57:53+09:00"
+    },
+    {
+      "id": "nsidc-amsr-global-land-parameters-v3",
+      "title": "Daily Global Land Parameters Derived from AMSR-E and AMSR2, Version 3",
+      "category": "soil",
+      "publisher": "NASA NSIDC DAAC / University of Montana",
+      "provider": "NSIDC",
+      "region": "Global land",
+      "access_url": "https://nsidc.org/data/nsidc-0451/versions/3",
+      "source_id": "nsidc",
+      "identifier": "10.5067/WPXUQ72A4484",
+      "access_status": "registration",
+      "license": "NASA Earthdataの取得経路ではEarthdata Loginを使用。引用と再利用条件は配布先で確認。",
+      "spatial_coverage": "全球陸域のうち降水・積雪・氷のない観測条件を満たす範囲",
+      "resolution": "25 km格子、日別",
+      "temporal_coverage": "2002年6月19日〜2023年12月31日（センサーの観測期間に依存）",
+      "format": "GeoTIFF形式（NSIDC掲載）",
+      "tags": [
+        "土壌水分",
+        "地表付近の気温",
+        "植生",
+        "マイクロ波",
+        "日別格子"
+      ],
+      "summary_ja": "衛星マイクロ波観測から表層土壌水分、地表付近の気温、植生光学的厚さなどを推定した長期格子データ。",
+      "use_ja": "渇水・高温の同時発生や農業地域の乾燥を把握し、地域集計の健康指標に対応づける環境変数として使える。",
+      "status": "active",
+      "ja": {
+        "title": "AMSR-E・AMSR2による全球日別の土壌水分・陸面環境（第3版）",
+        "coverage": "全球陸域のうち降水・積雪・氷のない観測条件を満たす範囲",
+        "resolution": "25 km格子、日別",
+        "period": "2002年6月19日〜2023年12月31日（センサーの観測期間に依存）",
+        "format": "GeoTIFF形式（NSIDC掲載）",
+        "tags": [
+          "土壌水分",
+          "地表付近の気温",
+          "植生",
+          "マイクロ波",
+          "日別格子"
+        ],
+        "caution": "積雪・降水などで推定対象外となる。欠測を乾燥と扱わず、25 km格子を個人や街区の曝露に直接割り当てない。"
+      },
+      "first_seen_at": "2027-01-02T08:46:03+09:00",
+      "last_verified_at": "2027-01-02T08:46:03+09:00"
+    },
+    {
+      "id": "europe-forest-understory-temperature-model-data",
+      "title": "Undisturbed forest canopies slow understory warming by more than one-third across Europe",
+      "category": "climate",
+      "publisher": "Stef Haesen et al.",
+      "provider": "Zenodo",
+      "region": "Europe",
+      "access_url": "https://doi.org/10.5281/zenodo.18390903",
+      "source_id": "zenodo",
+      "identifier": "10.5281/zenodo.18390903",
+      "access_status": "unknown",
+      "license": "原著にモデル実行用データのDOIが記載されている。配布ページ本文・データの利用条件は要確認。",
+      "spatial_coverage": "欧州の森林域を対象とする研究",
+      "resolution": "論文の推定格子は30 m。配布ファイルの空間単位は配布先で確認",
+      "temporal_coverage": "論文での復元対象は1984〜2023年の夏季",
+      "format": "配布先で確認",
+      "tags": [
+        "森林微気候",
+        "樹冠",
+        "夏季気温",
+        "暑熱曝露",
+        "欧州"
+      ],
+      "summary_ja": "林床近くの気温観測と樹冠被覆の変化を組み合わせ、欧州の森林内外の夏季気温差を推定した研究の再現用データ。",
+      "use_ja": "森林や緑地の暑熱緩和を評価するとき、樹冠下の気温を広域の気象データから見積もる方法の検討に使える。",
+      "status": "active",
+      "ja": {
+        "title": "欧州の森林下の夏季気温を推定するモデル用データ",
+        "coverage": "欧州の森林域を対象とする研究",
+        "resolution": "論文の推定格子は30 m。配布ファイルの空間単位は配布先で確認",
+        "period": "論文での復元対象は1984〜2023年の夏季",
+        "format": "配布先で確認",
+        "tags": [
+          "森林微気候",
+          "樹冠",
+          "夏季気温",
+          "暑熱曝露",
+          "欧州"
+        ],
+        "caution": "モデル実行に必要なデータのDOI。論文が示す30 mの推定結果が完成済みの地図として同梱されるかは配布先で確認する。"
+      },
+      "first_seen_at": "2027-01-02T08:46:03+09:00",
+      "last_verified_at": "2027-01-02T08:46:03+09:00"
+    },
+    {
+      "id": "uk-ukhsa-weekly-syndromic-surveillance",
+      "title": "Syndromic surveillance: weekly summaries for 2026",
+      "category": "health",
+      "publisher": "UK Health Security Agency",
+      "provider": "GOV.UK",
+      "region": "England",
+      "access_url": "https://www.gov.uk/government/publications/syndromic-surveillance-weekly-summaries-for-2026",
+      "source_id": "uk-ukhsa",
+      "identifier": null,
+      "access_status": "public",
+      "license": "Open Government Licence v3.0（別記および第三者の権利を除く）。",
+      "spatial_coverage": "英国イングランドを中心とする監視。対象地域は各監視系統の資料を参照",
+      "resolution": "疫学週ごとの集計。年齢階級別の動向や、監視系統ごとの地域集計を含む",
+      "temporal_coverage": "2026年の週報。第52週は2026年12月21〜27日",
+      "format": "週次概要はウェブ形式。監視系統ごとの詳しい週報へのリンクあり",
+      "tags": [
+        "症候群サーベイランス",
+        "救急外来",
+        "救急搬送",
+        "呼吸器感染症",
+        "週次統計"
+      ],
+      "summary_ja": "救急外来、かかりつけ医、NHS 111や救急搬送などの症候群別集計を、監視系統ごとに週次でまとめている。",
+      "use_ja": "寒波・暑熱や呼吸器感染症流行の前後に、診療や救急への需要がどう変化するかを調べる背景資料に使える。",
+      "status": "active",
+      "ja": {
+        "title": "英国保健安全保障庁の症候群サーベイランス週報（2026年）",
+        "coverage": "英国イングランドを中心とする監視。対象地域は各監視系統の資料を参照",
+        "resolution": "疫学週ごとの集計。年齢階級別の動向や、監視系統ごとの地域集計を含む",
+        "period": "2026年の週報。第52週は2026年12月21〜27日",
+        "format": "週次概要はウェブ形式。監視系統ごとの詳しい週報へのリンクあり",
+        "tags": [
+          "症候群サーベイランス",
+          "救急外来",
+          "救急搬送",
+          "呼吸器感染症",
+          "週次統計"
+        ],
+        "caution": "祝日や受診行動の変化、監視系統の対象施設の違いが指標に影響する。患者数の完全な集計として扱わない。"
+      },
+      "first_seen_at": "2027-01-02T08:46:03+09:00",
+      "last_verified_at": "2027-01-02T08:46:03+09:00"
+    },
+    {
+      "id": "euromomo-weekly-mortality",
+      "title": "EuroMOMO graphs and maps",
+      "category": "health",
+      "publisher": "EuroMOMO",
+      "provider": "EuroMOMO",
+      "region": "Europe and participating regions",
+      "access_url": "https://euromomo.eu/graphs-and-maps/",
+      "source_id": "euromomo",
+      "identifier": null,
+      "access_status": "public",
+      "license": "図表・論文での利用時はEuroMOMOの出典明示が必要。その他の再利用条件は配布先で確認。",
+      "spatial_coverage": "欧州諸国を中心とした参加国・地域。集計対象は週により異なる",
+      "resolution": "週別、年齢階級別の合算および国・地域別の標準化指標",
+      "temporal_coverage": "週次更新。利用可能な期間は各図表・指標の選択画面で確認",
+      "format": "ウェブ図表・地図と図表データのダウンロード。ファイル形式は配布先で確認",
+      "tags": [
+        "超過死亡",
+        "全死因死亡",
+        "欧州",
+        "年齢階級",
+        "週次統計"
+      ],
+      "summary_ja": "参加国・地域の全死因死亡を基に、年齢階級別の合算値、超過死亡と国・地域別の標準化指標を公開する。",
+      "use_ja": "暑熱・寒波などと死亡の時間的な対応を国・地域間で比較する際の集計指標として使える。",
+      "status": "reference",
+      "ja": {
+        "title": "欧州の週次全死因死亡・超過死亡（EuroMOMO）",
+        "coverage": "欧州諸国を中心とした参加国・地域。集計対象は週により異なる",
+        "resolution": "週別、年齢階級別の合算および国・地域別の標準化指標",
+        "period": "週次更新。利用可能な期間は各図表・指標の選択画面で確認",
+        "format": "ウェブ図表・地図と図表データのダウンロード。ファイル形式は配布先で確認",
+        "tags": [
+          "超過死亡",
+          "全死因死亡",
+          "欧州",
+          "年齢階級",
+          "週次統計"
+        ],
+        "caution": "直近週は登録遅れによる推計の不確実性が大きい。国別の標準化指標は死亡率と区別する。"
+      },
+      "first_seen_at": "2027-01-02T08:46:03+09:00",
+      "last_verified_at": "2027-01-02T08:46:03+09:00"
     }
   ],
   "events": [
@@ -333,6 +509,104 @@
       "evidence_url": "https://surfobs.climate.copernicus.eu/dataaccess/access_eobs_months.php",
       "observed_at": "2027-01-01T08:57:53+09:00",
       "mode": "live"
+    },
+    {
+      "id": "uk-ukhsa-weekly-syndromic-surveillance--2026-12-31--data_update",
+      "dataset_id": "uk-ukhsa-weekly-syndromic-surveillance",
+      "date": "2026-12-31",
+      "type": "data_update",
+      "date_basis": "official_posting",
+      "evidence_kind": "official_statistics",
+      "title": "英国症候群サーベイランスの2026年第52週を公表",
+      "summary_ja": "12月21〜27日の受診、救急外来、NHS 111、救急搬送などの集計を掲載。祝日の影響を含むため、前週との単純比較には注意を要する。",
+      "evidence_url": "https://www.gov.uk/government/publications/syndromic-surveillance-weekly-summaries-for-2026/syndromic-surveillance-summary-27-december-2026-week-52",
+      "observed_at": "2027-01-02T08:46:03+09:00",
+      "mode": "live",
+      "context_links": [
+        {
+          "label": "週報一覧と更新履歴",
+          "url": "https://www.gov.uk/government/publications/syndromic-surveillance-weekly-summaries-for-2026",
+          "kind": "catalog"
+        }
+      ]
+    },
+    {
+      "id": "jp-monthly-labour--2026-12-28--data_update",
+      "dataset_id": "jp-monthly-labour",
+      "date": "2026-12-28",
+      "type": "data_update",
+      "date_basis": "official_posting",
+      "evidence_kind": "official_statistics",
+      "title": "宮城県の毎月勤労統計 2026年10月分",
+      "summary_ja": "宮城県の地方調査結果に、賃金、労働時間、常用労働者数などの10月集計を掲載。事業所規模別・就業形態別の区分を含む。",
+      "evidence_url": "https://www.pref.miyagi.jp/soshiki/toukei/koyoutochingin-top.html",
+      "observed_at": "2027-01-02T08:46:03+09:00",
+      "mode": "live",
+      "context_links": [
+        {
+          "label": "同日掲載の9月分ページ",
+          "url": "https://www.pref.miyagi.jp/soshiki/toukei/koyoutochingin202609.html",
+          "kind": "catalog"
+        }
+      ]
+    },
+    {
+      "id": "miyagi-industrial-production-index--2026-12-25--data_update",
+      "dataset_id": "miyagi-industrial-production-index",
+      "date": "2026-12-25",
+      "type": "data_update",
+      "date_basis": "official_posting",
+      "evidence_kind": "official_statistics",
+      "title": "宮城県鉱工業生産指数 2026年10月分",
+      "summary_ja": "2020年基準の10月月報に業種別の生産指数を掲載。宮城県・東北・全国を比較する表もある。",
+      "evidence_url": "https://www.pref.miyagi.jp/soshiki/toukei/iipnenpou.html",
+      "observed_at": "2027-01-02T08:46:03+09:00",
+      "mode": "live"
+    },
+    {
+      "id": "europe-forest-understory-temperature-model-data--2026-12-22--research_publication",
+      "dataset_id": "europe-forest-understory-temperature-model-data",
+      "date": "2026-12-22",
+      "type": "research_publication",
+      "date_basis": "paper_publication",
+      "evidence_kind": "research_paper",
+      "title": "欧州の森林下の夏季気温を推定した研究が掲載",
+      "summary_ja": "Nature Climate Changeの原著でモデル実行に必要なデータの配布DOIを確認。Zenodoの配布ページ本文と完成図の同梱は未確認。",
+      "evidence_url": "https://www.nature.com/articles/s41558-026-02824-5",
+      "observed_at": "2027-01-02T08:46:03+09:00",
+      "mode": "live",
+      "context_links": [
+        {
+          "label": "ルーヴェン・カトリック大学の研究紹介",
+          "url": "https://ees.kuleuven.be/en/newsflash/tree-canopies-put-the-break-on-climate-change-inside-european-forests",
+          "kind": "press_release"
+        }
+      ]
+    },
+    {
+      "id": "nsidc-amsr-global-land-parameters-v3--2026-03-03--data_update",
+      "dataset_id": "nsidc-amsr-global-land-parameters-v3",
+      "date": "2026-03-03",
+      "type": "data_update",
+      "date_basis": "official_release",
+      "evidence_kind": "release_notes",
+      "title": "全球日別陸面環境データ第3版の対象期間を延長",
+      "summary_ja": "NSIDCは2023年末までの観測データを追加したと公表。Data.govの12月28日の表示は変更内容を確定できず、実データの別の更新イベントには数えない。",
+      "evidence_url": "https://nsidc.org/data/user-resources/data-announcements/data-set-update-daily-global-land-parameters-derived-amsr-e-and-amsr2-version-3-0",
+      "observed_at": "2027-01-02T08:46:03+09:00",
+      "mode": "live",
+      "context_links": [
+        {
+          "label": "NSIDCのデータ配布入口",
+          "url": "https://nsidc.org/data/nsidc-0451/versions/3",
+          "kind": "catalog"
+        },
+        {
+          "label": "Data.govのカタログ記録",
+          "url": "https://catalog.data.gov/dataset/daily-global-land-parameters-derived-from-amsr-e-and-amsr2-version-3",
+          "kind": "catalog"
+        }
+      ]
     }
   ],
   "sources": [
@@ -348,6 +622,19 @@
       ],
       "status": "checked",
       "last_checked_at": "2027-01-01T08:57:53+09:00"
+    },
+    {
+      "id": "euromomo",
+      "name": "EuroMOMO",
+      "name_ja": "欧州死亡モニタリング（EuroMOMO）",
+      "scope": "Europe and participating regions",
+      "url": "https://euromomo.eu/graphs-and-maps/",
+      "kind": "Public health monitoring dashboard",
+      "topics": [
+        "health"
+      ],
+      "status": "checked",
+      "last_checked_at": "2027-01-02T08:46:03+09:00"
     }
   ],
   "runs": [
@@ -387,6 +674,37 @@
       "new_datasets": 5,
       "new_events": 7,
       "note_ja": "12月25日〜1月1日を重点に、地球観測・環境、社会・人口、集計健康・死亡・医療を調査。宮城県・仙台市・東北農政局、e-Stat・国交省・厚労省、国土地理院・国立環境研究所、フランス公衆衛生庁・UKHSA・ONS・WHO、Earth Engine・Copernicus・NSIDC、Scientific Data・ESSD、東北大学の発表、GeoInformatics・Geospectを横断し、15カテゴリーの登録状況を確認。宮城の人口・感染症週報、全国の求人・建築着工は対象更新を登録済み。宿泊統計・活断層図・有害大気・E-OBSとデータ論文2本は遡及確認。有害大気データのカタログ追加日、論文掲載日、今回観測日を区別。研究データ2件は一次資料で配布DOIを確認したが配布ページ本文・利用条件は未確認。高岡市の地番図は配布元を直接確認できず保留。元データは取得していない。"
+    },
+    {
+      "id": "daily-2027-01-02",
+      "day": "2027-01-02",
+      "observed_at": "2027-01-02T08:46:03+09:00",
+      "mode": "live",
+      "status": "completed_partial",
+      "window_start": "2026-12-26",
+      "window_end": "2027-01-02",
+      "sources_checked": [
+        "cdse",
+        "essd",
+        "estat",
+        "euromomo",
+        "fr-spf-mortality",
+        "gee",
+        "geoinformatics",
+        "geospect",
+        "mhlw",
+        "miyagi",
+        "nsidc",
+        "scientific-data",
+        "sendai",
+        "statjp",
+        "tohoku-univ-press",
+        "uk-ukhsa",
+        "zenodo"
+      ],
+      "new_datasets": 4,
+      "new_events": 5,
+      "note_ja": "12月26日〜1月2日の地球観測・環境、社会・人口、集計健康・死亡・医療を重点調査し、15カテゴリーの登録状況を照合。宮城県・仙台市の人口と産業、e-Stat・総務省・厚労省の雇用と医療、英国UKHSA・EuroMOMO・フランス公衆衛生庁の週報、Earth Engine・Copernicus・NSIDC、東北大学とルーヴェン・カトリック大学の発表、Scientific Data・Earth System Science Data・Nature Climate Change、GeoInformatics・Geospectを確認。宮城の雇用・賃金と、遡及の鉱工業生産を既存系列に追記。森林微気候の論文と北米配布の全球衛星データ更新を遡及登録。森林微気候は原著でモデル用データのDOIを確認できたが、Zenodoの配布ページ本文と利用条件は未確認。EuroMOMOは公開系列を確認したが更新の厳密な日付は確認できず参照登録。処理対象の元データは取得していない。"
     }
   ]
 }

@@ -5,7 +5,7 @@
     "2026-12",
     "2027-01"
   ],
-  "updated_at": "2027-01-01T08:57:53+09:00",
+  "updated_at": "2027-01-02T08:46:03+09:00",
   "datasets": [
     {
       "id": "agbref-global-forest-biomass-reference",
@@ -408,12 +408,28 @@
       "access_url": "https://doi.org/10.5281/zenodo.16600210"
     },
     {
+      "id": "euromomo-weekly-mortality",
+      "title": "EuroMOMO graphs and maps",
+      "publisher": "EuroMOMO",
+      "category": "health",
+      "identifier": null,
+      "access_url": "https://euromomo.eu/graphs-and-maps/"
+    },
+    {
       "id": "europe-forest-structure",
       "title": "Structural diversity of European forests",
       "publisher": "Marco Girardello ほか",
       "category": "vegetation",
       "identifier": "10.6084/m9.figshare.26058868.v1",
       "access_url": "https://doi.org/10.6084/m9.figshare.26058868.v1"
+    },
+    {
+      "id": "europe-forest-understory-temperature-model-data",
+      "title": "Undisturbed forest canopies slow understory warming by more than one-third across Europe",
+      "publisher": "Stef Haesen et al.",
+      "category": "climate",
+      "identifier": "10.5281/zenodo.18390903",
+      "access_url": "https://doi.org/10.5281/zenodo.18390903"
     },
     {
       "id": "european-forest-types-grid",
@@ -1832,6 +1848,14 @@
       "access_url": "https://doi.org/10.5281/zenodo.21436272"
     },
     {
+      "id": "nsidc-amsr-global-land-parameters-v3",
+      "title": "Daily Global Land Parameters Derived from AMSR-E and AMSR2, Version 3",
+      "publisher": "NASA NSIDC DAAC / University of Montana",
+      "category": "soil",
+      "identifier": "10.5067/WPXUQ72A4484",
+      "access_url": "https://nsidc.org/data/nsidc-0451/versions/3"
+    },
+    {
       "id": "nsidc-bedmachine-greenland-v7",
       "title": "IceBridge BedMachine Greenland, Version 7",
       "publisher": "NASA / NSIDC DAAC (Morlighem et al.)",
@@ -2320,6 +2344,14 @@
       "access_url": "https://www.gov.uk/government/statistics/weekly-all-cause-mortality-surveillance-2026-to-2027"
     },
     {
+      "id": "uk-ukhsa-weekly-syndromic-surveillance",
+      "title": "Syndromic surveillance: weekly summaries for 2026",
+      "publisher": "UK Health Security Agency",
+      "category": "health",
+      "identifier": null,
+      "access_url": "https://www.gov.uk/government/publications/syndromic-surveillance-weekly-summaries-for-2026"
+    },
+    {
       "id": "us-agricultural-liming",
       "title": "A spatially explicit dataset of agriculture liming across the contiguous United States",
       "publisher": "Samuel Shou-En Tsao ほか",
@@ -2597,6 +2629,7 @@
     "eu-med-karst-discharge--2026-11-24--research_publication",
     "eu-traffic-co2--2026-02-05--research_publication",
     "europe-forest-structure--2026-04-16--research_publication",
+    "europe-forest-understory-temperature-model-data--2026-12-22--research_publication",
     "european-forest-types-grid--2026-09-04--research_publication",
     "fao-gaul-2025-l2--2026-09-23--catalog_added",
     "forest-disturbance-regimes--2026-08-18--research_publication",
@@ -2732,6 +2765,7 @@
     "jp-monthly-business-survey-services--2026-12-21--data_update",
     "jp-monthly-labour--2026-11-25--data_update",
     "jp-monthly-labour--2026-12-08--data_update",
+    "jp-monthly-labour--2026-12-28--data_update",
     "jp-national-family-income-expenditure-2024--2026-10-30--data_update",
     "jp-national-forest--2026-05-22--data_update",
     "jp-national-health-nutrition--2026-12-01--data_update",
@@ -2798,6 +2832,7 @@
     "miyagi-health-indicators--2026-12-03--data_update",
     "miyagi-hospital-clinic-directory--2026-12-03--data_update",
     "miyagi-industrial-production-index--2026-11-30--data_update",
+    "miyagi-industrial-production-index--2026-12-25--data_update",
     "miyagi-infectious-disease-weekly--2026-12-17--data_update",
     "miyagi-infectious-disease-weekly--2026-12-24--data_update",
     "miyagi-matsushima-bay-water-quality--2026-12-07--data_update",
@@ -2829,6 +2864,7 @@
     "noaa-viirs-global-area-coverage-v1--2026-12-23--research_publication",
     "north-america-elm-land-properties-1km--2026-07-19--new_dataset",
     "north-america-elm-land-properties-1km--2026-12-02--research_publication",
+    "nsidc-amsr-global-land-parameters-v3--2026-03-03--data_update",
     "nsidc-bedmachine-greenland-v7--2026-10-15--new_version",
     "nsidc-glims-v1--2026-11-24--data_update",
     "nsidc-measures-precip-phase-rate-v1--2026-11-20--new_dataset",
@@ -2900,6 +2936,7 @@
     "uk-ons-weekly-death-registrations--2026-12-09--data_update",
     "uk-ons-weekly-death-registrations--2026-12-16--data_update",
     "uk-ukhsa-weekly-all-cause-mortality--2026-12-24--data_update",
+    "uk-ukhsa-weekly-syndromic-surveillance--2026-12-31--data_update",
     "us-agricultural-liming--2026-11-24--research_publication",
     "us-census-idb--2026-11-05--data_update",
     "us-tiger-block-groups-2026--2026-12-15--catalog_added",
@@ -2960,6 +2997,7 @@
     "daily-2026-12-30",
     "daily-2026-12-31",
     "daily-2027-01-01",
+    "daily-2027-01-02",
     "initialize-2026-11-26"
   ]
 }
